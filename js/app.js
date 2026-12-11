@@ -1,4 +1,4 @@
-/* AraçRehber – uygulama mantığı */
+/* Araç Öneri Rehberi – uygulama mantığı */
 (() => {
   const MAX = 3;
   const COLORS = ["var(--c1)", "var(--c2)", "var(--c3)"];
@@ -510,6 +510,10 @@
     renderSources(p);
   }
 
+  const RAW = "https://raw.githubusercontent.com/gkhnkrcr1903/car_info/main/";
+  const UPD = (() => { try { return JSON.parse(localStorage.getItem("updLog") || "{}"); } catch { return {}; } })();
+  const logUpd = (k, ok, note) => { UPD[k] = { at: Date.now(), ok, note }; try { localStorage.setItem("updLog", JSON.stringify(UPD)); } catch {} };
+
   function renderSources(p) {
     const ref = new Date();
     const fresh = (x) => {
@@ -523,9 +527,16 @@
     const order = ["İkinci el fiyat", "Sıfır fiyat", "Tramer", "Arıza/güvenilirlik", "Teknik", "Haber", "Diğer"];
     types.sort((a, b) => order.indexOf(a) - order.indexOf(b));
     const cnt = (c) => list.filter(x => x.f.cls === c).length;
-    $("#sources").innerHTML = `<div class="src-sum"><span class="sb live">Canlı ${cnt("live")}</span><span class="sb new">Güncel ${cnt("new")}</span><span class="sb mid">Yakın tarihli ${cnt("mid")}</span><span class="sb old">Eski ${cnt("old")}</span><span class="hint">Fiyat verisi: ${new Date(p.updatedAt).toLocaleDateString("tr-TR")}</span></div>` +
+    const fmtD = (d) => d ? new Date(d).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : "—";
+    const fmtT = (t) => t ? new Date(t).toLocaleString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "henüz yapılmadı";
+    const DEF_DS = { fiyat: "Sıfır ve ikinci el fiyat kalibrasyonu", kaynak: "Kaynak listesi", modeller: "Model / motor / şanzıman listesi", ariza: "Motor-şanzıman arıza ve masraf bilgi tabanı", gorsel: "Kasa fotoğrafları (Wikimedia Commons)", teknik: "Model açıklamaları (Wikipedia)" };
+    const ds = Object.entries({ ...Object.fromEntries(Object.entries(DEF_DS).map(([k, l]) => [k, { label: l, date: p.updatedAt }])), ...(p.datasets || {}) }).concat([["ilan", { label: "İkinci el ilan bağlantıları", live: true }]]);
+    const dsHtml = `<div class="src-g ds"><h4>🔄 Veri setleri ve güncellik</h4><table class="own-t"><tr><th>Veri</th><th>Veri tarihi</th><th>Son kontrol</th><th>Durum</th></tr>${ds.map(([k, x]) => {
+      const f = x.live ? fresh({ live: true }) : fresh({ date: x.date }); const u = UPD[k];
+      return `<tr><td>${x.label}</td><td><span class="sb ${f.cls}">${f.l}</span> ${x.live ? "canlı" : fmtD(x.date)}</td><td>${fmtT(u && u.at)}</td><td>${u ? (u.ok ? "✅ " : "⚠️ ") + u.note : "<small>Güncelle'ye basın</small>"}</td></tr>`; }).join("")}</table></div>`;
+    $("#sources").innerHTML = dsHtml + `<div class="src-sum"><span class="sb live">Canlı ${cnt("live")}</span><span class="sb new">Güncel ${cnt("new")}</span><span class="sb mid">Yakın tarihli ${cnt("mid")}</span><span class="sb old">Eski ${cnt("old")}</span><span class="hint">Fiyat verisi: ${new Date(p.updatedAt).toLocaleDateString("tr-TR")}</span></div>` +
       types.map(t => `<div class="src-g"><h4>${t}</h4><ul>${list.filter(x => (x.type || "Diğer") === t).map(x =>
-        `<li><span class="sb ${x.f.cls}">${x.f.l}</span><a href="${x.url}" target="_blank" rel="noopener">${x.name}</a><small>${x.f.t}</small></li>`).join("")}</ul></div>`).join("");
+        `<li><span class="sb ${x.f.cls}">${x.f.l}</span><a href="${x.url}" target="_blank" rel="noopener">${x.name}</a><small>${x.live ? (UPD.kaynak ? "son kontrol " + fmtT(UPD.kaynak.at) : "canlı") : x.f.t}</small></li>`).join("")}</ul></div>`).join("");
   }
 
   async function loadPrices(remote) {
@@ -554,15 +565,53 @@
     clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 3500);
   }
 
+  // ---------- Güncelleme: her veri setini ayrı ayrı yeniler, sonucu kaynaklar bölümüne yazar ----------
+
+  async function checkCode(file) {               // GitHub'daki sürüm yereldekinden farklı mı?
+    try {
+      const [a, b] = await Promise.all([fetch(RAW + file + "?t=" + Date.now(), { cache: "no-store" }), fetch(file + "?t=" + Date.now(), { cache: "no-store" })]);
+      if (!a.ok) return null;
+      return (await a.text()).trim() === (await b.text()).trim() ? "same" : "new";
+    } catch { return null; }
+  }
+  async function checkImages() {                 // eşlenmiş Commons dosyalarının hâlâ yerinde olduğunu doğrula
+    const files = Object.values(typeof GEN_IMAGES !== "undefined" ? GEN_IMAGES : {});
+    let missing = 0, checked = 0;
+    for (let i = 0; i < files.length; i += 50) {
+      try {
+        const u = "https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&titles=" + encodeURIComponent(files.slice(i, i + 50).map(f => "File:" + f).join("|"));
+        const j = await (await fetch(u)).json();
+        Object.values(j.query.pages).forEach(pg => { checked++; if ("missing" in pg) missing++; });
+      } catch {}
+    }
+    return { checked, missing };
+  }
+
   $("#updateBtn").onclick = async () => {
     const b = $("#updateBtn"); b.disabled = true; b.classList.add("spin");
+    const step = (t) => toast("⏳ " + t);
+    step("Fiyatlar ve kaynak listesi güncelleniyor…");
     const p = await loadPrices(true);
-    for (const k in imgCache) delete imgCache[k];
+    if (p) { applyPrices(p); logUpd("fiyat", true, `Veri tarihi ${new Date(p.updatedAt).toLocaleDateString("tr-TR")}`); logUpd("kaynak", true, `${(p.sources || []).length} kaynak`); }
+    else { logUpd("fiyat", false, "Kaynağa ulaşılamadı"); logUpd("kaynak", false, "Kaynağa ulaşılamadı"); }
+    step("Model ve arıza bilgi tabanı kontrol ediliyor…");
+    const [m1, m2, m3, kb] = await Promise.all(["js/data.js", "js/data-more.js", "js/data-extra.js", "js/engines.js"].map(checkCode));
+    const mv = [m1, m2, m3];
+    logUpd("modeller", !mv.includes(null), mv.includes("new") ? "Yeni sürüm var: sayfayı yenileyin" : mv.includes(null) ? "Kontrol edilemedi" : `${CARS.length} model · ${CARS.reduce((a, c) => a + c.gens.length, 0)} kasa · güncel`);
+    logUpd("ariza", kb !== null, kb === "new" ? "Yeni sürüm var: sayfayı yenileyin" : kb === "same" ? `${ENGINE_KB.length} motor + ${GEARBOX_KB.length} şanzıman kaydı · güncel` : "Kontrol edilemedi");
+    step("Model açıklamaları (Wikipedia) yenileniyor…");
     await refreshSpecs();
-    if (p) applyPrices(p);
+    const nDesc = CARS.filter(c => c.wikiDesc).length;
+    logUpd("teknik", nDesc > 0, `${nDesc}/${CARS.length} model açıklaması alındı`);
+    step("Fotoğraflar doğrulanıyor…");
+    for (const k in imgCache) delete imgCache[k];
+    const im = await checkImages();
+    logUpd("gorsel", im.checked > 0 && !im.missing, im.checked ? `${im.checked - im.missing}/${im.checked} fotoğraf erişilebilir` : "Commons'a ulaşılamadı");
+    logUpd("ilan", true, "Canlı bağlantılar (sahibinden, arabam, otoplus)");
     b.disabled = false; b.classList.remove("spin");
-    renderResults(); renderProfile();
-    toast(p ? `Güncellendi ✓ Fiyat verisi: ${new Date(p.updatedAt).toLocaleDateString("tr-TR")} · özellik/görseller yenilendi` : "Fiyat kaynağına ulaşılamadı, mevcut veriler kullanılıyor.");
+    renderResults(); renderProfile(); renderSources(PRICES || p || {});
+    const bad = Object.values(UPD).filter(x => !x.ok).length;
+    toast(bad ? `Güncelleme tamamlandı · ${bad} veri setine ulaşılamadı (Kaynaklar bölümüne bakın)` : "Tüm veriler güncellendi ✓ Ayrıntılar Kaynaklar bölümünde");
   };
 
   // ---------- Yaş & kullanım profiline göre öneri ----------

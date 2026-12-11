@@ -283,5 +283,31 @@
     "citroen-celysee": {
       "scale": 1.3
     }
+  },
+  "datasets": {
+    "fiyat": {
+      "label": "Sıfır ve ikinci el fiyat kalibrasyonu",
+      "date": "2026-12-11"
+    },
+    "kaynak": {
+      "label": "Kaynak listesi",
+      "date": "2026-12-11"
+    },
+    "modeller": {
+      "label": "Model / motor / şanzıman listesi",
+      "date": "2026-12-11"
+    },
+    "ariza": {
+      "label": "Motor-şanzıman arıza ve masraf bilgi tabanı",
+      "date": "2026-12-11"
+    },
+    "gorsel": {
+      "label": "Kasa fotoğrafları (Wikimedia Commons)",
+      "date": "2026-12-11"
+    },
+    "teknik": {
+      "label": "Model açıklamaları (Wikipedia)",
+      "date": "2026-12-11"
+    }
   }
 }

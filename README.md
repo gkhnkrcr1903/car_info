@@ -1,6 +1,6 @@
-# AraçRehber – Araç Bilgi ve Karşılaştırma
+# Araç Öneri Rehberi
 
-Sıfır ve ikinci el fiyat tahmini, teknik özellikler, satılabilirlik ve **"bu fiyata alınır mı?"** analizi sunan statik web uygulaması. Aynı anda **3 araca kadar** karşılaştırma yapılabilir.
+Sıfır ve ikinci el fiyat tahmini, teknik özellikler, satılabilirlik ve **"bu fiyata alınır mı?"** analizi sunan statik web uygulaması. Araçlar yan yana karşılaştırılabilir.
 
 ## Özellikler
 - Kasa tipi ve yakıt tipi filtresi + marka → model → model yılı (2006+) → motor/şanzıman seçimi (25+ marka, 80+ model)
@@ -32,3 +32,6 @@ Tüm araçlar ve fiyatlar `js/data.js` içindedir. Fiyatlar **tahminidir** (Aral
 - **Tramer / hasar:** Her araçta tramer tutarı, boyalı/değişen parça ve ağır hasar/pert bilgisi girilebilir; adil değer, piyasa bandı, karar ve pazarlık buna göre düşer. Öneri bölümünde "hasar kaydı kabulü" seçilebilir.
 - **Motor & şanzıman:** `js/engines.js` her motor/şanzıman için kronik arızaları, arıza sıklığını (1–5), olası masraf aralıklarını ve alırken kontrol listesini içerir; risk, öneri puanını ve pazarlık rezervini etkiler.
 - **Kaynaklar:** `data/prices.json` içindeki kaynaklar tür (ikinci el, sıfır, tramer, arıza, teknik) ve tarihe göre "Canlı / Güncel / Yakın tarihli / Eski" olarak gösterilir. sahibinden.com, arabam.com ve otoplus'ta seçilen araç için ilan araması bağlantısı verilir.
+
+## Güncelleme butonu
+"Güncelle" her veri setini ayrı ayrı yeniler: fiyat ve kaynak listesi (GitHub'daki `data/prices.json`), model/motor listesi ve arıza bilgi tabanı (GitHub'daki sürümle karşılaştırma), Wikipedia açıklamaları ve Commons fotoğraflarının erişilebilirliği. Sonuçlar, veri tarihi ve son kontrol zamanı Kaynaklar bölümündeki "Veri setleri ve güncellik" tablosunda gösterilir. Veri tarihleri `data/prices.json` > `datasets` alanından gelir.

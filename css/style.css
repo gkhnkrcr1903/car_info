@@ -278,3 +278,6 @@ table.show-all tr.same { display: table-row; }
 .sb.live { background: #dbeafe; color: #1e40af; } .sb.new { background: #dcfce7; color: #166534; }
 .sb.mid { background: #fef3c7; color: #92400e; } .sb.old { background: #fee2e2; color: #991b1b; }
 .md-eng .eng { margin-top: 0; }
+.src-g.ds { grid-column: 1 / -1; }
+.src-g.ds td { font-size: .84rem; vertical-align: top; }
+.src-g.ds td small { color: var(--muted); }
