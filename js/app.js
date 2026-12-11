@@ -598,8 +598,8 @@
     step("Model ve arıza bilgi tabanı kontrol ediliyor…");
     const [m1, m2, m3, kb] = await Promise.all(["js/data.js", "js/data-more.js", "js/data-extra.js", "js/engines.js"].map(checkCode));
     const mv = [m1, m2, m3];
-    logUpd("modeller", !mv.includes(null), mv.includes("new") ? "Yeni sürüm var: sayfayı yenileyin" : mv.includes(null) ? "Kontrol edilemedi" : `${CARS.length} model · ${CARS.reduce((a, c) => a + c.gens.length, 0)} kasa · güncel`);
-    logUpd("ariza", kb !== null, kb === "new" ? "Yeni sürüm var: sayfayı yenileyin" : kb === "same" ? `${ENGINE_KB.length} motor + ${GEARBOX_KB.length} şanzıman kaydı · güncel` : "Kontrol edilemedi");
+    logUpd("modeller", !mv.includes(null), mv.includes("new") ? "GitHub sürümü farklı: birkaç dakika sonra tekrar deneyin veya sayfayı yenileyin" : mv.includes(null) ? "Kontrol edilemedi" : `${CARS.length} model · ${CARS.reduce((a, c) => a + c.gens.length, 0)} kasa · güncel`);
+    logUpd("ariza", kb !== null, kb === "new" ? "GitHub sürümü farklı: birkaç dakika sonra tekrar deneyin veya sayfayı yenileyin" : kb === "same" ? `${ENGINE_KB.length} motor + ${GEARBOX_KB.length} şanzıman kaydı · güncel` : "Kontrol edilemedi");
     step("Model açıklamaları (Wikipedia) yenileniyor…");
     await refreshSpecs();
     const nDesc = CARS.filter(c => c.wikiDesc).length;
