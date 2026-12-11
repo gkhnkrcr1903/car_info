@@ -301,7 +301,11 @@
     return imgCache[key];
   }
 
+  // Her kasa için elle doğrulanmış Wikimedia Commons dosyası (js/images.js)
+  const fileUrl = (f) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f.replace(/ /g, "_")) + "?width=960";
   async function imageFor(gen, car) {
+    const f = typeof GEN_IMAGES !== "undefined" && GEN_IMAGES[car.id + "|" + gen.name];
+    if (f) return fileUrl(f);
     let src = gen.img ? await fetchCommons(gen.img) : null;
     if (!src) src = await fetchImage(gen.wiki);
     if (!src) src = await fetchImage(`${car.brand}_${car.model.split(" ")[0]}`.replace(/ /g, "_"));
