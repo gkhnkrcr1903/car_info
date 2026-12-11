@@ -177,3 +177,23 @@ table.show-all tr.same { display: table-row; }
 .own-t td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
 .own-t small { display: block; color: var(--muted); font-size: 11px; }
 .own-t tr.tot td { color: var(--brand); }
+
+/* --- v4: öneri sihirbazı --- */
+.pf-hint { font-size: 12px; color: var(--muted); }
+.pf-row select { padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; font: inherit; margin-left: 6px; }
+.pf-row input#budgetMin { width: 140px; }
+.rec5 { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.rc { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+.rc-img { aspect-ratio: 16/10; background: #e2e8f0 center/cover no-repeat; position: relative; }
+.rc-rank { position: absolute; top: 8px; left: 8px; background: var(--ink); color: #fff; font-weight: 800; font-size: 13px; padding: 3px 9px; border-radius: 99px; }
+.rc-img .rec-fit { background: conic-gradient(var(--good) calc(var(--p) * 1%), #e2e8f0 0); }
+.rc-b { padding: 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.rc-t { font-size: 16px; }
+.rc-b > small { color: var(--muted); font-size: 12px; }
+.rc-p { font-weight: 800; color: var(--brand); font-size: 17px; margin-top: 4px; }
+.rc-p small { color: var(--muted); font-weight: 500; font-size: 11px; display: block; }
+.rc-why { margin: 6px 0; padding: 0; list-style: none; font-size: 12.5px; }
+.rc-why li { margin-bottom: 2px; }
+.rc-mini { display: grid; gap: 3px; font-size: 12px; color: var(--muted); background: #f8fafc; border-radius: 8px; padding: 8px; margin-bottom: 8px; }
+.rc-mini b { color: var(--ink); float: right; }
+.rc-add { margin-top: auto; }

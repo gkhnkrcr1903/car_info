@@ -488,7 +488,11 @@
   const n = (x, a, b) => Math.min(1, Math.max(0, (x - a) / (b - a)));
   const auto = (e) => /Manuel/.test(e.trans) ? 0 : 1;
   const hyb = (e) => /Hibrit|Elektrik/.test(e.fuel) ? 1 : 0.3;
-  const profile = { age: "26-35", uses: ["ekonomi", "deger"], budget: "", auto: false };
+  const profile = { age: "26-35", uses: ["ekonomi", "deger"], budgetMin: "", budget: "", fuels: [], bodies: [], gear: "any", fuelImp: "mid", annualKm: "mid", minYear: 2006 };
+  const GEARS = { any: "Farketmez", auto: "Otomatik", manual: "Manuel" };
+  const FUEL_IMP = { low: "Önemsiz", mid: "Orta", high: "Çok önemli" };
+  const ANNUAL = { low: "< 10.000 km", mid: "10–25 bin km", high: "25.000 km +" };
+  const cost100 = (e) => e.fuel === "Elektrik" ? e.cons * 8 : e.cons * (/Dizel/.test(e.fuel) ? 52 : /LPG/.test(e.fuel) ? 30 : 48);
 
   function fitScore(c, g, e) {
     const a = AGES[profile.age];
@@ -497,54 +501,117 @@
     uses.forEach(u => { const w = a.w[u] || 1; tot += USES[u].f(c, g, e) * w; wsum += w; });
     let s = tot / wsum;
     s = s * 0.75 + (c.reliab / 5) * 0.25;                 // güvenilirlik her profilde önemli
+    // yakıt masrafı önemi
+    const fw = { low: 0, mid: 0.15, high: 0.35 }[profile.fuelImp];
+    s = s * (1 - fw) + (1 - n(cost100(e), 150, 900)) * fw;
+    // yıllık km: çok yol yapana dizel/hibrit/elektrik, az yapana dizel (DPF) dezavantaj
+    if (profile.annualKm === "high" && /Dizel|Hibrit|Elektrik|LPG/.test(e.fuel)) s += 0.06;
+    if (profile.annualKm === "low" && /Dizel/.test(e.fuel)) s -= 0.08;
     if (profile.age === "50+" && !auto(e)) s *= 0.85;
     if (profile.age === "18-25" && /Premium/.test(c.segment)) s *= 0.85;  // kasko/bakım yükü
-    if (profile.auto && !auto(e)) s *= 0.6;
-    return Math.round(s * 100);
+    if (profile.gear === "auto" && !auto(e)) s *= 0.6;
+    return Math.max(0, Math.min(100, Math.round(s * 100)));
   }
+
+  const chips = (obj, key, multi) => Object.entries(obj).map(([k, l]) => {
+    const on = multi ? profile[key].includes(k) : profile[key] === k;
+    return `<button class="chip ${on ? "on" : ""}" data-${multi ? "m" : "s"}="${key}" data-v="${k}">${l}</button>`;
+  }).join("");
 
   function renderProfile() {
     const box = $("#profile");
+    const fuelObj = Object.fromEntries(FUELS.map(f => [f, f]));
+    const bodyObj = Object.fromEntries(BODIES.map(b => [b, b]));
     box.innerHTML = `
-      <div class="pf-row"><span class="pf-l">Yaş aralığı</span>${Object.entries(AGES).map(([k, a]) => `<button class="chip ${profile.age === k ? "on" : ""}" data-age="${k}">${a.l}</button>`).join("")}</div>
-      <div class="pf-row"><span class="pf-l">Kullanım</span>${Object.entries(USES).map(([k, u]) => `<button class="chip ${profile.uses.includes(k) ? "on" : ""}" data-use="${k}">${u.l}</button>`).join("")}</div>
-      <div class="pf-row"><span class="pf-l">Bütçe (₺)</span><input id="budget" type="number" step="50000" placeholder="ör. 1500000" value="${profile.budget}">
-        <label class="toggle"><input type="checkbox" id="autoOnly" ${profile.auto ? "checked" : ""}> Sadece otomatik</label></div>
+      <div class="pf-grid">
+        <div class="pf-row"><span class="pf-l">Yaş aralığı</span>${Object.entries(AGES).map(([k, a]) => `<button class="chip ${profile.age === k ? "on" : ""}" data-s="age" data-v="${k}">${a.l}</button>`).join("")}</div>
+        <div class="pf-row"><span class="pf-l">Kullanım</span>${Object.entries(USES).map(([k, u]) => `<button class="chip ${profile.uses.includes(k) ? "on" : ""}" data-m="uses" data-v="${k}">${u.l}</button>`).join("")}</div>
+        <div class="pf-row"><span class="pf-l">Yakıt tipi</span>${chips(fuelObj, "fuels", true)}<span class="pf-hint">${profile.fuels.length ? "" : "boş = hepsi"}</span></div>
+        <div class="pf-row"><span class="pf-l">Kasa tipi</span>${chips(bodyObj, "bodies", true)}<span class="pf-hint">${profile.bodies.length ? "" : "boş = hepsi"}</span></div>
+        <div class="pf-row"><span class="pf-l">Vites</span>${chips(GEARS, "gear")}</div>
+        <div class="pf-row"><span class="pf-l">Yakıt masrafı</span>${chips(FUEL_IMP, "fuelImp")}</div>
+        <div class="pf-row"><span class="pf-l">Yıllık yol</span>${chips(ANNUAL, "annualKm")}</div>
+        <div class="pf-row"><span class="pf-l">Bütçe (₺)</span>
+          <input id="budgetMin" type="number" step="50000" placeholder="en az" value="${profile.budgetMin}">
+          <span>–</span>
+          <input id="budget" type="number" step="50000" placeholder="en çok, ör. 1500000" value="${profile.budget}">
+          <label class="toggle">En eski model yılı
+            <select id="minYear">${Array.from({ length: CURRENT_YEAR - 2005 }, (_, i) => 2006 + i).map(y => `<option ${y == profile.minYear ? "selected" : ""}>${y}</option>`).join("")}</select></label></div>
+      </div>
       <p class="pf-note">💡 ${AGES[profile.age].note}</p>
       <div id="recs" class="recs"></div>`;
-    box.querySelectorAll("[data-age]").forEach(b => b.onclick = () => { profile.age = b.dataset.age; renderProfile(); renderResults(); });
-    box.querySelectorAll("[data-use]").forEach(b => b.onclick = () => { const u = b.dataset.use; profile.uses = profile.uses.includes(u) ? profile.uses.filter(x => x !== u) : [...profile.uses, u]; renderProfile(); renderResults(); });
+    box.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { profile[b.dataset.s] = b.dataset.v; renderProfile(); renderResults(); });
+    box.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
+      const k = b.dataset.m, v = b.dataset.v;
+      profile[k] = profile[k].includes(v) ? profile[k].filter(x => x !== v) : [...profile[k], v];
+      renderProfile(); renderResults();
+    });
     $("#budget").onchange = (ev) => { profile.budget = ev.target.value; renderProfile(); };
-    $("#autoOnly").onchange = (ev) => { profile.auto = ev.target.checked; renderProfile(); renderResults(); };
+    $("#budgetMin").onchange = (ev) => { profile.budgetMin = ev.target.value; renderProfile(); };
+    $("#minYear").onchange = (ev) => { profile.minYear = +ev.target.value; renderProfile(); };
     renderRecs();
+  }
+
+  function reasons(x) {
+    const { c, g, e } = x;
+    const r = [];
+    const fc = cost100(e);
+    if (profile.fuelImp !== "low" || fc < 300) r.push(`⛽ ~${num(Math.round(fc / 10) * 10)} ₺ / 100 km ${e.fuel === "Elektrik" ? "enerji" : "yakıt"}`);
+    if (c.liquidity >= 5) r.push("💰 Çok kolay satılır");
+    else if (c.liquidity === 4) r.push("💰 Kolay satılır");
+    if (c.reliab >= 5) r.push("🛡️ Güvenilirliği çok yüksek");
+    if (profile.uses.includes("aile") || /SUV|MPV/.test(c.body)) r.push(`🧳 Bagaj ${g.dims.trunk} L`);
+    if (profile.uses.includes("performans")) r.push(`🏁 ${e.hp} HP, 0-100: ${String(e.acc).replace(".", ",")} sn`);
+    if (auto(e)) r.push(`⚙️ ${e.trans}`);
+    if (c.parts >= 5) r.push("🔧 Parça/servis ucuz");
+    return r.slice(0, 4);
   }
 
   function renderRecs() {
     const budget = +profile.budget || Infinity;
+    const bmin = +profile.budgetMin || 0;
     const list = [];
     CARS.forEach(c => {
+      if (profile.bodies.length && !profile.bodies.includes(c.body)) return;
       let best = null;
       yearsOf(c).forEach(y => {
+        if (y < profile.minYear) return;
         const g = genOf(c, y);
         g.engines.forEach((e, ei) => {
-          if (profile.auto && !auto(e)) return;
+          if (profile.gear === "auto" && !auto(e)) return;
+          if (profile.gear === "manual" && auto(e)) return;
+          if (profile.fuels.length && !profile.fuels.includes(fuelCat(e.fuel))) return;
           const v = valuation(c, g, e, y, "");
-          if (v.fair > budget) return;
-          const sc = fitScore(c, g, e) + (y - 2012) * 0.6;     // yeni yıl hafif avantaj
-          if (!best || sc > best.sc) best = { c, g, e, ei, y, v, sc, fit: fitScore(c, g, e) };
+          if (v.fair > budget || v.fair < bmin) return;
+          const fit = fitScore(c, g, e);
+          const sc = fit + (y - 2006) * 0.5;                 // yeni model yılı hafif avantaj
+          if (!best || sc > best.sc) best = { c, g, e, ei, y, v, sc, fit };
         });
       });
       if (best) list.push(best);
     });
     list.sort((a, b) => b.sc - a.sc);
-    const top = list.slice(0, 6);
-    $("#recs").innerHTML = top.length ? `<h3>Profilinize en uygun araçlar${isFinite(budget) ? ` (≤ ${tl(budget)})` : ""}</h3>
-      <div class="rec-grid">${top.map(x => `<button class="rec" data-id="${x.c.id}" data-y="${x.y}" data-e="${x.ei}">
-        <span class="rec-fit" style="--p:${x.fit}">${x.fit}</span>
-        <b>${x.c.brand} ${x.c.model}</b><small>${x.y} · ${x.e.name}</small><span class="rec-p">≈ ${tl(x.v.fair)}</span></button>`).join("")}</div>
-      <p class="hint">Bir öneriye tıklayınca karşılaştırmaya eklenir.</p>`
-      : `<p class="hint">Bu bütçe/filtre ile uygun araç bulunamadı.</p>`;
-    $("#recs").querySelectorAll(".rec").forEach(b => b.onclick = () => {
+    // çeşitlilik: aynı markadan en fazla 2
+    const top = [], perBrand = {};
+    for (const x of list) { if ((perBrand[x.c.brand] || 0) >= 2) continue; perBrand[x.c.brand] = (perBrand[x.c.brand] || 0) + 1; top.push(x); if (top.length === 5) break; }
+    $("#recs").innerHTML = top.length ? `<h3>Size önerdiğimiz 5 araç${isFinite(budget) ? ` (≤ ${tl(budget)})` : ""}</h3>
+      <div class="rec5">${top.map((x, i) => {
+        const pr = { car: x.c, gen: x.g, eng: x.e, val: x.v, s: { km: "" } };
+        const o = ownership(pr), k = kmInfo(pr), ng = negotiation(pr);
+        return `<article class="rc">
+          <div class="rc-img" data-i="${i}"><span class="rc-rank">#${i + 1}</span><span class="rec-fit" style="--p:${x.fit}">${x.fit}</span></div>
+          <div class="rc-b">
+            <b class="rc-t">${x.c.brand} ${x.c.model}</b>
+            <small>${x.y} · ${x.e.name} · ${x.e.fuel} · ${x.c.body}</small>
+            <div class="rc-p">≈ ${tl(x.v.fair)} <small>(${tl(x.v.low)} – ${tl(x.v.high)})</small></div>
+            <ul class="rc-why">${reasons(x).map(t => `<li>${t}</li>`).join("")}</ul>
+            <div class="rc-mini"><span>Pazarlık hedefi <b>${tl(ng.target)}</b></span><span>Bakım+kasko/yıl <b>${tl(o.yearly)}</b></span><span>Kolay satış <b>≤ ${num(k.easy)} km</b></span></div>
+            <button class="btn sm rc-add" data-id="${x.c.id}" data-y="${x.y}" data-e="${x.ei}">Karşılaştırmaya ekle</button>
+          </div></article>`;
+      }).join("")}</div>`
+      : `<p class="hint">Bu kriterlerle uygun araç bulunamadı. Bütçeyi, yakıt/kasa seçimini veya en eski model yılını genişletin.</p>`;
+    top.forEach((x, i) => imageFor(x.g, x.c).then(src => { const el = $(`#recs .rc-img[data-i="${i}"]`); if (src && el) el.style.backgroundImage = `url("${src}")`; }));
+    $("#recs").querySelectorAll(".rc-add").forEach(b => b.onclick = () => {
       const item = { carId: b.dataset.id, year: +b.dataset.y, eng: +b.dataset.e, ask: "", km: "", body: "", fuel: "" };
       if (slots.length >= MAX) slots[MAX - 1] = item; else slots.push(item);
       renderSlots(); renderResults(); $("#sonuc").scrollIntoView({ behavior: "smooth" });
