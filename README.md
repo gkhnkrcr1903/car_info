@@ -42,3 +42,6 @@ Tüm araçlar ve fiyatlar `js/data.js` içindedir. Fiyatlar **tahminidir** (Aral
 ```
 python tools/fetch_market.py <model-listesi.json> [--merge]
 ```
+
+## Piyasadan otomatik motor/şanzıman seçenekleri
+`data/market.json` her model için piyasada görülen motor/yakıt/şanzıman kombinasyonlarını (yıl aralığı, ilan sayısı, fiyat aralığı) da tutar; bu tablo araç kartında ve öneri detayında gösterilir. Uygulamada olmayan ve en az 40 ilanla görülen kombinasyonlar `node tools/build_engines.js` ile `js/data-auto.js` dosyasına eklenir (teknik değerler aynı motorun uygulamadaki eşinden alınır).

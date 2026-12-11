@@ -281,3 +281,10 @@ table.show-all tr.same { display: table-row; }
 .src-g.ds { grid-column: 1 / -1; }
 .src-g.ds td { font-size: .84rem; vertical-align: top; }
 .src-g.ds td small { color: var(--muted); }
+
+/* v7: piyasa motor tablosu */
+.mkt-eng .tbl-wrap { overflow-x: auto; }
+.mkt-eng th { text-align: left; font-size: .8rem; opacity: .75; padding: 4px 6px; }
+.mkt-eng td { padding: 4px 6px; font-size: .85rem; white-space: nowrap; }
+.mkt-eng tr.hit td { background: rgba(56, 189, 248, .12); font-weight: 600; }
+.src-l { font-size: .75rem; opacity: .8; margin-top: 2px; }

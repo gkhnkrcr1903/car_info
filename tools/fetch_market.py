@@ -23,6 +23,11 @@ def _get(u):
     except Exception as e: return None
 def text(s):
     t=re.sub(r'<script.*?</script>|<style.*?</style>','',s,flags=re.S); t=html.unescape(re.sub(r'<[^>]+>',' ',t)); return re.sub(r'\s+',' ',t)
+def clean(n):
+    n=n.strip(); m=re.search(r'\d\.\d.*$',n)
+    if m: return m.group(0)
+    w=n.replace('—','').split()
+    return w[-1] if w and re.search(r'\d',w[-1]) else ' '.join(w[-2:])
 num=lambda s:int(s.replace('.',''))
 mp = os.path.join(ROOT,'data','market.json')
 old = json.load(open(mp,encoding='utf-8'))['models'] if os.path.exists(mp) and '--merge' in sys.argv else {}
@@ -41,7 +46,9 @@ for m in models:
         yrs=re.findall(r'(\d{4}) (\d+) versiyon · ortanca ([\d.]+) TL ([\d.]+) TL – ([\d.]+) TL',t)
         if yrs:
             km={y:int(k.replace('.','')) for y,_,k in re.findall(r'(\d{4}) ([\d.]+) (\d[\d.]*) bin km',t)}
-            got={"url":u,"years":{y:{"med":num(md),"lo":num(lo),"hi":num(hi),"n":int(n),**({"km":km[y]*1000} if y in km else {})} for y,n,md,lo,hi in yrs}}
+            eng=[{"name":clean(nm),"fuel":fu,"trans":tr,"from":int(y1),"to":int(y2),"lo":num(lo),"hi":num(hi),"n":num(n)}
+                 for nm,fu,tr,y1,y2,lo,hi,n in re.findall(r'((?:[\w\-\.\/]+ ){1,5}?)(Benzin\+LPG|Benzin|Dizel|Hibrit|Elektrik|Plug-in Hibrit) (Manuel|Otomatik|Yarı Otomatik) (\d{4})–(\d{4}) ([\d.]+) TL – ([\d.]+) TL \d+/100 ([\d.]+)',t.split('MODEL YILLARI')[0])]
+            got={"url":u,"engines":eng,"years":{y:{"med":num(md),"lo":num(lo),"hi":num(hi),"n":int(n),**({"km":km[y]*1000} if y in km else {})} for y,n,md,lo,hi in yrs}}
             break
     out[m['id']]=got
     print(m['id'], 'OK '+got['url'] if got else 'YOK', flush=True)

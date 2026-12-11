@@ -4,6 +4,88 @@
  "models": {
   "fiat-egea": {
    "url": "https://otokarar.net/model/fiat/egea",
+   "engines": [
+    {
+     "name": "1.4 Fire",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2025,
+     "lo": 714000,
+     "hi": 1249000,
+     "n": 16391
+    },
+    {
+     "name": "1.4 Fire",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2025,
+     "lo": 700000,
+     "hi": 1150000,
+     "n": 13548
+    },
+    {
+     "name": "1.3 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2024,
+     "lo": 650000,
+     "hi": 1179000,
+     "n": 13403
+    },
+    {
+     "name": "1.6 Multijet",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2026,
+     "lo": 745000,
+     "hi": 1699000,
+     "n": 10362
+    },
+    {
+     "name": "1.6 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2026,
+     "lo": 745000,
+     "hi": 1491000,
+     "n": 2682
+    },
+    {
+     "name": "1.0 Fire",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2020,
+     "to": 2021,
+     "lo": 815000,
+     "hi": 815000,
+     "n": 1353
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2024,
+     "lo": 1099000,
+     "hi": 1238000,
+     "n": 706
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2019,
+     "lo": 754000,
+     "hi": 1310000,
+     "n": 347
+    }
+   ],
    "years": {
     "2026": {
      "med": 1491000,
@@ -93,6 +175,88 @@
   },
   "renault-clio": {
    "url": "https://otokarar.net/model/renault/clio",
+   "engines": [
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1059000,
+     "hi": 1467000,
+     "n": 9723
+    },
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 1037000,
+     "hi": 1356000,
+     "n": 4251
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 404000,
+     "hi": 875000,
+     "n": 3297
+    },
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2025,
+     "lo": 795000,
+     "hi": 1365000,
+     "n": 2085
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2019,
+     "lo": 497000,
+     "hi": 1125000,
+     "n": 1703
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 442000,
+     "hi": 940000,
+     "n": 1381
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 442000,
+     "hi": 808000,
+     "n": 1243
+    },
+    {
+     "name": "0.9 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2020,
+     "lo": 515000,
+     "hi": 835000,
+     "n": 1110
+    }
+   ],
    "years": {
     "2026": {
      "med": 1625000,
@@ -217,6 +381,88 @@
   },
   "renault-megane": {
    "url": "https://otokarar.net/model/renault/megane",
+   "engines": [
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2021,
+     "lo": 599000,
+     "hi": 1400000,
+     "n": 6636
+    },
+    {
+     "name": "1.3 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 1170000,
+     "hi": 1915000,
+     "n": 5363
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 520000,
+     "hi": 1219000,
+     "n": 3603
+    },
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2026,
+     "lo": 1135000,
+     "hi": 2049000,
+     "n": 2452
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 333000,
+     "hi": 1095000,
+     "n": 1872
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 333000,
+     "hi": 1115000,
+     "n": 1694
+    },
+    {
+     "name": "1.3 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2026,
+     "lo": 1148000,
+     "hi": 1535000,
+     "n": 1674
+    },
+    {
+     "name": "1.3 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2023,
+     "lo": 1194000,
+     "hi": 1507000,
+     "n": 1424
+    }
+   ],
    "years": {
     "2026": {
      "med": 1535000,
@@ -341,6 +587,88 @@
   },
   "toyota-corolla": {
    "url": "https://otokarar.net/model/toyota/corolla",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2026,
+     "lo": 1385000,
+     "hi": 2135000,
+     "n": 5665
+    },
+    {
+     "name": "1.8 Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 1301000,
+     "hi": 2290000,
+     "n": 5309
+    },
+    {
+     "name": "1.5",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2025,
+     "lo": 1380000,
+     "hi": 1836000,
+     "n": 2985
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2020,
+     "lo": 696000,
+     "hi": 1679000,
+     "n": 1964
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2009,
+     "to": 2021,
+     "lo": 696000,
+     "hi": 1781000,
+     "n": 1698
+    },
+    {
+     "name": "1.4 D-4D",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 758000,
+     "hi": 1234000,
+     "n": 1261
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 633000,
+     "hi": 1595000,
+     "n": 1256
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 696000,
+     "hi": 1590000,
+     "n": 1084
+    }
+   ],
    "years": {
     "2026": {
      "med": 1750000,
@@ -472,6 +800,88 @@
   },
   "honda-civic": {
    "url": "https://otokarar.net/model/honda/civic",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2009,
+     "to": 2021,
+     "lo": 827000,
+     "hi": 1755000,
+     "n": 4384
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2021,
+     "lo": 975000,
+     "hi": 1704000,
+     "n": 3594
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 740000,
+     "hi": 1695000,
+     "n": 2047
+    },
+    {
+     "name": "1.5 VTEC",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2025,
+     "lo": 1370000,
+     "hi": 2561000,
+     "n": 1321
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 740000,
+     "hi": 1710000,
+     "n": 1097
+    },
+    {
+     "name": "1.6 i-DTEC",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2020,
+     "lo": 1450000,
+     "hi": 1761000,
+     "n": 1045
+    },
+    {
+     "name": "1.6 i-DTEC",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2019,
+     "lo": 1099000,
+     "hi": 1535000,
+     "n": 655
+    },
+    {
+     "name": "1.6i VTEC",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2021,
+     "lo": 949000,
+     "hi": 1755000,
+     "n": 593
+    }
+   ],
    "years": {
     "2025": {
      "med": 2435000,
@@ -596,6 +1006,88 @@
   },
   "vw-golf": {
    "url": "https://otokarar.net/model/volkswagen/golf",
+   "engines": [
+    {
+     "name": "1.6 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2019,
+     "lo": 778000,
+     "hi": 1685000,
+     "n": 2896
+    },
+    {
+     "name": "1.6 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2018,
+     "lo": 755000,
+     "hi": 1466000,
+     "n": 2640
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2017,
+     "to": 2023,
+     "lo": 1095000,
+     "hi": 1409000,
+     "n": 2059
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2019,
+     "lo": 1380000,
+     "hi": 1435000,
+     "n": 1428
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2019,
+     "lo": 778000,
+     "hi": 1685000,
+     "n": 1340
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2016,
+     "lo": 807000,
+     "hi": 1335000,
+     "n": 934
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2009,
+     "to": 2018,
+     "lo": 550000,
+     "hi": 1466000,
+     "n": 874
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 807000,
+     "hi": 1174000,
+     "n": 824
+    }
+   ],
    "years": {
     "2026": {
      "med": 2295000,
@@ -727,6 +1219,88 @@
   },
   "vw-passat": {
    "url": "https://otokarar.net/model/volkswagen/passat",
+   "engines": [
+    {
+     "name": "1.6 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2020,
+     "lo": 1035000,
+     "hi": 2340000,
+     "n": 7691
+    },
+    {
+     "name": "1.4 TSI BlueMotion",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 635000,
+     "hi": 1955000,
+     "n": 5173
+    },
+    {
+     "name": "1.4 TSI BlueMotion",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 895000,
+     "hi": 1575000,
+     "n": 4265
+    },
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2025,
+     "lo": 1700000,
+     "hi": 3750000,
+     "n": 3668
+    },
+    {
+     "name": "1.6 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2018,
+     "lo": 935000,
+     "hi": 1535000,
+     "n": 3493
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2017,
+     "lo": 915000,
+     "hi": 1955000,
+     "n": 1837
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2022,
+     "lo": 761000,
+     "hi": 2325000,
+     "n": 1104
+    },
+    {
+     "name": "2.0 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2021,
+     "lo": 765000,
+     "hi": 2325000,
+     "n": 1036
+    }
+   ],
    "years": {
     "2025": {
      "med": 3750000,
@@ -829,6 +1403,88 @@
   },
   "hyundai-i20": {
    "url": "https://otokarar.net/model/hyundai/i20",
+   "engines": [
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2024,
+     "lo": 595000,
+     "hi": 1520000,
+     "n": 3256
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2024,
+     "lo": 595000,
+     "hi": 1366000,
+     "n": 2454
+    },
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2026,
+     "lo": 1116000,
+     "hi": 1540000,
+     "n": 1770
+    },
+    {
+     "name": "1.4 CRDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 566000,
+     "hi": 1296000,
+     "n": 765
+    },
+    {
+     "name": "1.2 MPI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2025,
+     "lo": 580000,
+     "hi": 1252000,
+     "n": 598
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2023,
+     "lo": 1025000,
+     "hi": 1279000,
+     "n": 559
+    },
+    {
+     "name": "1.2 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2024,
+     "lo": 565000,
+     "hi": 1252000,
+     "n": 500
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2022,
+     "lo": 1065000,
+     "hi": 1286000,
+     "n": 331
+    }
+   ],
    "years": {
     "2026": {
      "med": 1437000,
@@ -953,6 +1609,58 @@
   },
   "hyundai-tucson": {
    "url": "https://otokarar.net/model/hyundai/tucson",
+   "engines": [
+    {
+     "name": "1.6 CRDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2025,
+     "lo": 1496000,
+     "hi": 2869000,
+     "n": 3649
+    },
+    {
+     "name": "1.6 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2026,
+     "lo": 1529000,
+     "hi": 2980000,
+     "n": 1138
+    },
+    {
+     "name": "1.6 T-GDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2023,
+     "lo": 1475000,
+     "hi": 1934000,
+     "n": 554
+    },
+    {
+     "name": "1.6 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2020,
+     "lo": 1590000,
+     "hi": 1700000,
+     "n": 241
+    },
+    {
+     "name": "1.6 T-GDI",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 2563000,
+     "hi": 3232000,
+     "n": 16
+    }
+   ],
    "years": {
     "2026": {
      "med": 2350000,
@@ -1048,6 +1756,88 @@
   },
   "ford-focus": {
    "url": "https://otokarar.net/model/ford/focus",
+   "engines": [
+    {
+     "name": "1.5 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2025,
+     "lo": 1135000,
+     "hi": 1919000,
+     "n": 6659
+    },
+    {
+     "name": "1.5 TDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2023,
+     "lo": 830000,
+     "hi": 1482000,
+     "n": 5252
+    },
+    {
+     "name": "1.6 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 520000,
+     "hi": 1120000,
+     "n": 3049
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 557000,
+     "hi": 1210000,
+     "n": 2492
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 590000,
+     "hi": 1199000,
+     "n": 2463
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 645000,
+     "hi": 1190000,
+     "n": 2388
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 559000,
+     "hi": 1199000,
+     "n": 2023
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2023,
+     "lo": 606000,
+     "hi": 1220000,
+     "n": 853
+    }
+   ],
    "years": {
     "2025": {
      "med": 1919000,
@@ -1165,6 +1955,7 @@
   },
   "peugeot-208": {
    "url": "https://otokarar.net/model/peugeot/208",
+   "engines": [],
    "years": {
     "2024": {
      "med": 1460000,
@@ -1255,6 +2046,88 @@
   },
   "peugeot-3008": {
    "url": "https://otokarar.net/model/peugeot/3008",
+   "engines": [
+    {
+     "name": "1.5 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2024,
+     "lo": 1445000,
+     "hi": 2150000,
+     "n": 6765
+    },
+    {
+     "name": "1.2 Mhev",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 2000000,
+     "hi": 2559000,
+     "n": 1421
+    },
+    {
+     "name": "1.2 MHEV",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 2000000,
+     "hi": 2559000,
+     "n": 1309
+    },
+    {
+     "name": "1.2 PureTech",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2023,
+     "lo": 1324000,
+     "hi": 1830000,
+     "n": 1129
+    },
+    {
+     "name": "1.2 Mhev",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2088000,
+     "hi": 2463000,
+     "n": 700
+    },
+    {
+     "name": "1.6 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2017,
+     "lo": 1100000,
+     "hi": 1565000,
+     "n": 673
+    },
+    {
+     "name": "1.2 Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 2000000,
+     "hi": 2090000,
+     "n": 591
+    },
+    {
+     "name": "1.6 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2019,
+     "lo": 1435000,
+     "hi": 1525000,
+     "n": 505
+    }
+   ],
    "years": {
     "2026": {
      "med": 2559000,
@@ -1379,6 +2252,88 @@
   },
   "dacia-duster": {
    "url": "https://otokarar.net/model/dacia/duster",
+   "engines": [
+    {
+     "name": "1.3 Tce",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1185000,
+     "hi": 1585000,
+     "n": 1121
+    },
+    {
+     "name": "1.5 DCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 760000,
+     "hi": 1185000,
+     "n": 935
+    },
+    {
+     "name": "1.5 BlueDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2024,
+     "lo": 896000,
+     "hi": 1525000,
+     "n": 770
+    },
+    {
+     "name": "1.3 Tce",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2024,
+     "lo": 1109000,
+     "hi": 1365000,
+     "n": 500
+    },
+    {
+     "name": "1.0 Tce",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2020,
+     "to": 2024,
+     "lo": 989000,
+     "hi": 1374000,
+     "n": 444
+    },
+    {
+     "name": "1.0 Tce",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2023,
+     "lo": 975000,
+     "hi": 1165000,
+     "n": 317
+    },
+    {
+     "name": "1.6 Sce",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2018,
+     "to": 2020,
+     "lo": 972000,
+     "hi": 1140000,
+     "n": 275
+    },
+    {
+     "name": "1.5 DCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2018,
+     "lo": 950000,
+     "hi": 1330000,
+     "n": 240
+    }
+   ],
    "years": {
     "2024": {
      "med": 1395000,
@@ -1488,6 +2443,88 @@
   },
   "opel-corsa": {
    "url": "https://otokarar.net/model/opel/corsa",
+   "engines": [
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2009,
+     "to": 2025,
+     "lo": 445000,
+     "hi": 1435000,
+     "n": 2750
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2019,
+     "lo": 615000,
+     "hi": 1200000,
+     "n": 806
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2019,
+     "lo": 602000,
+     "hi": 1043000,
+     "n": 759
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2026,
+     "lo": 616000,
+     "hi": 1350000,
+     "n": 696
+    },
+    {
+     "name": "1.3 CDTI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 450000,
+     "hi": 1010000,
+     "n": 538
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 625000,
+     "hi": 970000,
+     "n": 366
+    },
+    {
+     "name": "1.3 CDTI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2017,
+     "lo": 550000,
+     "hi": 1010000,
+     "n": 301
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 566000,
+     "hi": 870000,
+     "n": 237
+    }
+   ],
    "years": {
     "2026": {
      "med": 1425000,
@@ -1619,6 +2656,88 @@
   },
   "skoda-octavia": {
    "url": "https://otokarar.net/model/skoda/octavia",
+   "engines": [
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2019,
+     "lo": 685000,
+     "hi": 1510000,
+     "n": 2034
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 645000,
+     "hi": 1300000,
+     "n": 1018
+    },
+    {
+     "name": "1.5 Mhev",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 1830000,
+     "hi": 2435000,
+     "n": 558
+    },
+    {
+     "name": "1.5 e-Tec",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2024,
+     "lo": 1377000,
+     "hi": 2099000,
+     "n": 499
+    },
+    {
+     "name": "1.5 e-Tec",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2024,
+     "lo": 1484000,
+     "hi": 1900000,
+     "n": 456
+    },
+    {
+     "name": "1.5 Mhev",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2030000,
+     "hi": 2411000,
+     "n": 451
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2016,
+     "lo": 870000,
+     "hi": 1183000,
+     "n": 384
+    },
+    {
+     "name": "1.0 e-Tec",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2024,
+     "lo": 1270000,
+     "hi": 1787000,
+     "n": 338
+    }
+   ],
    "years": {
     "2026": {
      "med": 2435000,
@@ -1743,6 +2862,68 @@
   },
   "bmw-3": {
    "url": "https://otokarar.net/model/bmw/3-serisi",
+   "engines": [
+    {
+     "name": "320i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2026,
+     "lo": 806000,
+     "hi": 5230000,
+     "n": 10336
+    },
+    {
+     "name": "320d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2022,
+     "lo": 825000,
+     "hi": 4205000,
+     "n": 5420
+    },
+    {
+     "name": "318i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1400000,
+     "hi": 1859000,
+     "n": 2430
+    },
+    {
+     "name": "316i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2015,
+     "lo": 895000,
+     "hi": 1849000,
+     "n": 2378
+    },
+    {
+     "name": "320i",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2016,
+     "lo": 803000,
+     "hi": 1562000,
+     "n": 87
+    },
+    {
+     "name": "316i",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2012,
+     "lo": 806000,
+     "hi": 1224000,
+     "n": 79
+    }
+   ],
    "years": {
     "2026": {
      "med": 4235000,
@@ -1867,6 +3048,78 @@
   },
   "mercedes-c": {
    "url": "https://otokarar.net/model/mercedes-benz/c-serisi",
+   "engines": [
+    {
+     "name": "180",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2022,
+     "lo": 1241000,
+     "hi": 3679000,
+     "n": 4965
+    },
+    {
+     "name": "C 200 d BlueTEC",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2018,
+     "lo": 1340000,
+     "hi": 2350000,
+     "n": 4154
+    },
+    {
+     "name": "200",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2026,
+     "lo": 2795000,
+     "hi": 4950000,
+     "n": 3128
+    },
+    {
+     "name": "200 D",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2021,
+     "lo": 1625000,
+     "hi": 3525000,
+     "n": 3090
+    },
+    {
+     "name": "200",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2025,
+     "lo": 1650000,
+     "hi": 4800000,
+     "n": 2723
+    },
+    {
+     "name": "180",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2009,
+     "to": 2013,
+     "lo": 1043000,
+     "hi": 1513000,
+     "n": 1372
+    },
+    {
+     "name": "2.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 6812000,
+     "hi": 9093000,
+     "n": 16
+    }
+   ],
    "years": {
     "2026": {
      "med": 4950000,
@@ -1997,6 +3250,88 @@
   },
   "kia-sportage": {
    "url": "https://otokarar.net/model/kia/sportage",
+   "engines": [
+    {
+     "name": "1.6 CRDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2024,
+     "lo": 1425000,
+     "hi": 2410000,
+     "n": 1214
+    },
+    {
+     "name": "1.6 GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2019,
+     "lo": 985000,
+     "hi": 1560000,
+     "n": 756
+    },
+    {
+     "name": "1.6 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2026,
+     "lo": 1431000,
+     "hi": 2928000,
+     "n": 700
+    },
+    {
+     "name": "1.6 GDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 975000,
+     "hi": 1415000,
+     "n": 643
+    },
+    {
+     "name": "1.6 GDI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2021,
+     "lo": 900000,
+     "hi": 1449000,
+     "n": 568
+    },
+    {
+     "name": "1.6 GDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2021,
+     "lo": 890000,
+     "hi": 1419000,
+     "n": 482
+    },
+    {
+     "name": "1.6 T-GDI",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 1998000,
+     "hi": 2347000,
+     "n": 421
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2017,
+     "lo": 985000,
+     "hi": 1449000,
+     "n": 340
+    }
+   ],
    "years": {
     "2026": {
      "med": 2245000,
@@ -2120,6 +3455,48 @@
   },
   "citroen-celysee": {
    "url": "https://otokarar.net/model/citroen/c-elys-e",
+   "engines": [
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2017,
+     "to": 2024,
+     "lo": 729000,
+     "hi": 1039000,
+     "n": 487
+    },
+    {
+     "name": "1.6 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2018,
+     "lo": 525000,
+     "hi": 849000,
+     "n": 339
+    },
+    {
+     "name": "1.2 VTi",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2016,
+     "lo": 557000,
+     "hi": 756000,
+     "n": 27
+    },
+    {
+     "name": "1.2 VTi",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2015,
+     "lo": 469000,
+     "hi": 756000,
+     "n": 27
+    }
+   ],
    "years": {
     "2024": {
      "med": 1039000,
@@ -2216,6 +3593,68 @@
   },
   "fiat-linea": {
    "url": "https://otokarar.net/model/fiat/linea",
+   "engines": [
+    {
+     "name": "1.3 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 369000,
+     "hi": 615000,
+     "n": 2033
+    },
+    {
+     "name": "1.3 Multijet",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2012,
+     "lo": 370000,
+     "hi": 438000,
+     "n": 206
+    },
+    {
+     "name": "1.4 Fire",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 394000,
+     "hi": 630000,
+     "n": 182
+    },
+    {
+     "name": "1.4 Fire",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 480000,
+     "hi": 625000,
+     "n": 169
+    },
+    {
+     "name": "1.6 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2014,
+     "lo": 290000,
+     "hi": 728000,
+     "n": 46
+    },
+    {
+     "name": "1.4 Turbo",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 408000,
+     "hi": 515000,
+     "n": 8
+    }
+   ],
    "years": {
     "2017": {
      "med": 585000,
@@ -2277,6 +3716,78 @@
   },
   "fiat-punto": {
    "url": "https://otokarar.net/model/fiat/punto",
+   "engines": [
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2013,
+     "lo": 570000,
+     "hi": 674000,
+     "n": 333
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 480000,
+     "hi": 902000,
+     "n": 307
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2013,
+     "lo": 570000,
+     "hi": 674000,
+     "n": 307
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 500000,
+     "hi": 800000,
+     "n": 264
+    },
+    {
+     "name": "1.3 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 503000,
+     "hi": 689000,
+     "n": 255
+    },
+    {
+     "name": "1.2",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 436000,
+     "hi": 570000,
+     "n": 249
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 497000,
+     "hi": 649000,
+     "n": 27
+    }
+   ],
    "years": {
     "2017": {
      "med": 800000,
@@ -2336,6 +3847,88 @@
   },
   "renault-symbol": {
    "url": "https://otokarar.net/model/renault/symbol",
+   "engines": [
+    {
+     "name": "1.5 DCI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 350000,
+     "hi": 882000,
+     "n": 1114
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 440000,
+     "hi": 585000,
+     "n": 501
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2016,
+     "lo": 433000,
+     "hi": 585000,
+     "n": 424
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 439000,
+     "hi": 596000,
+     "n": 160
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 460000,
+     "hi": 596000,
+     "n": 80
+    },
+    {
+     "name": "0.9 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2017,
+     "to": 2020,
+     "lo": 482000,
+     "hi": 695000,
+     "n": 61
+    },
+    {
+     "name": "0.9 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2020,
+     "lo": 636000,
+     "hi": 680000,
+     "n": 61
+    },
+    {
+     "name": "0.9 TCe Turbo",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2019,
+     "lo": 468000,
+     "hi": 525000,
+     "n": 49
+    }
+   ],
    "years": {
     "2020": {
      "med": 671000,
@@ -2418,6 +4011,38 @@
   },
   "renault-taliant": {
    "url": "https://otokarar.net/model/renault/taliant",
+   "engines": [
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2024,
+     "lo": 765000,
+     "hi": 1099000,
+     "n": 284
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2024,
+     "lo": 749000,
+     "hi": 1066000,
+     "n": 211
+    },
+    {
+     "name": "1.0 Sce",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2022,
+     "lo": 765000,
+     "hi": 895000,
+     "n": 17
+    }
+   ],
    "years": {
     "2024": {
      "med": 1099000,
@@ -2451,6 +4076,88 @@
   },
   "renault-captur": {
    "url": "https://otokarar.net/model/renault/captur",
+   "engines": [
+    {
+     "name": "1.3 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 1387000,
+     "hi": 2106000,
+     "n": 336
+    },
+    {
+     "name": "1.3 TCe",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1295000,
+     "hi": 1995000,
+     "n": 325
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2019,
+     "lo": 1075000,
+     "hi": 1380000,
+     "n": 138
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2018,
+     "lo": 776000,
+     "hi": 1251000,
+     "n": 137
+    },
+    {
+     "name": "0.9",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2014,
+     "lo": 776000,
+     "hi": 889000,
+     "n": 37
+    },
+    {
+     "name": "0.9",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2018,
+     "lo": 776000,
+     "hi": 1129000,
+     "n": 28
+    },
+    {
+     "name": "1.2 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2018,
+     "lo": 889000,
+     "hi": 1314000,
+     "n": 20
+    },
+    {
+     "name": "1.2 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2017,
+     "lo": 940000,
+     "hi": 1150000,
+     "n": 10
+    }
+   ],
    "years": {
     "2026": {
      "med": 1995000,
@@ -2551,66 +4258,273 @@
    }
   },
   "dacia-sandero": {
-   "url": "https://otokarar.net/model/dacia/sandero-stepway",
+   "url": "https://otokarar.net/model/dacia/sandero",
+   "engines": [
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 482000,
+     "hi": 933000,
+     "n": 556
+    },
+    {
+     "name": "0.9 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2020,
+     "lo": 632000,
+     "hi": 949000,
+     "n": 472
+    },
+    {
+     "name": "0.9 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2020,
+     "lo": 632000,
+     "hi": 938000,
+     "n": 292
+    },
+    {
+     "name": "1.5 BlueDCI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2020,
+     "lo": 690000,
+     "hi": 933000,
+     "n": 288
+    },
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2025,
+     "lo": 1068000,
+     "hi": 1385000,
+     "n": 165
+    },
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2026,
+     "lo": 845000,
+     "hi": 1210000,
+     "n": 63
+    },
+    {
+     "name": "0.9 TCe Turbo",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2020,
+     "lo": 800000,
+     "hi": 949000,
+     "n": 62
+    },
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2022,
+     "lo": 1008000,
+     "hi": 1105000,
+     "n": 62
+    }
+   ],
    "years": {
     "2026": {
-     "med": 1636000,
-     "lo": 1579000,
-     "hi": 1636000,
-     "n": 3,
-     "km": 6000
+     "med": 1206000,
+     "lo": 1206000,
+     "hi": 1206000,
+     "n": 1
     },
     "2025": {
-     "med": 1345000,
-     "lo": 1225000,
-     "hi": 1359000,
-     "n": 10,
-     "km": 26000
+     "med": 1250000,
+     "lo": 1210000,
+     "hi": 1303000,
+     "n": 9,
+     "km": 7000
     },
     "2024": {
-     "med": 1270000,
-     "lo": 1265000,
-     "hi": 1299000,
-     "n": 3,
-     "km": 30000
+     "med": 1335000,
+     "lo": 1270000,
+     "hi": 1385000,
+     "n": 3
     },
     "2023": {
-     "med": 1175000,
-     "lo": 999000,
-     "hi": 1275000,
-     "n": 8,
-     "km": 62000
-    },
-    "2022": {
-     "med": 965000,
-     "lo": 940000,
-     "hi": 1179000,
-     "n": 11,
-     "km": 68000
-    },
-    "2021": {
-     "med": 1145000,
-     "lo": 949000,
-     "hi": 1146000,
-     "n": 8,
+     "med": 1090000,
+     "lo": 1088000,
+     "hi": 1090000,
+     "n": 5,
      "km": 73000
     },
+    "2022": {
+     "med": 1099000,
+     "lo": 1076000,
+     "hi": 1110000,
+     "n": 8,
+     "km": 83000
+    },
+    "2021": {
+     "med": 845000,
+     "lo": 808000,
+     "hi": 1129000,
+     "n": 11,
+     "km": 85000
+    },
     "2020": {
-     "med": 950000,
-     "lo": 950000,
-     "hi": 950000,
-     "n": 1
+     "med": 933000,
+     "lo": 637000,
+     "hi": 949000,
+     "n": 12,
+     "km": 107000
+    },
+    "2019": {
+     "med": 778000,
+     "lo": 662000,
+     "hi": 910000,
+     "n": 11,
+     "km": 146000
+    },
+    "2018": {
+     "med": 884000,
+     "lo": 570000,
+     "hi": 928000,
+     "n": 10,
+     "km": 123000
     },
     "2017": {
-     "med": 850000,
-     "lo": 850000,
-     "hi": 850000,
-     "n": 1
+     "med": 800000,
+     "lo": 509000,
+     "hi": 899000,
+     "n": 14,
+     "km": 134000
+    },
+    "2016": {
+     "med": 812000,
+     "lo": 600000,
+     "hi": 835000,
+     "n": 13,
+     "km": 143000
+    },
+    "2015": {
+     "med": 775000,
+     "lo": 761000,
+     "hi": 775000,
+     "n": 4,
+     "km": 168000
+    },
+    "2014": {
+     "med": 764000,
+     "lo": 536000,
+     "hi": 764000,
+     "n": 7,
+     "km": 170000
+    },
+    "2013": {
+     "med": 632000,
+     "lo": 580000,
+     "hi": 690000,
+     "n": 13,
+     "km": 187000
+    },
+    "2012": {
+     "med": 675000,
+     "lo": 453000,
+     "hi": 690000,
+     "n": 12,
+     "km": 201000
+    },
+    "2011": {
+     "med": 524000,
+     "lo": 482000,
+     "hi": 621000,
+     "n": 12,
+     "km": 210000
+    },
+    "2010": {
+     "med": 593000,
+     "lo": 540000,
+     "hi": 610000,
+     "n": 6,
+     "km": 179000
     }
    }
   },
   "toyota-auris": {
    "url": "https://otokarar.net/model/toyota/auris",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 765000,
+     "hi": 1490000,
+     "n": 139
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 765000,
+     "hi": 1520000,
+     "n": 125
+    },
+    {
+     "name": "1.4 D-4D",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 630000,
+     "hi": 1586000,
+     "n": 104
+    },
+    {
+     "name": "1.4 D-4D",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2015,
+     "lo": 710000,
+     "hi": 1214000,
+     "n": 94
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 742000,
+     "hi": 1487000,
+     "n": 57
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 765000,
+     "hi": 1586000,
+     "n": 46
+    }
+   ],
    "years": {
     "2018": {
      "med": 1450000,
@@ -2679,6 +4593,7 @@
   },
   "toyota-chr": {
    "url": "https://otokarar.net/model/toyota/c-hr",
+   "engines": [],
    "years": {
     "2026": {
      "med": 2115000,
@@ -2750,6 +4665,28 @@
   },
   "honda-city": {
    "url": "https://otokarar.net/model/honda/city",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1245000,
+     "hi": 1431000,
+     "n": 186
+    },
+    {
+     "name": "1.5",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1219000,
+     "hi": 1400000,
+     "n": 96
+    }
+   ],
    "years": {
     "2024": {
      "med": 1430000,
@@ -2795,6 +4732,18 @@
   },
   "honda-hrv": {
    "url": "https://otokarar.net/model/honda/hr-v",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2026,
+     "lo": 1920000,
+     "hi": 2530000,
+     "n": 544
+    }
+   ],
    "years": {
     "2026": {
      "med": 2530000,
@@ -2872,6 +4821,88 @@
   },
   "vw-polo": {
    "url": "https://otokarar.net/model/volkswagen/polo",
+   "engines": [
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2016,
+     "lo": 696000,
+     "hi": 1731000,
+     "n": 2205
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2025,
+     "lo": 1135000,
+     "hi": 1615000,
+     "n": 2137
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2020,
+     "lo": 696000,
+     "hi": 1418000,
+     "n": 1702
+    },
+    {
+     "name": "1.4 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2017,
+     "lo": 955000,
+     "hi": 1025000,
+     "n": 1638
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 609000,
+     "hi": 998000,
+     "n": 1592
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2023,
+     "lo": 511000,
+     "hi": 1335000,
+     "n": 1347
+    },
+    {
+     "name": "1.4 TDI BlueMotion",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2015,
+     "lo": 628000,
+     "hi": 958000,
+     "n": 818
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2017,
+     "lo": 899000,
+     "hi": 1115000,
+     "n": 587
+    }
+   ],
    "years": {
     "2025": {
      "med": 1615000,
@@ -2989,6 +5020,88 @@
   },
   "vw-jetta": {
    "url": "https://otokarar.net/model/volkswagen/jetta",
+   "engines": [
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2017,
+     "lo": 636000,
+     "hi": 1137000,
+     "n": 2182
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2015,
+     "lo": 429000,
+     "hi": 1215000,
+     "n": 1946
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 429000,
+     "hi": 1085000,
+     "n": 1946
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2015,
+     "lo": 885000,
+     "hi": 1210000,
+     "n": 1363
+    },
+    {
+     "name": "1.2 TSI BlueMotion",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2017,
+     "lo": 963000,
+     "hi": 1137000,
+     "n": 788
+    },
+    {
+     "name": "1.2 TSI BlueMotion",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2017,
+     "lo": 1149000,
+     "hi": 1300000,
+     "n": 753
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2017,
+     "lo": 457000,
+     "hi": 1388000,
+     "n": 526
+    },
+    {
+     "name": "1.4 TSI BlueMotion",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2017,
+     "lo": 1100000,
+     "hi": 1235000,
+     "n": 360
+    }
+   ],
    "years": {
     "2017": {
      "med": 1235000,
@@ -3050,6 +5163,38 @@
   },
   "vw-troc": {
    "url": "https://otokarar.net/model/volkswagen/t-roc",
+   "engines": [
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2025,
+     "lo": 1699000,
+     "hi": 2355000,
+     "n": 2293
+    },
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 1811000,
+     "hi": 1909000,
+     "n": 281
+    },
+    {
+     "name": "1.5 eTSI",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 2345000,
+     "hi": 2375000,
+     "n": 18
+    }
+   ],
    "years": {
     "2026": {
      "med": 2380000,
@@ -3111,6 +5256,88 @@
   },
   "vw-caddy": {
    "url": "https://otokarar.net/model/volkswagen/caddy",
+   "engines": [
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2026,
+     "lo": 645000,
+     "hi": 2060000,
+     "n": 5344
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2023,
+     "lo": 787000,
+     "hi": 1515000,
+     "n": 2331
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2015,
+     "lo": 635000,
+     "hi": 900000,
+     "n": 1250
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2015,
+     "lo": 695000,
+     "hi": 1050000,
+     "n": 675
+    },
+    {
+     "name": "1.9 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 485000,
+     "hi": 592000,
+     "n": 253
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2017,
+     "to": 2018,
+     "lo": 938000,
+     "hi": 1042000,
+     "n": 111
+    },
+    {
+     "name": "1.9 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2011,
+     "lo": 550000,
+     "hi": 579000,
+     "n": 92
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 592000,
+     "hi": 674000,
+     "n": 88
+    }
+   ],
    "years": {
     "2026": {
      "med": 2060000,
@@ -3234,33 +5461,182 @@
    }
   },
   "hyundai-accent": {
-   "url": "https://otokarar.net/model/hyundai/accent-era",
+   "url": "https://otokarar.net/model/hyundai/accent-blue",
+   "engines": [
+    {
+     "name": "1.6 CRDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2018,
+     "lo": 535000,
+     "hi": 969000,
+     "n": 289
+    },
+    {
+     "name": "1.6 CRDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2018,
+     "lo": 610000,
+     "hi": 1025000,
+     "n": 257
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2016,
+     "lo": 510000,
+     "hi": 880000,
+     "n": 64
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2015,
+     "lo": 648000,
+     "hi": 961000,
+     "n": 48
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2013,
+     "lo": 648000,
+     "hi": 789000,
+     "n": 48
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2015,
+     "lo": 650000,
+     "hi": 986000,
+     "n": 32
+    }
+   ],
    "years": {
+    "2018": {
+     "med": 969000,
+     "lo": 935000,
+     "hi": 985000,
+     "n": 7,
+     "km": 188000
+    },
+    "2017": {
+     "med": 975000,
+     "lo": 949000,
+     "hi": 1025000,
+     "n": 6,
+     "km": 199000
+    },
+    "2016": {
+     "med": 860000,
+     "lo": 839000,
+     "hi": 880000,
+     "n": 11,
+     "km": 202000
+    },
+    "2015": {
+     "med": 749000,
+     "lo": 745000,
+     "hi": 998000,
+     "n": 13,
+     "km": 210000
+    },
+    "2014": {
+     "med": 726000,
+     "lo": 535000,
+     "hi": 800000,
+     "n": 19,
+     "km": 227000
+    },
+    "2013": {
+     "med": 630000,
+     "lo": 510000,
+     "hi": 789000,
+     "n": 19,
+     "km": 230000
+    },
     "2012": {
-     "med": 425000,
-     "lo": 388000,
-     "hi": 810000,
-     "n": 18,
-     "km": 234000
+     "med": 648000,
+     "lo": 600000,
+     "hi": 720000,
+     "n": 24,
+     "km": 225000
     },
     "2011": {
-     "med": 509000,
-     "lo": 390000,
-     "hi": 600000,
-     "n": 29,
-     "km": 239000
-    },
-    "2010": {
-     "med": 442000,
-     "lo": 390000,
-     "hi": 645000,
-     "n": 35,
-     "km": 248000
+     "med": 690000,
+     "lo": 610000,
+     "hi": 820000,
+     "n": 11,
+     "km": 233000
     }
    }
   },
   "hyundai-i30": {
    "url": "https://otokarar.net/model/hyundai/i30",
+   "engines": [
+    {
+     "name": "1.6 CRDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 590000,
+     "hi": 1363000,
+     "n": 128
+    },
+    {
+     "name": "1.6 CRDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 580000,
+     "hi": 1310000,
+     "n": 119
+    },
+    {
+     "name": "1.6 GDi",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2015,
+     "lo": 721000,
+     "hi": 1008000,
+     "n": 30
+    },
+    {
+     "name": "1.6 GDi",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2017,
+     "lo": 721000,
+     "hi": 1275000,
+     "n": 29
+    },
+    {
+     "name": "1.6 GDi",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 721000,
+     "hi": 1008000,
+     "n": 25
+    }
+   ],
    "years": {
     "2026": {
      "med": 2000000,
@@ -3341,6 +5717,68 @@
   },
   "hyundai-bayon": {
    "url": "https://otokarar.net/model/hyundai/bayon",
+   "engines": [
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2026,
+     "lo": 1333000,
+     "hi": 1625000,
+     "n": 1126
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1280000,
+     "hi": 1555000,
+     "n": 1011
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1302000,
+     "hi": 1567000,
+     "n": 896
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1150000,
+     "hi": 1379000,
+     "n": 337
+    },
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 1333000,
+     "hi": 1513000,
+     "n": 302
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2022,
+     "lo": 1159000,
+     "hi": 1370000,
+     "n": 113
+    }
+   ],
    "years": {
     "2026": {
      "med": 1550000,
@@ -3388,6 +5826,88 @@
   },
   "ford-fiesta": {
    "url": "https://otokarar.net/model/ford/fiesta",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2017,
+     "lo": 577000,
+     "hi": 1070000,
+     "n": 265
+    },
+    {
+     "name": "1.5 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2020,
+     "lo": 592000,
+     "hi": 1050000,
+     "n": 265
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2017,
+     "lo": 577000,
+     "hi": 1048000,
+     "n": 187
+    },
+    {
+     "name": "1.4 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 445000,
+     "hi": 660000,
+     "n": 173
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2023,
+     "lo": 733000,
+     "hi": 1370000,
+     "n": 134
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2012,
+     "lo": 507000,
+     "hi": 919000,
+     "n": 133
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2012,
+     "lo": 507000,
+     "hi": 919000,
+     "n": 94
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 593000,
+     "hi": 1060000,
+     "n": 63
+    }
+   ],
    "years": {
     "2023": {
      "med": 1370000,
@@ -3482,6 +6002,48 @@
   },
   "ford-puma": {
    "url": "https://otokarar.net/model/ford/puma",
+   "engines": [
+    {
+     "name": "1.0 EcoBoost Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2026,
+     "lo": 1589000,
+     "hi": 2025000,
+     "n": 248
+    },
+    {
+     "name": "1.0 EcoBoost Hybrid",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2026,
+     "lo": 1345000,
+     "hi": 1940000,
+     "n": 208
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2024,
+     "lo": 1309000,
+     "hi": 1429000,
+     "n": 173
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1220000,
+     "hi": 1425000,
+     "n": 16
+    }
+   ],
    "years": {
     "2026": {
      "med": 1940000,
@@ -3536,6 +6098,58 @@
   },
   "peugeot-301": {
    "url": "https://otokarar.net/model/peugeot/301",
+   "engines": [
+    {
+     "name": "1.6 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2018,
+     "lo": 446000,
+     "hi": 785000,
+     "n": 444
+    },
+    {
+     "name": "1.6 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2018,
+     "to": 2019,
+     "lo": 699000,
+     "hi": 785000,
+     "n": 111
+    },
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2020,
+     "lo": 759000,
+     "hi": 780000,
+     "n": 102
+    },
+    {
+     "name": "1.2 PureTech",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2019,
+     "lo": 454000,
+     "hi": 731000,
+     "n": 28
+    },
+    {
+     "name": "1.2 PureTech",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2019,
+     "lo": 454000,
+     "hi": 656000,
+     "n": 14
+    }
+   ],
    "years": {
     "2020": {
      "med": 759000,
@@ -3604,6 +6218,38 @@
   },
   "peugeot-207": {
    "url": "https://otokarar.net/model/peugeot/207",
+   "engines": [
+    {
+     "name": "1.4 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 545000,
+     "hi": 815000,
+     "n": 84
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 489000,
+     "hi": 690000,
+     "n": 36
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 489000,
+     "hi": 585000,
+     "n": 24
+    }
+   ],
    "years": {
     "2012": {
      "med": 632000,
@@ -3630,6 +6276,78 @@
   },
   "peugeot-2008": {
    "url": "https://otokarar.net/model/peugeot/2008",
+   "engines": [
+    {
+     "name": "1.2 PureTech",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2024,
+     "lo": 703000,
+     "hi": 1695000,
+     "n": 3610
+    },
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2023,
+     "lo": 1219000,
+     "hi": 1764000,
+     "n": 3008
+    },
+    {
+     "name": "1.2 MHEV",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 1820000,
+     "hi": 2100000,
+     "n": 508
+    },
+    {
+     "name": "1.2 PureTech",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2023,
+     "lo": 838000,
+     "hi": 1580000,
+     "n": 320
+    },
+    {
+     "name": "1.2 MHEV",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 1725000,
+     "hi": 1981000,
+     "n": 149
+    },
+    {
+     "name": "1.6 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2018,
+     "lo": 950000,
+     "hi": 1127000,
+     "n": 90
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2017,
+     "lo": 770000,
+     "hi": 1088000,
+     "n": 63
+    }
+   ],
    "years": {
     "2026": {
      "med": 1981000,
@@ -3733,6 +6451,88 @@
   },
   "opel-astra": {
    "url": "https://otokarar.net/model/opel/astra",
+   "engines": [
+    {
+     "name": "1.3 CDTI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 543000,
+     "hi": 895000,
+     "n": 2024
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 522000,
+     "hi": 915000,
+     "n": 1941
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 530000,
+     "hi": 950000,
+     "n": 1580
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2021,
+     "lo": 590000,
+     "hi": 1498000,
+     "n": 1482
+    },
+    {
+     "name": "1.6 CDTI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2017,
+     "lo": 820000,
+     "hi": 965000,
+     "n": 1423
+    },
+    {
+     "name": "1.6 CDTI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2019,
+     "lo": 577000,
+     "hi": 1217000,
+     "n": 1419
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2015,
+     "lo": 575000,
+     "hi": 795000,
+     "n": 1372
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2020,
+     "lo": 590000,
+     "hi": 1301000,
+     "n": 1106
+    }
+   ],
    "years": {
     "2026": {
      "med": 2100000,
@@ -3856,6 +6656,18 @@
   },
   "skoda-fabia": {
    "url": "https://otokarar.net/model/skoda/fabia",
+   "engines": [
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1200000,
+     "hi": 1575000,
+     "n": 72
+    }
+   ],
    "years": {
     "2026": {
      "med": 1540000,
@@ -3975,6 +6787,78 @@
   },
   "skoda-superb": {
    "url": "https://otokarar.net/model/skoda/superb",
+   "engines": [
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2023,
+     "lo": 1699000,
+     "hi": 2775000,
+     "n": 1758
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2020,
+     "lo": 1102000,
+     "hi": 2150000,
+     "n": 1625
+    },
+    {
+     "name": "1.5 TSI Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2480000,
+     "hi": 3600000,
+     "n": 1508
+    },
+    {
+     "name": "1.5 TSI Hybrid",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2757000,
+     "hi": 3613000,
+     "n": 1305
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2018,
+     "lo": 819000,
+     "hi": 1590000,
+     "n": 512
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 708000,
+     "hi": 1535000,
+     "n": 350
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 784000,
+     "hi": 1309000,
+     "n": 59
+    }
+   ],
    "years": {
     "2026": {
      "med": 3573000,
@@ -4098,6 +6982,58 @@
   },
   "skoda-kodiaq": {
    "url": "https://otokarar.net/model/skoda/kodiaq",
+   "engines": [
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2024,
+     "lo": 1669000,
+     "hi": 3118000,
+     "n": 893
+    },
+    {
+     "name": "1.5 Mhev",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 3120000,
+     "hi": 3625000,
+     "n": 339
+    },
+    {
+     "name": "1.5 Mhev",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 2870000,
+     "hi": 3559000,
+     "n": 339
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2019,
+     "lo": 1650000,
+     "hi": 1995000,
+     "n": 68
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2018,
+     "lo": 1806000,
+     "hi": 1953000,
+     "n": 19
+    }
+   ],
    "years": {
     "2026": {
      "med": 3615000,
@@ -4173,6 +7109,68 @@
   },
   "seat-ibiza": {
    "url": "https://otokarar.net/model/seat/ibiza",
+   "engines": [
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2017,
+     "lo": 535000,
+     "hi": 863000,
+     "n": 63
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 499000,
+     "hi": 763000,
+     "n": 33
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 499000,
+     "hi": 763000,
+     "n": 33
+    },
+    {
+     "name": "1.4 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 663000,
+     "hi": 821000,
+     "n": 31
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2018,
+     "lo": 694000,
+     "hi": 1099000,
+     "n": 11
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2017,
+     "lo": 745000,
+     "hi": 782000,
+     "n": 10
+    }
+   ],
    "years": {
     "2026": {
      "med": 1749000,
@@ -4264,6 +7262,78 @@
   },
   "audi-a3": {
    "url": "https://otokarar.net/model/audi/a3",
+   "engines": [
+    {
+     "name": "35 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2025,
+     "lo": 1545000,
+     "hi": 3243000,
+     "n": 3386
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2019,
+     "lo": 865000,
+     "hi": 1725000,
+     "n": 2975
+    },
+    {
+     "name": "1.0 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2019,
+     "lo": 1395000,
+     "hi": 1640000,
+     "n": 1210
+    },
+    {
+     "name": "1.2 TFSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 922000,
+     "hi": 1375000,
+     "n": 647
+    },
+    {
+     "name": "30 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2022,
+     "lo": 1395000,
+     "hi": 2113000,
+     "n": 389
+    },
+    {
+     "name": "1.2 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2016,
+     "lo": 900000,
+     "hi": 2424000,
+     "n": 372
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 810000,
+     "hi": 962000,
+     "n": 137
+    }
+   ],
    "years": {
     "2026": {
      "med": 3199000,
@@ -4388,6 +7458,58 @@
   },
   "audi-a6": {
    "url": "https://otokarar.net/model/audi/a6",
+   "engines": [
+    {
+     "name": "40 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2025,
+     "lo": 3745000,
+     "hi": 7350000,
+     "n": 2377
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2025,
+     "lo": 975000,
+     "hi": 6775000,
+     "n": 681
+    },
+    {
+     "name": "45 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2025,
+     "lo": 3572000,
+     "hi": 6825000,
+     "n": 432
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2023,
+     "lo": 4290000,
+     "hi": 5143000,
+     "n": 147
+    },
+    {
+     "name": "2.0 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2018,
+     "lo": 2450000,
+     "hi": 2955000,
+     "n": 18
+    }
+   ],
    "years": {
     "2025": {
      "med": 6775000,
@@ -4505,6 +7627,78 @@
   },
   "bmw-5": {
    "url": "https://otokarar.net/model/bmw/5-serisi",
+   "engines": [
+    {
+     "name": "520i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2025,
+     "lo": 1376000,
+     "hi": 6923000,
+     "n": 8955
+    },
+    {
+     "name": "520d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2025,
+     "lo": 1340000,
+     "hi": 7297000,
+     "n": 1271
+    },
+    {
+     "name": "525d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2016,
+     "lo": 1250000,
+     "hi": 2165000,
+     "n": 1170
+    },
+    {
+     "name": "520i",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 5425000,
+     "hi": 6650000,
+     "n": 470
+    },
+    {
+     "name": "520i",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2021,
+     "lo": 2075000,
+     "hi": 3221000,
+     "n": 246
+    },
+    {
+     "name": "530i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2022,
+     "lo": 2618000,
+     "hi": 3904000,
+     "n": 91
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2015,
+     "lo": 1550000,
+     "hi": 1625000,
+     "n": 76
+    }
+   ],
    "years": {
     "2025": {
      "med": 6650000,
@@ -4622,6 +7816,68 @@
   },
   "mercedes-a": {
    "url": "https://otokarar.net/model/mercedes-benz/a-serisi",
+   "engines": [
+    {
+     "name": "200",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2026,
+     "lo": 1056000,
+     "hi": 3340000,
+     "n": 422
+    },
+    {
+     "name": "180 d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2020,
+     "lo": 1424000,
+     "hi": 2200000,
+     "n": 418
+    },
+    {
+     "name": "180",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2020,
+     "lo": 1160000,
+     "hi": 2077000,
+     "n": 244
+    },
+    {
+     "name": "200",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 2775000,
+     "hi": 3050000,
+     "n": 140
+    },
+    {
+     "name": "180 CDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2017,
+     "lo": 890000,
+     "hi": 1695000,
+     "n": 136
+    },
+    {
+     "name": "180 CDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2014,
+     "lo": 1025000,
+     "hi": 1359000,
+     "n": 17
+    }
+   ],
    "years": {
     "2026": {
      "med": 3320000,
@@ -4732,6 +7988,38 @@
   },
   "citroen-c3": {
    "url": "https://otokarar.net/model/citroen/c3",
+   "engines": [
+    {
+     "name": "1.4 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 373000,
+     "hi": 609000,
+     "n": 36
+    },
+    {
+     "name": "1.4",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2015,
+     "lo": 518000,
+     "hi": 770000,
+     "n": 18
+    },
+    {
+     "name": "1.4 VTi",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 494000,
+     "hi": 700000,
+     "n": 9
+    }
+   ],
    "years": {
     "2024": {
      "med": 1219000,
@@ -4834,6 +8122,88 @@
   },
   "nissan-qashqai": {
    "url": "https://otokarar.net/model/nissan/qashqai",
+   "engines": [
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 1490000,
+     "hi": 2535000,
+     "n": 3376
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 687000,
+     "hi": 1680000,
+     "n": 3140
+    },
+    {
+     "name": "1.6 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2019,
+     "lo": 1100000,
+     "hi": 1683000,
+     "n": 2621
+    },
+    {
+     "name": "1.3",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2026,
+     "lo": 1640000,
+     "hi": 2650000,
+     "n": 2160
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2018,
+     "lo": 1150000,
+     "hi": 1449000,
+     "n": 1634
+    },
+    {
+     "name": "1.6 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2018,
+     "lo": 882000,
+     "hi": 1485000,
+     "n": 733
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2018,
+     "lo": 1120000,
+     "hi": 1390000,
+     "n": 725
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2026,
+     "lo": 2000000,
+     "hi": 3457000,
+     "n": 563
+    }
+   ],
    "years": {
     "2026": {
      "med": 2423000,
@@ -4958,6 +8328,88 @@
   },
   "nissan-juke": {
    "url": "https://otokarar.net/model/nissan/juke",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2018,
+     "lo": 783000,
+     "hi": 1190000,
+     "n": 593
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1310000,
+     "hi": 1755000,
+     "n": 538
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2018,
+     "lo": 783000,
+     "hi": 1165000,
+     "n": 449
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2018,
+     "lo": 695000,
+     "hi": 1192000,
+     "n": 266
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2017,
+     "lo": 863000,
+     "hi": 1085000,
+     "n": 181
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 745000,
+     "hi": 948000,
+     "n": 171
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 685000,
+     "hi": 948000,
+     "n": 155
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2025,
+     "lo": 1335000,
+     "hi": 1620000,
+     "n": 66
+    }
+   ],
    "years": {
     "2026": {
      "med": 1755000,
@@ -5068,6 +8520,58 @@
   },
   "nissan-micra": {
    "url": "https://otokarar.net/model/nissan/micra",
+   "engines": [
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 625000,
+     "hi": 950000,
+     "n": 305
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 630000,
+     "hi": 1001000,
+     "n": 173
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2016,
+     "lo": 579000,
+     "hi": 920000,
+     "n": 77
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2022,
+     "lo": 1049000,
+     "hi": 1265000,
+     "n": 67
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2015,
+     "lo": 750000,
+     "hi": 927000,
+     "n": 40
+    }
+   ],
    "years": {
     "2022": {
      "med": 1230000,
@@ -5163,6 +8667,7 @@
   },
   "kia-ceed": {
    "url": "https://otokarar.net/model/kia/ceed",
+   "engines": [],
    "years": {
     "2024": {
      "med": 1890000,
@@ -5268,6 +8773,48 @@
   },
   "kia-stonic": {
    "url": "https://otokarar.net/model/kia/stonic",
+   "engines": [
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2024,
+     "lo": 1250000,
+     "hi": 1457000,
+     "n": 715
+    },
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2025,
+     "lo": 1050000,
+     "hi": 1550000,
+     "n": 670
+    },
+    {
+     "name": "1.4 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 1224000,
+     "hi": 1428000,
+     "n": 317
+    },
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2022,
+     "lo": 1049000,
+     "hi": 1290000,
+     "n": 71
+    }
+   ],
    "years": {
     "2025": {
      "med": 1510000,
@@ -5327,26 +8874,70 @@
    }
   },
   "chery-tiggo7": {
-   "url": "https://otokarar.net/model/chery/tiggo-7",
-   "years": {
-    "2026": {
-     "med": 2225000,
-     "lo": 2145000,
-     "hi": 2225000,
-     "n": 2,
-     "km": 9000
+   "url": "https://otokarar.net/model/chery/tiggo-7-pro",
+   "engines": [
+    {
+     "name": "1.6 TGDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1565000,
+     "hi": 1735000,
+     "n": 612
     },
-    "2025": {
-     "med": 2175000,
-     "lo": 2085000,
-     "hi": 2175000,
-     "n": 2,
-     "km": 11000
+    {
+     "name": "1.6 TGDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1522000,
+     "hi": 1699000,
+     "n": 528
+    }
+   ],
+   "years": {
+    "2024": {
+     "med": 1679000,
+     "lo": 1586000,
+     "hi": 1735000,
+     "n": 7,
+     "km": 40000
+    },
+    "2023": {
+     "med": 1615000,
+     "lo": 1522000,
+     "hi": 1660000,
+     "n": 6,
+     "km": 50000
     }
    }
   },
   "chery-tiggo8": {
    "url": "https://otokarar.net/model/chery/tiggo-8-pro",
+   "engines": [
+    {
+     "name": "1.6 TGDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1685000,
+     "hi": 1899000,
+     "n": 569
+    },
+    {
+     "name": "1.6 TGDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1710000,
+     "hi": 1859000,
+     "n": 464
+    }
+   ],
    "years": {
     "2024": {
      "med": 1800000,
@@ -5366,6 +8957,38 @@
   },
   "volvo-xc60": {
    "url": "https://otokarar.net/model/volvo/xc60",
+   "engines": [
+    {
+     "name": "2.0",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 3250000,
+     "hi": 5911000,
+     "n": 444
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2024,
+     "lo": 1220000,
+     "hi": 4508000,
+     "n": 346
+    },
+    {
+     "name": "2.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2026,
+     "lo": 1015000,
+     "hi": 6200000,
+     "n": 233
+    }
+   ],
    "years": {
     "2026": {
      "med": 6150000,
@@ -5489,6 +9112,38 @@
   },
   "hyundai-kona": {
    "url": "https://otokarar.net/model/hyundai/kona",
+   "engines": [
+    {
+     "name": "1.6 CRDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2021,
+     "lo": 1300000,
+     "hi": 1580000,
+     "n": 193
+    },
+    {
+     "name": "1.6 CRDI",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2021,
+     "lo": 1435000,
+     "hi": 1520000,
+     "n": 31
+    },
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2023,
+     "lo": 1253000,
+     "hi": 1780000,
+     "n": 19
+    }
+   ],
    "years": {
     "2025": {
      "med": 1970000,
@@ -5548,6 +9203,38 @@
   },
   "renault-kangoo": {
    "url": "https://otokarar.net/model/renault/kangoo",
+   "engines": [
+    {
+     "name": "1.5 BlueDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2024,
+     "to": 2025,
+     "lo": 875000,
+     "hi": 978000,
+     "n": 26
+    },
+    {
+     "name": "1.5 BlueDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 1015000,
+     "hi": 1139000,
+     "n": 26
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2019,
+     "lo": 550000,
+     "hi": 815000,
+     "n": 10
+    }
+   ],
    "years": {
     "2025": {
      "med": 1139000,
@@ -5617,6 +9304,38 @@
   },
   "peugeot-rifter": {
    "url": "https://otokarar.net/model/peugeot/rifter",
+   "engines": [
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 924000,
+     "hi": 1740000,
+     "n": 3421
+    },
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2026,
+     "lo": 915000,
+     "hi": 1395000,
+     "n": 2330
+    },
+    {
+     "name": "1.6 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2023,
+     "lo": 935000,
+     "hi": 1284000,
+     "n": 164
+    }
+   ],
    "years": {
     "2026": {
      "med": 1505000,
@@ -5678,6 +9397,48 @@
   },
   "citroen-berlingo": {
    "url": "https://otokarar.net/model/citroen/berlingo",
+   "engines": [
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 967000,
+     "hi": 1555000,
+     "n": 7393
+    },
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2026,
+     "lo": 775000,
+     "hi": 1257000,
+     "n": 3693
+    },
+    {
+     "name": "1.6 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 342000,
+     "hi": 755000,
+     "n": 655
+    },
+    {
+     "name": "1.6 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2021,
+     "lo": 585000,
+     "hi": 1173000,
+     "n": 101
+    }
+   ],
    "years": {
     "2026": {
      "med": 1344000,
@@ -5802,6 +9563,48 @@
   },
   "dacia-jogger": {
    "url": "https://otokarar.net/model/dacia/jogger",
+   "engines": [
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2025,
+     "lo": 995000,
+     "hi": 1395000,
+     "n": 72
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2025,
+     "lo": 999000,
+     "hi": 1390000,
+     "n": 62
+    },
+    {
+     "name": "1.0 TCe",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2024,
+     "lo": 999000,
+     "hi": 1189000,
+     "n": 37
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2023,
+     "lo": 995000,
+     "hi": 1020000,
+     "n": 16
+    }
+   ],
    "years": {
     "2026": {
      "med": 1530000,
@@ -5842,6 +9645,7 @@
   },
   "toyota-rav4": {
    "url": "https://otokarar.net/model/toyota/rav4",
+   "engines": [],
    "years": {
     "2025": {
      "med": 5290000,
@@ -5931,6 +9735,78 @@
   },
   "hyundai-i10": {
    "url": "https://otokarar.net/model/hyundai/i10",
+   "engines": [
+    {
+     "name": "1.2 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 885000,
+     "hi": 1295000,
+     "n": 180
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2019,
+     "lo": 549000,
+     "hi": 960000,
+     "n": 56
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2018,
+     "lo": 540000,
+     "hi": 915000,
+     "n": 48
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2017,
+     "lo": 527000,
+     "hi": 696000,
+     "n": 34
+    },
+    {
+     "name": "1.2 MPI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2024,
+     "to": 2025,
+     "lo": 1255000,
+     "hi": 1260000,
+     "n": 32
+    },
+    {
+     "name": "1.2 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2023,
+     "lo": 989000,
+     "hi": 1170000,
+     "n": 16
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2014,
+     "lo": 550000,
+     "hi": 720000,
+     "n": 14
+    }
+   ],
    "years": {
     "2025": {
      "med": 1255000,
@@ -6035,6 +9911,28 @@
   },
   "skoda-scala": {
    "url": "https://otokarar.net/model/skoda/scala",
+   "engines": [
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 1210000,
+     "hi": 1574000,
+     "n": 516
+    },
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1199000,
+     "hi": 2115000,
+     "n": 13
+    }
+   ],
    "years": {
     "2026": {
      "med": 2115000,
@@ -6088,6 +9986,28 @@
   },
   "skoda-kamiq": {
    "url": "https://otokarar.net/model/skoda/kamiq",
+   "engines": [
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1400000,
+     "hi": 1875000,
+     "n": 459
+    },
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 1572000,
+     "hi": 2080000,
+     "n": 112
+    }
+   ],
    "years": {
     "2026": {
      "med": 1875000,
@@ -6142,6 +10062,28 @@
   },
   "vw-tcross": {
    "url": "https://otokarar.net/model/volkswagen/t-cross",
+   "engines": [
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2026,
+     "lo": 1499000,
+     "hi": 1835000,
+     "n": 480
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2024,
+     "lo": 1349000,
+     "hi": 1655000,
+     "n": 163
+    }
+   ],
    "years": {
     "2026": {
      "med": 1795000,
@@ -6182,6 +10124,28 @@
   },
   "vw-taigo": {
    "url": "https://otokarar.net/model/volkswagen/taigo",
+   "engines": [
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2026,
+     "lo": 1450000,
+     "hi": 1895000,
+     "n": 1395
+    },
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2023,
+     "lo": 1641000,
+     "hi": 1933000,
+     "n": 27
+    }
+   ],
    "years": {
     "2026": {
      "med": 1715000,
@@ -6222,6 +10186,28 @@
   },
   "seat-ateca": {
    "url": "https://otokarar.net/model/seat/ateca",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2026,
+     "lo": 1623000,
+     "hi": 2350000,
+     "n": 317
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2020,
+     "lo": 1610000,
+     "hi": 1719000,
+     "n": 38
+    }
+   ],
    "years": {
     "2026": {
      "med": 2107000,
@@ -6301,6 +10287,48 @@
   },
   "cupra-formentor": {
    "url": "https://otokarar.net/model/cupra/formentor",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2320000,
+     "hi": 2605000,
+     "n": 856
+    },
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2285000,
+     "hi": 2857000,
+     "n": 687
+    },
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 2095000,
+     "hi": 2340000,
+     "n": 466
+    },
+    {
+     "name": "2.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2024,
+     "lo": 3188000,
+     "hi": 5070000,
+     "n": 11
+    }
+   ],
    "years": {
     "2026": {
      "med": 2320000,
@@ -6348,6 +10376,68 @@
   },
   "opel-mokka": {
    "url": "https://otokarar.net/model/opel/mokka",
+   "engines": [
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2025,
+     "lo": 1398000,
+     "hi": 1660000,
+     "n": 1557
+    },
+    {
+     "name": "1.6 CDTI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2016,
+     "lo": 995000,
+     "hi": 1155000,
+     "n": 138
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2016,
+     "lo": 935000,
+     "hi": 1225000,
+     "n": 128
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2015,
+     "lo": 750000,
+     "hi": 1010000,
+     "n": 84
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2015,
+     "lo": 935000,
+     "hi": 974000,
+     "n": 54
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2013,
+     "lo": 813000,
+     "hi": 865000,
+     "n": 20
+    }
+   ],
    "years": {
     "2026": {
      "med": 1849000,
@@ -6429,6 +10519,38 @@
   },
   "opel-grandland": {
    "url": "https://otokarar.net/model/opel/grandland-x",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2021,
+     "lo": 1365000,
+     "hi": 1549000,
+     "n": 983
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2021,
+     "lo": 1287000,
+     "hi": 1578000,
+     "n": 632
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2018,
+     "lo": 1315000,
+     "hi": 1451000,
+     "n": 64
+    }
+   ],
    "years": {
     "2021": {
      "med": 1402000,
@@ -6469,6 +10591,28 @@
   },
   "honda-crv": {
    "url": "https://otokarar.net/model/honda/cr-v",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1501000,
+     "hi": 1900000,
+     "n": 488
+    },
+    {
+     "name": "1.5 VTEC",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2023,
+     "lo": 1714000,
+     "hi": 2987000,
+     "n": 128
+    }
+   ],
    "years": {
     "2024": {
      "med": 4750000,
@@ -6575,46 +10719,152 @@
    }
   },
   "citroen-c5ac": {
-   "url": "https://otokarar.net/model/citroen/c5",
+   "url": "https://otokarar.net/model/citroen/c5-aircross",
+   "engines": [
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2025,
+     "lo": 1482000,
+     "hi": 2115000,
+     "n": 2324
+    },
+    {
+     "name": "1.2 Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 1890000,
+     "hi": 2718000,
+     "n": 356
+    },
+    {
+     "name": "1.6 PureTech",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2023,
+     "lo": 1572000,
+     "hi": 1954000,
+     "n": 149
+    },
+    {
+     "name": "1.2 Hybrid",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 2175000,
+     "hi": 2191000,
+     "n": 55
+    }
+   ],
    "years": {
-    "2015": {
-     "med": 690000,
-     "lo": 650000,
-     "hi": 690000,
-     "n": 2
-    },
-    "2013": {
-     "med": 670000,
-     "lo": 670000,
-     "hi": 670000,
-     "n": 5,
-     "km": 253000
-    },
-    "2012": {
-     "med": 567000,
-     "lo": 567000,
-     "hi": 799000,
-     "n": 10,
-     "km": 283000
-    },
-    "2011": {
-     "med": 480000,
-     "lo": 480000,
-     "hi": 950000,
-     "n": 10,
-     "km": 273000
-    },
-    "2010": {
-     "med": 727000,
-     "lo": 640000,
-     "hi": 1280000,
+    "2026": {
+     "med": 2235000,
+     "lo": 2191000,
+     "hi": 2718000,
      "n": 4,
-     "km": 287000
+     "km": 8000
+    },
+    "2025": {
+     "med": 2166000,
+     "lo": 2115000,
+     "hi": 2445000,
+     "n": 5,
+     "km": 13000
+    },
+    "2024": {
+     "med": 2080000,
+     "lo": 1940000,
+     "hi": 2080000,
+     "n": 4,
+     "km": 38000
+    },
+    "2023": {
+     "med": 1890000,
+     "lo": 1720000,
+     "hi": 1954000,
+     "n": 8,
+     "km": 70000
+    },
+    "2022": {
+     "med": 1845000,
+     "lo": 1680000,
+     "hi": 1875000,
+     "n": 5,
+     "km": 78000
+    },
+    "2021": {
+     "med": 1720000,
+     "lo": 1635000,
+     "hi": 1725000,
+     "n": 7,
+     "km": 103000
+    },
+    "2020": {
+     "med": 1595000,
+     "lo": 1410000,
+     "hi": 1650000,
+     "n": 23,
+     "km": 106000
+    },
+    "2019": {
+     "med": 1572000,
+     "lo": 1500000,
+     "hi": 1595000,
+     "n": 4,
+     "km": 122000
     }
    }
   },
   "peugeot-5008": {
    "url": "https://otokarar.net/model/peugeot/5008",
+   "engines": [
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 1420000,
+     "hi": 2231000,
+     "n": 356
+    },
+    {
+     "name": "1.2 MHEV",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 2050000,
+     "hi": 2759000,
+     "n": 157
+    },
+    {
+     "name": "1.6 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1100000,
+     "hi": 1600000,
+     "n": 46
+    },
+    {
+     "name": "1.2 MHEV",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 2295000,
+     "hi": 2714000,
+     "n": 42
+    }
+   ],
    "years": {
     "2025": {
      "med": 2759000,
@@ -6727,6 +10977,48 @@
   },
   "renault-austral": {
    "url": "https://otokarar.net/model/renault/austral",
+   "engines": [
+    {
+     "name": "1.3 Hybrid",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 2009000,
+     "hi": 2447000,
+     "n": 604
+    },
+    {
+     "name": "1.3 Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 1897000,
+     "hi": 2439000,
+     "n": 604
+    },
+    {
+     "name": "1.2 E-Tec",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 2270000,
+     "hi": 2950000,
+     "n": 26
+    },
+    {
+     "name": "1.2 E-Tec",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 2172000,
+     "hi": 3007000,
+     "n": 13
+    }
+   ],
    "years": {
     "2026": {
      "med": 2390000,
@@ -6760,6 +11052,58 @@
   },
   "bmw-x1": {
    "url": "https://otokarar.net/model/bmw/x1",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2024,
+     "lo": 1618000,
+     "hi": 3771000,
+     "n": 569
+    },
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2022,
+     "lo": 1790000,
+     "hi": 2490000,
+     "n": 306
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 3245000,
+     "hi": 4382000,
+     "n": 124
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2016,
+     "lo": 1350000,
+     "hi": 2070000,
+     "n": 94
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2015,
+     "lo": 1035000,
+     "hi": 2150000,
+     "n": 40
+    }
+   ],
    "years": {
     "2025": {
      "med": 3950000,
@@ -6876,6 +11220,38 @@
   },
   "audi-q3": {
    "url": "https://otokarar.net/model/audi/q3",
+   "engines": [
+    {
+     "name": "35 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2025,
+     "lo": 2760000,
+     "hi": 3500000,
+     "n": 464
+    },
+    {
+     "name": "1.5 TFSi",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 3500000,
+     "hi": 4375000,
+     "n": 89
+    },
+    {
+     "name": "1.4 TFSi",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2018,
+     "lo": 1445000,
+     "hi": 2125000,
+     "n": 9
+    }
+   ],
    "years": {
     "2026": {
      "med": 4375000,
@@ -6971,6 +11347,48 @@
   },
   "toyota-yaris": {
    "url": "https://otokarar.net/model/toyota/yaris",
+   "engines": [
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2017,
+     "lo": 580000,
+     "hi": 1226000,
+     "n": 237
+    },
+    {
+     "name": "1.3",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2017,
+     "lo": 820000,
+     "hi": 1203000,
+     "n": 130
+    },
+    {
+     "name": "1.3",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 620000,
+     "hi": 1092000,
+     "n": 47
+    },
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 560000,
+     "hi": 1092000,
+     "n": 46
+    }
+   ],
    "years": {
     "2026": {
      "med": 1918000,
@@ -7088,6 +11506,18 @@
   },
   "honda-jazz": {
    "url": "https://otokarar.net/model/honda/jazz",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2025,
+     "lo": 1425000,
+     "hi": 1845000,
+     "n": 82
+    }
+   ],
    "years": {
     "2025": {
      "med": 1824000,
@@ -7168,6 +11598,88 @@
   },
   "vw-tiguan": {
    "url": "https://otokarar.net/model/volkswagen/tiguan",
+   "engines": [
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2024,
+     "lo": 1488000,
+     "hi": 3247000,
+     "n": 3281
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2018,
+     "lo": 1190000,
+     "hi": 1940000,
+     "n": 1290
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2022,
+     "lo": 840000,
+     "hi": 2510000,
+     "n": 1259
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2435000,
+     "hi": 3795000,
+     "n": 825
+    },
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 2925000,
+     "hi": 3729000,
+     "n": 825
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2018,
+     "lo": 845000,
+     "hi": 1655000,
+     "n": 673
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2019,
+     "lo": 1410000,
+     "hi": 1890000,
+     "n": 272
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 827000,
+     "hi": 1468000,
+     "n": 153
+    }
+   ],
    "years": {
     "2026": {
      "med": 3323000,
@@ -7292,6 +11804,88 @@
   },
   "hyundai-elantra": {
    "url": "https://otokarar.net/model/hyundai/elantra",
+   "engines": [
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 1150000,
+     "hi": 1609000,
+     "n": 136
+    },
+    {
+     "name": "1.6 CRDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2018,
+     "lo": 854000,
+     "hi": 1139000,
+     "n": 96
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2022,
+     "lo": 1237000,
+     "hi": 1450000,
+     "n": 72
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2022,
+     "lo": 1237000,
+     "hi": 1439000,
+     "n": 42
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2023,
+     "lo": 1150000,
+     "hi": 1643000,
+     "n": 30
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2018,
+     "lo": 720000,
+     "hi": 1347000,
+     "n": 29
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2018,
+     "lo": 680000,
+     "hi": 1347000,
+     "n": 29
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2018,
+     "lo": 825000,
+     "hi": 1347000,
+     "n": 29
+    }
+   ],
    "years": {
     "2024": {
      "med": 1600000,
@@ -7392,6 +11986,88 @@
   },
   "ford-kuga": {
    "url": "https://otokarar.net/model/ford/kuga",
+   "engines": [
+    {
+     "name": "1.5 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2026,
+     "lo": 1165000,
+     "hi": 2425000,
+     "n": 954
+    },
+    {
+     "name": "1.5 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2022,
+     "lo": 1579000,
+     "hi": 1840000,
+     "n": 533
+    },
+    {
+     "name": "1.5 TDCI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2020,
+     "lo": 1215000,
+     "hi": 1670000,
+     "n": 371
+    },
+    {
+     "name": "1.5 TDCI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2017,
+     "to": 2019,
+     "lo": 1350000,
+     "hi": 1448000,
+     "n": 139
+    },
+    {
+     "name": "1.6 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2015,
+     "lo": 1030000,
+     "hi": 1140000,
+     "n": 90
+    },
+    {
+     "name": "1.5 EcoBoost",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1141000,
+     "hi": 1230000,
+     "n": 74
+    },
+    {
+     "name": "1.6 EcoBoost",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2014,
+     "lo": 1043000,
+     "hi": 1072000,
+     "n": 61
+    },
+    {
+     "name": "2.0 TDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2015,
+     "lo": 740000,
+     "hi": 1167000,
+     "n": 37
+    }
+   ],
    "years": {
     "2026": {
      "med": 2275000,
@@ -7515,6 +12191,88 @@
   },
   "peugeot-308": {
    "url": "https://otokarar.net/model/peugeot/308",
+   "engines": [
+    {
+     "name": "1.2 Puretech",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2013,
+     "to": 2022,
+     "lo": 685000,
+     "hi": 1440000,
+     "n": 389
+    },
+    {
+     "name": "1.2 Puretech",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1395000,
+     "hi": 1745000,
+     "n": 340
+    },
+    {
+     "name": "1.5 BlueHDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2021,
+     "lo": 1180000,
+     "hi": 1248000,
+     "n": 83
+    },
+    {
+     "name": "1.6 HDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2012,
+     "lo": 462000,
+     "hi": 795000,
+     "n": 75
+    },
+    {
+     "name": "1.6 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2018,
+     "lo": 879000,
+     "hi": 1275000,
+     "n": 63
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2017,
+     "lo": 485000,
+     "hi": 1075000,
+     "n": 63
+    },
+    {
+     "name": "1.6 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 462000,
+     "hi": 995000,
+     "n": 50
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2013,
+     "lo": 679000,
+     "hi": 800000,
+     "n": 34
+    }
+   ],
    "years": {
     "2024": {
      "med": 1745000,
@@ -7625,6 +12383,88 @@
   },
   "opel-insignia": {
    "url": "https://otokarar.net/model/opel/insignia",
+   "engines": [
+    {
+     "name": "1.6 CDTI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2020,
+     "lo": 955000,
+     "hi": 1429000,
+     "n": 1410
+    },
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2022,
+     "lo": 1398000,
+     "hi": 1688000,
+     "n": 174
+    },
+    {
+     "name": "1.6 CDTI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2016,
+     "lo": 995000,
+     "hi": 1075000,
+     "n": 117
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 550000,
+     "hi": 1363000,
+     "n": 108
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2014,
+     "lo": 697000,
+     "hi": 1091000,
+     "n": 69
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2020,
+     "lo": 1220000,
+     "hi": 1325000,
+     "n": 48
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2015,
+     "lo": 636000,
+     "hi": 1060000,
+     "n": 23
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2015,
+     "lo": 650000,
+     "hi": 1060000,
+     "n": 23
+    }
+   ],
    "years": {
     "2022": {
      "med": 1688000,
@@ -7720,6 +12560,88 @@
   },
   "seat-leon": {
    "url": "https://otokarar.net/model/seat/leon",
+   "engines": [
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2019,
+     "lo": 760000,
+     "hi": 1630000,
+     "n": 1001
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 620000,
+     "hi": 1150000,
+     "n": 407
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2018,
+     "lo": 655000,
+     "hi": 1214000,
+     "n": 397
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2018,
+     "lo": 980000,
+     "hi": 1249000,
+     "n": 365
+    },
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2025,
+     "lo": 1448000,
+     "hi": 2125000,
+     "n": 271
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2019,
+     "lo": 1175000,
+     "hi": 1387000,
+     "n": 148
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1411000,
+     "hi": 1615000,
+     "n": 124
+    },
+    {
+     "name": "1.4 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2017,
+     "lo": 1390000,
+     "hi": 1615000,
+     "n": 87
+    }
+   ],
    "years": {
     "2025": {
      "med": 2099000,
@@ -7836,6 +12758,68 @@
   },
   "audi-a4": {
    "url": "https://otokarar.net/model/audi/a4",
+   "engines": [
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2021,
+     "lo": 915000,
+     "hi": 2870000,
+     "n": 976
+    },
+    {
+     "name": "1.4 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2019,
+     "lo": 1600000,
+     "hi": 2287000,
+     "n": 890
+    },
+    {
+     "name": "40 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 2650000,
+     "hi": 3730000,
+     "n": 374
+    },
+    {
+     "name": "45 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2024,
+     "lo": 2498000,
+     "hi": 4191000,
+     "n": 56
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2021,
+     "lo": 1385000,
+     "hi": 2778000,
+     "n": 23
+    },
+    {
+     "name": "A4 Sedan",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2017,
+     "lo": 1307000,
+     "hi": 1925000,
+     "n": 14
+    }
+   ],
    "years": {
     "2024": {
      "med": 3730000,
@@ -7946,6 +12930,68 @@
   },
   "bmw-1": {
    "url": "https://otokarar.net/model/bmw/1-serisi",
+   "engines": [
+    {
+     "name": "116d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2023,
+     "lo": 1125000,
+     "hi": 2356000,
+     "n": 2861
+    },
+    {
+     "name": "118i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2024,
+     "lo": 912000,
+     "hi": 2425000,
+     "n": 2657
+    },
+    {
+     "name": "116i",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2022,
+     "lo": 645000,
+     "hi": 2180000,
+     "n": 1749
+    },
+    {
+     "name": "116d",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 668000,
+     "hi": 1265000,
+     "n": 871
+    },
+    {
+     "name": "116i",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2012,
+     "lo": 872000,
+     "hi": 1230000,
+     "n": 220
+    },
+    {
+     "name": "116i",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2011,
+     "lo": 710000,
+     "hi": 900000,
+     "n": 75
+    }
+   ],
    "years": {
     "2025": {
      "med": 2920000,
@@ -8062,6 +13108,88 @@
   },
   "mercedes-e": {
    "url": "https://otokarar.net/model/mercedes-benz/e-serisi",
+   "engines": [
+    {
+     "name": "180",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2025,
+     "lo": 1975000,
+     "hi": 7006000,
+     "n": 2778
+    },
+    {
+     "name": "180",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 5850000,
+     "hi": 6599000,
+     "n": 1026
+    },
+    {
+     "name": "250",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2016,
+     "lo": 1620000,
+     "hi": 2850000,
+     "n": 902
+    },
+    {
+     "name": "220 d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2025,
+     "lo": 2650000,
+     "hi": 9750000,
+     "n": 589
+    },
+    {
+     "name": "250 CDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2016,
+     "lo": 1539000,
+     "hi": 4828000,
+     "n": 506
+    },
+    {
+     "name": "180",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2017,
+     "lo": 2105000,
+     "hi": 2810000,
+     "n": 248
+    },
+    {
+     "name": "300 D",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2023,
+     "lo": 4967000,
+     "hi": 6736000,
+     "n": 228
+    },
+    {
+     "name": "200",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2016,
+     "lo": 1487000,
+     "hi": 3179000,
+     "n": 146
+    }
+   ],
    "years": {
     "2025": {
      "med": 7006000,
@@ -8178,6 +13306,38 @@
   },
   "citroen-c4": {
    "url": "https://otokarar.net/model/citroen/c4",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2014,
+     "lo": 519000,
+     "hi": 885000,
+     "n": 54
+    },
+    {
+     "name": "1.6 HDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 519000,
+     "hi": 834000,
+     "n": 21
+    },
+    {
+     "name": "1.2 Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 1673000,
+     "hi": 1865000,
+     "n": 11
+    }
+   ],
    "years": {
     "2026": {
      "med": 1865000,
@@ -8276,6 +13436,58 @@
   },
   "kia-rio": {
    "url": "https://otokarar.net/model/kia/rio",
+   "engines": [
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2023,
+     "lo": 670000,
+     "hi": 1300000,
+     "n": 90
+    },
+    {
+     "name": "1.4 CRDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2017,
+     "lo": 500000,
+     "hi": 915000,
+     "n": 87
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2017,
+     "lo": 590000,
+     "hi": 875000,
+     "n": 61
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2021,
+     "lo": 585000,
+     "hi": 950000,
+     "n": 52
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2022,
+     "lo": 570000,
+     "hi": 1250000,
+     "n": 19
+    }
+   ],
    "years": {
     "2023": {
      "med": 1154000,
@@ -8377,6 +13589,28 @@
   },
   "mg-zs": {
    "url": "https://otokarar.net/model/mg/zs",
+   "engines": [
+    {
+     "name": "1.0 T-GDI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2024,
+     "lo": 1275000,
+     "hi": 1419000,
+     "n": 177
+    },
+    {
+     "name": "1.5 VTI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2024,
+     "lo": 1050000,
+     "hi": 1363000,
+     "n": 70
+    }
+   ],
    "years": {
     "2025": {
      "med": 2129000,
@@ -8415,6 +13649,18 @@
   },
   "tesla-model-y": {
    "url": "https://otokarar.net/model/tesla/model-y",
+   "engines": [
+    {
+     "name": "Long Range",
+     "fuel": "Elektrik",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2026,
+     "lo": 1980000,
+     "hi": 3990000,
+     "n": 518
+    }
+   ],
    "years": {
     "2026": {
      "med": 3950000,
@@ -8460,6 +13706,38 @@
   },
   "volvo-xc40": {
    "url": "https://otokarar.net/model/volvo/xc40",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 2155000,
+     "hi": 3160000,
+     "n": 177
+    },
+    {
+     "name": "P6 Recharge",
+     "fuel": "Elektrik",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2023,
+     "lo": 2182000,
+     "hi": 2624000,
+     "n": 36
+    },
+    {
+     "name": "P8 Recharge",
+     "fuel": "Elektrik",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2024,
+     "lo": 2224000,
+     "hi": 2908000,
+     "n": 13
+    }
+   ],
    "years": {
     "2024": {
      "med": 3050000,
@@ -8514,6 +13792,7 @@
   },
   "mazda-3": {
    "url": "https://otokarar.net/model/mazda/3",
+   "engines": [],
    "years": {
     "2018": {
      "med": 1295000,
@@ -8575,6 +13854,58 @@
   },
   "fiat-fiorino": {
    "url": "https://otokarar.net/model/fiat/fiorino-combi",
+   "engines": [
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2018,
+     "to": 2024,
+     "lo": 520000,
+     "hi": 855000,
+     "n": 104
+    },
+    {
+     "name": "1.4 Fire",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2024,
+     "lo": 400000,
+     "hi": 819000,
+     "n": 84
+    },
+    {
+     "name": "1.3 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2024,
+     "lo": 275000,
+     "hi": 975000,
+     "n": 78
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2024,
+     "lo": 529000,
+     "hi": 920000,
+     "n": 70
+    },
+    {
+     "name": "1.4 Fire",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2024,
+     "lo": 410000,
+     "hi": 819000,
+     "n": 62
+    }
+   ],
    "years": {
     "2024": {
      "med": 819000,
@@ -8670,6 +14001,68 @@
   },
   "ford-courier": {
    "url": "https://otokarar.net/model/ford/tourneo-courier",
+   "engines": [
+    {
+     "name": "1.5 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2023,
+     "lo": 496000,
+     "hi": 1220000,
+     "n": 11962
+    },
+    {
+     "name": "1.5 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2021,
+     "to": 2026,
+     "lo": 870000,
+     "hi": 1445000,
+     "n": 5365
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2026,
+     "lo": 746000,
+     "hi": 1129000,
+     "n": 3724
+    },
+    {
+     "name": "1.6 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2021,
+     "lo": 609000,
+     "hi": 895000,
+     "n": 2569
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2026,
+     "lo": 865000,
+     "hi": 1520000,
+     "n": 2128
+    },
+    {
+     "name": "1.0 EcoBoost",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2022,
+     "to": 2023,
+     "lo": 730000,
+     "hi": 856000,
+     "n": 1753
+    }
+   ],
    "years": {
     "2026": {
      "med": 1415000,
@@ -8766,6 +14159,48 @@
   },
   "ford-connect": {
    "url": "https://otokarar.net/model/ford/tourneo-connect",
+   "engines": [
+    {
+     "name": "1.8 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2013,
+     "lo": 430000,
+     "hi": 750000,
+     "n": 1208
+    },
+    {
+     "name": "2.0 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2024,
+     "lo": 1258000,
+     "hi": 1950000,
+     "n": 41
+    },
+    {
+     "name": "1.5 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2022,
+     "lo": 1065000,
+     "hi": 1275000,
+     "n": 28
+    },
+    {
+     "name": "1.5 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2024,
+     "lo": 775000,
+     "hi": 1220000,
+     "n": 16
+    }
+   ],
    "years": {
     "2024": {
      "med": 1475000,
@@ -8872,6 +14307,18 @@
   },
   "dacia-lodgy": {
    "url": "https://otokarar.net/model/dacia/lodgy",
+   "engines": [
+    {
+     "name": "1.5 BlueDCI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2019,
+     "to": 2022,
+     "lo": 871000,
+     "hi": 1155000,
+     "n": 24
+    }
+   ],
    "years": {
     "2022": {
      "med": 1155000,
@@ -8946,6 +14393,48 @@
   },
   "kia-picanto": {
    "url": "https://otokarar.net/model/kia/picanto",
+   "engines": [
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2025,
+     "lo": 880000,
+     "hi": 1225000,
+     "n": 265
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2025,
+     "lo": 719000,
+     "hi": 1293000,
+     "n": 57
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2022,
+     "lo": 949000,
+     "hi": 968000,
+     "n": 24
+    },
+    {
+     "name": "1.0 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2022,
+     "lo": 970000,
+     "hi": 1013000,
+     "n": 24
+    }
+   ],
    "years": {
     "2025": {
      "med": 1228000,
@@ -9047,6 +14536,28 @@
   },
   "skoda-karoq": {
    "url": "https://otokarar.net/model/skoda/karoq",
+   "engines": [
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2026,
+     "lo": 1600000,
+     "hi": 2690000,
+     "n": 583
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2020,
+     "lo": 1670000,
+     "hi": 1925000,
+     "n": 156
+    }
+   ],
    "years": {
     "2026": {
      "med": 2465000,
@@ -9115,6 +14626,38 @@
   },
   "seat-arona": {
    "url": "https://otokarar.net/model/seat/arona",
+   "engines": [
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2025,
+     "lo": 1200000,
+     "hi": 1637000,
+     "n": 607
+    },
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2018,
+     "to": 2020,
+     "lo": 1180000,
+     "hi": 1380000,
+     "n": 24
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2017,
+     "to": 2023,
+     "lo": 1260000,
+     "hi": 1360000,
+     "n": 9
+    }
+   ],
    "years": {
     "2026": {
      "med": 1630000,
@@ -9186,6 +14729,58 @@
   },
   "nissan-xtrail": {
    "url": "https://otokarar.net/model/nissan/x-trail",
+   "engines": [
+    {
+     "name": "1.6 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2018,
+     "lo": 1290000,
+     "hi": 1699000,
+     "n": 392
+    },
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 2381000,
+     "hi": 3593000,
+     "n": 222
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 2400000,
+     "hi": 3305000,
+     "n": 184
+    },
+    {
+     "name": "1.6 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2016,
+     "lo": 1300000,
+     "hi": 1465000,
+     "n": 122
+    },
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2021,
+     "lo": 1675000,
+     "hi": 1835000,
+     "n": 15
+    }
+   ],
    "years": {
     "2025": {
      "med": 3525000,
@@ -9292,6 +14887,68 @@
   },
   "renault-kadjar": {
    "url": "https://otokarar.net/model/renault/kadjar",
+   "engines": [
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1265000,
+     "hi": 1430000,
+     "n": 321
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2019,
+     "lo": 1100000,
+     "hi": 1280000,
+     "n": 290
+    },
+    {
+     "name": "1.3 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2022,
+     "lo": 1470000,
+     "hi": 1584000,
+     "n": 23
+    },
+    {
+     "name": "1.6 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1166000,
+     "hi": 1412000,
+     "n": 16
+    },
+    {
+     "name": "1.2 TCe",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2017,
+     "lo": 1049000,
+     "hi": 1158000,
+     "n": 16
+    },
+    {
+     "name": "1.2 TCe",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2018,
+     "lo": 1049000,
+     "hi": 1545000,
+     "n": 16
+    }
+   ],
    "years": {
     "2022": {
      "med": 1560000,
@@ -9345,6 +15002,48 @@
   },
   "chevrolet-cruze": {
    "url": "https://otokarar.net/model/chevrolet/cruze",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2013,
+     "lo": 439000,
+     "hi": 674000,
+     "n": 596
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2013,
+     "lo": 565000,
+     "hi": 670000,
+     "n": 559
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2013,
+     "lo": 548000,
+     "hi": 877000,
+     "n": 338
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2013,
+     "lo": 465000,
+     "hi": 685000,
+     "n": 334
+    }
+   ],
    "years": {
     "2013": {
      "med": 672000,
@@ -9378,6 +15077,78 @@
   },
   "chevrolet-aveo": {
    "url": "https://otokarar.net/model/chevrolet/aveo",
+   "engines": [
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2013,
+     "lo": 399000,
+     "hi": 779000,
+     "n": 200
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2013,
+     "lo": 399000,
+     "hi": 779000,
+     "n": 173
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 375000,
+     "hi": 620000,
+     "n": 171
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 399000,
+     "hi": 620000,
+     "n": 126
+    },
+    {
+     "name": "1.3",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2013,
+     "lo": 480000,
+     "hi": 675000,
+     "n": 62
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2012,
+     "lo": 369000,
+     "hi": 625000,
+     "n": 11
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2012,
+     "lo": 369000,
+     "hi": 518000,
+     "n": 11
+    }
+   ],
    "years": {
     "2013": {
      "med": 585000,
@@ -9411,6 +15182,58 @@
   },
   "hyundai-getz": {
    "url": "https://otokarar.net/model/hyundai/getz",
+   "engines": [
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2011,
+     "lo": 545000,
+     "hi": 809000,
+     "n": 66
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2011,
+     "lo": 593000,
+     "hi": 830000,
+     "n": 66
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 469000,
+     "hi": 809000,
+     "n": 66
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 485000,
+     "hi": 809000,
+     "n": 66
+    },
+    {
+     "name": "1.5 CRDi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 365000,
+     "hi": 495000,
+     "n": 30
+    }
+   ],
    "years": {
     "2011": {
      "med": 745000,
@@ -9430,6 +15253,58 @@
   },
   "kia-cerato": {
    "url": "https://otokarar.net/model/kia/cerato",
+   "engines": [
+    {
+     "name": "1.6 CRDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2018,
+     "lo": 875000,
+     "hi": 1185000,
+     "n": 78
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2023,
+     "lo": 869000,
+     "hi": 1524000,
+     "n": 47
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2024,
+     "lo": 928000,
+     "hi": 1875000,
+     "n": 31
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2017,
+     "lo": 869000,
+     "hi": 928000,
+     "n": 24
+    },
+    {
+     "name": "1.6 MPI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2017,
+     "lo": 869000,
+     "hi": 928000,
+     "n": 24
+    }
+   ],
    "years": {
     "2024": {
      "med": 1269000,
@@ -9487,6 +15362,7 @@
   },
   "mitsubishi-lancer": {
    "url": "https://otokarar.net/model/mitsubishi/lancer",
+   "engines": [],
    "years": {
     "2015": {
      "med": 1050000,
@@ -9528,6 +15404,28 @@
   },
   "suzuki-swift": {
    "url": "https://otokarar.net/model/suzuki/swift",
+   "engines": [
+    {
+     "name": "1.2",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 1090000,
+     "hi": 1635000,
+     "n": 34
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2023,
+     "lo": 750000,
+     "hi": 1324000,
+     "n": 8
+    }
+   ],
    "years": {
     "2025": {
      "med": 1635000,
@@ -9609,6 +15507,58 @@
   },
   "suzuki-vitara": {
    "url": "https://otokarar.net/model/suzuki/vitara",
+   "engines": [
+    {
+     "name": "1.4",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2026,
+     "lo": 1490000,
+     "hi": 1968000,
+     "n": 180
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2025,
+     "lo": 1116000,
+     "hi": 1770000,
+     "n": 112
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2018,
+     "lo": 1236000,
+     "hi": 1385000,
+     "n": 70
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2018,
+     "lo": 1238000,
+     "hi": 1356000,
+     "n": 70
+    },
+    {
+     "name": "1.4",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2021,
+     "lo": 1129000,
+     "hi": 1575000,
+     "n": 22
+    }
+   ],
    "years": {
     "2026": {
      "med": 1950000,
@@ -9689,6 +15639,7 @@
   },
   "mazda-cx5": {
    "url": "https://otokarar.net/model/mazda/cx-5",
+   "engines": [],
    "years": {
     "2018": {
      "med": 1850000,
@@ -9706,6 +15657,68 @@
   },
   "skoda-rapid": {
    "url": "https://otokarar.net/model/skoda/rapid",
+   "engines": [
+    {
+     "name": "1.4 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 806000,
+     "hi": 1198000,
+     "n": 117
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2017,
+     "lo": 837000,
+     "hi": 995000,
+     "n": 84
+    },
+    {
+     "name": "1.4 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2017,
+     "lo": 850000,
+     "hi": 995000,
+     "n": 65
+    },
+    {
+     "name": "1.0 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2018,
+     "lo": 890000,
+     "hi": 1100000,
+     "n": 44
+    },
+    {
+     "name": "1.2 TSI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2016,
+     "lo": 525000,
+     "hi": 987000,
+     "n": 28
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2015,
+     "lo": 810000,
+     "hi": 1040000,
+     "n": 26
+    }
+   ],
    "years": {
     "2018": {
      "med": 1100000,
@@ -9758,6 +15771,7 @@
   },
   "seat-toledo": {
    "url": "https://otokarar.net/model/seat/toledo",
+   "engines": [],
    "years": {
     "2017": {
      "med": 995000,
@@ -9796,6 +15810,38 @@
   },
   "dacia-logan": {
    "url": "https://otokarar.net/model/dacia/logan",
+   "engines": [
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2020,
+     "lo": 250000,
+     "hi": 900000,
+     "n": 62
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2015,
+     "lo": 332000,
+     "hi": 671000,
+     "n": 40
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2015,
+     "lo": 390000,
+     "hi": 671000,
+     "n": 17
+    }
+   ],
    "years": {
     "2026": {
      "med": 1580000,
@@ -9874,6 +15920,18 @@
   },
   "fiat-albea": {
    "url": "https://otokarar.net/model/fiat/albea",
+   "engines": [
+    {
+     "name": "1.2",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 245000,
+     "hi": 275000,
+     "n": 55
+    }
+   ],
    "years": {
     "2011": {
      "med": 250000,
@@ -9893,6 +15951,7 @@
   },
   "renault-laguna": {
    "url": "https://otokarar.net/model/renault/laguna",
+   "engines": [],
    "years": {
     "2010": {
      "med": 680000,
@@ -9904,6 +15963,7 @@
   },
   "toyota-avensis": {
    "url": "https://otokarar.net/model/toyota/avensis",
+   "engines": [],
    "years": {
     "2016": {
      "med": 1170000,
@@ -9954,6 +16014,18 @@
   },
   "honda-accord": {
    "url": "https://otokarar.net/model/honda/accord",
+   "engines": [
+    {
+     "name": "1.5 VTEC",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2023,
+     "lo": 1940000,
+     "hi": 2020000,
+     "n": 70
+    }
+   ],
    "years": {
     "2023": {
      "med": 2006000,
@@ -10011,6 +16083,18 @@
   },
   "ford-mondeo": {
    "url": "https://otokarar.net/model/ford/mondeo",
+   "engines": [
+    {
+     "name": "2.0 TDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2018,
+     "lo": 590000,
+     "hi": 1450000,
+     "n": 16
+    }
+   ],
    "years": {
     "2020": {
      "med": 1464000,
@@ -10090,6 +16174,78 @@
   },
   "ford-ranger": {
    "url": "https://otokarar.net/model/ford/ranger",
+   "engines": [
+    {
+     "name": "2.0 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2025,
+     "lo": 1350000,
+     "hi": 3250000,
+     "n": 876
+    },
+    {
+     "name": "2.2 TDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2018,
+     "lo": 1080000,
+     "hi": 1470000,
+     "n": 122
+    },
+    {
+     "name": "2.2 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2018,
+     "lo": 945000,
+     "hi": 1465000,
+     "n": 122
+    },
+    {
+     "name": "2.0 EcoBlue",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2020,
+     "to": 2022,
+     "lo": 1755000,
+     "hi": 2075000,
+     "n": 21
+    },
+    {
+     "name": "3.2 TDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2018,
+     "lo": 1320000,
+     "hi": 1899000,
+     "n": 15
+    },
+    {
+     "name": "2.5 TDCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2011,
+     "lo": 743000,
+     "hi": 840000,
+     "n": 11
+    },
+    {
+     "name": "2.5 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2011,
+     "lo": 550000,
+     "hi": 620000,
+     "n": 11
+    }
+   ],
    "years": {
     "2025": {
      "med": 3250000,
@@ -10205,6 +16361,48 @@
   },
   "toyota-hilux": {
    "url": "https://otokarar.net/model/toyota/hilux",
+   "engines": [
+    {
+     "name": "2.4",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2026,
+     "lo": 1450000,
+     "hi": 2820000,
+     "n": 1386
+    },
+    {
+     "name": "2.4",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2015,
+     "to": 2022,
+     "lo": 1063000,
+     "hi": 1690000,
+     "n": 572
+    },
+    {
+     "name": "2.8",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2025,
+     "lo": 1325000,
+     "hi": 3450000,
+     "n": 27
+    },
+    {
+     "name": "2.5",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 600000,
+     "hi": 1475000,
+     "n": 11
+    }
+   ],
    "years": {
     "2026": {
      "med": 2280000,
@@ -10327,6 +16525,18 @@
   },
   "toyota-yaris-cross": {
    "url": "https://otokarar.net/model/toyota/yaris-cross",
+   "engines": [
+    {
+     "name": "1.5 Hybrid",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 1740000,
+     "hi": 2165000,
+     "n": 24
+    }
+   ],
    "years": {
     "2025": {
      "med": 2150000,
@@ -10356,6 +16566,7 @@
   },
   "kia-niro": {
    "url": "https://otokarar.net/model/kia/niro",
+   "engines": [],
    "years": {
     "2022": {
      "med": 1850000,
@@ -10373,6 +16584,58 @@
   },
   "mercedes-cla": {
    "url": "https://otokarar.net/model/mercedes-benz/cla",
+   "engines": [
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 2590000,
+     "hi": 5000000,
+     "n": 606
+    },
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2020,
+     "lo": 1450000,
+     "hi": 2675000,
+     "n": 328
+    },
+    {
+     "name": "1.3",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 3215000,
+     "hi": 3590000,
+     "n": 200
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2013,
+     "to": 2019,
+     "lo": 1585000,
+     "hi": 2425000,
+     "n": 134
+    },
+    {
+     "name": "200 AMG",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2023,
+     "lo": 1925000,
+     "hi": 3195000,
+     "n": 22
+    }
+   ],
    "years": {
     "2026": {
      "med": 5000000,
@@ -10476,6 +16739,28 @@
   },
   "bmw-x3": {
    "url": "https://otokarar.net/model/bmw/x3",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2025,
+     "lo": 1695000,
+     "hi": 5366000,
+     "n": 680
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2025,
+     "lo": 950000,
+     "hi": 6471000,
+     "n": 64
+    }
+   ],
    "years": {
     "2025": {
      "med": 5366000,
@@ -10593,6 +16878,28 @@
   },
   "peugeot-508": {
    "url": "https://otokarar.net/model/peugeot/508",
+   "engines": [
+    {
+     "name": "1.5 BlueHDi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 1398000,
+     "hi": 2045000,
+     "n": 646
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2015,
+     "lo": 925000,
+     "hi": 1115000,
+     "n": 20
+    }
+   ],
    "years": {
     "2024": {
      "med": 2045000,
@@ -10694,6 +17001,38 @@
   },
   "peugeot-408": {
    "url": "https://otokarar.net/model/peugeot/408",
+   "engines": [
+    {
+     "name": "1.2 PureTech",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 1639000,
+     "hi": 2055000,
+     "n": 2271
+    },
+    {
+     "name": "1.2 Mhev",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 1955000,
+     "hi": 2480000,
+     "n": 384
+    },
+    {
+     "name": "1.2 MHEV",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 2065000,
+     "hi": 2480000,
+     "n": 108
+    }
+   ],
    "years": {
     "2026": {
      "med": 2480000,
@@ -10727,6 +17066,48 @@
   },
   "opel-crossland": {
    "url": "https://otokarar.net/model/opel/crossland",
+   "engines": [
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2024,
+     "lo": 1095000,
+     "hi": 1378000,
+     "n": 914
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2020,
+     "to": 2023,
+     "lo": 970000,
+     "hi": 1210000,
+     "n": 298
+    },
+    {
+     "name": "1.2",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2023,
+     "lo": 1170000,
+     "hi": 1349000,
+     "n": 154
+    },
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2021,
+     "to": 2022,
+     "lo": 1180000,
+     "hi": 1338000,
+     "n": 95
+    }
+   ],
    "years": {
     "2024": {
      "med": 1249000,
@@ -10766,6 +17147,38 @@
   },
   "togg-t10f": {
    "url": "https://otokarar.net/model/togg/t10f",
+   "engines": [
+    {
+     "name": "T10F",
+     "fuel": "Elektrik",
+     "trans": "Otomatik",
+     "from": 2025,
+     "to": 2026,
+     "lo": 1745000,
+     "hi": 2736000,
+     "n": 482
+    },
+    {
+     "name": "V2 Uzun",
+     "fuel": "Elektrik",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2026,
+     "lo": 1900000,
+     "hi": 2341000,
+     "n": 172
+    },
+    {
+     "name": "V1 Uzun",
+     "fuel": "Elektrik",
+     "trans": "Otomatik",
+     "from": 2024,
+     "to": 2025,
+     "lo": 1900000,
+     "hi": 2199000,
+     "n": 155
+    }
+   ],
    "years": {
     "2026": {
      "med": 2350000,
@@ -10791,6 +17204,68 @@
   },
   "vw-amarok": {
    "url": "https://otokarar.net/model/volkswagen/amarok",
+   "engines": [
+    {
+     "name": "3.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2025,
+     "lo": 1395000,
+     "hi": 3475000,
+     "n": 617
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 2499000,
+     "hi": 3295000,
+     "n": 386
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2017,
+     "lo": 1125000,
+     "hi": 1590000,
+     "n": 366
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2012,
+     "to": 2017,
+     "lo": 837000,
+     "hi": 1499000,
+     "n": 228
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2017,
+     "lo": 795000,
+     "hi": 1499000,
+     "n": 44
+    },
+    {
+     "name": "3.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2018,
+     "lo": 1170000,
+     "hi": 1400000,
+     "n": 25
+    }
+   ],
    "years": {
     "2025": {
      "med": 3400000,
@@ -10893,6 +17368,28 @@
   },
   "nissan-navara": {
    "url": "https://otokarar.net/model/nissan/navara",
+   "engines": [
+    {
+     "name": "2.3 DCI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2021,
+     "lo": 998000,
+     "hi": 1695000,
+     "n": 46
+    },
+    {
+     "name": "2.3 DCI",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2016,
+     "to": 2018,
+     "lo": 915000,
+     "hi": 1160000,
+     "n": 44
+    }
+   ],
    "years": {
     "2021": {
      "med": 1695000,
@@ -10963,6 +17460,1604 @@
      "hi": 1355000,
      "n": 3,
      "km": 347000
+    }
+   }
+  },
+  "renault-fluence": {
+   "url": "https://otokarar.net/model/renault/fluence",
+   "engines": [
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 490000,
+     "hi": 920000,
+     "n": 1870
+    },
+    {
+     "name": "1.5 dCi",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2016,
+     "lo": 549000,
+     "hi": 890000,
+     "n": 1695
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2015,
+     "lo": 487000,
+     "hi": 741000,
+     "n": 753
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2016,
+     "lo": 510000,
+     "hi": 891000,
+     "n": 631
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2015,
+     "lo": 487000,
+     "hi": 875000,
+     "n": 502
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2014,
+     "lo": 510000,
+     "hi": 875000,
+     "n": 497
+    }
+   ],
+   "years": {
+    "2016": {
+     "med": 879000,
+     "lo": 790000,
+     "hi": 915000,
+     "n": 12,
+     "km": 225000
+    },
+    "2015": {
+     "med": 825000,
+     "lo": 736000,
+     "hi": 920000,
+     "n": 16,
+     "km": 230000
+    },
+    "2014": {
+     "med": 739000,
+     "lo": 644000,
+     "hi": 800000,
+     "n": 16,
+     "km": 232000
+    },
+    "2013": {
+     "med": 675000,
+     "lo": 597000,
+     "hi": 775000,
+     "n": 33,
+     "km": 250000
+    },
+    "2012": {
+     "med": 603000,
+     "lo": 549000,
+     "hi": 643000,
+     "n": 48,
+     "km": 265000
+    },
+    "2011": {
+     "med": 575000,
+     "lo": 490000,
+     "hi": 875000,
+     "n": 34,
+     "km": 280000
+    },
+    "2010": {
+     "med": 490000,
+     "lo": 487000,
+     "hi": 542000,
+     "n": 28,
+     "km": 295000
+    }
+   }
+  },
+  "opel-zafira": {
+   "url": "https://otokarar.net/model/opel/zafira",
+   "engines": [],
+   "years": {
+    "2025": {
+     "med": 1780000,
+     "lo": 1623000,
+     "hi": 1781000,
+     "n": 3
+    },
+    "2015": {
+     "med": 1250000,
+     "lo": 1250000,
+     "hi": 1250000,
+     "n": 1
+    },
+    "2014": {
+     "med": 965000,
+     "lo": 965000,
+     "hi": 965000,
+     "n": 1
+    },
+    "2013": {
+     "med": 850000,
+     "lo": 850000,
+     "hi": 850000,
+     "n": 1
+    },
+    "2012": {
+     "med": 920000,
+     "lo": 920000,
+     "hi": 920000,
+     "n": 1
+    },
+    "2010": {
+     "med": 550000,
+     "lo": 550000,
+     "hi": 550000,
+     "n": 1
+    }
+   }
+  },
+  "ford-cmax": {
+   "url": "https://otokarar.net/model/ford/c-max",
+   "engines": [
+    {
+     "name": "1.6 TDCi",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2010,
+     "to": 2017,
+     "lo": 600000,
+     "hi": 1220000,
+     "n": 40
+    }
+   ],
+   "years": {
+    "2018": {
+     "med": 1000000,
+     "lo": 1000000,
+     "hi": 1000000,
+     "n": 1
+    },
+    "2017": {
+     "med": 1080000,
+     "lo": 820000,
+     "hi": 1200000,
+     "n": 6
+    },
+    "2016": {
+     "med": 1099000,
+     "lo": 650000,
+     "hi": 1180000,
+     "n": 6
+    },
+    "2015": {
+     "med": 1040000,
+     "lo": 740000,
+     "hi": 1200000,
+     "n": 6,
+     "km": 177000
+    },
+    "2014": {
+     "med": 1220000,
+     "lo": 915000,
+     "hi": 1250000,
+     "n": 4,
+     "km": 173000
+    },
+    "2013": {
+     "med": 899000,
+     "lo": 875000,
+     "hi": 963000,
+     "n": 6,
+     "km": 182000
+    },
+    "2012": {
+     "med": 815000,
+     "lo": 795000,
+     "hi": 885000,
+     "n": 4,
+     "km": 214000
+    },
+    "2011": {
+     "med": 695000,
+     "lo": 650000,
+     "hi": 800000,
+     "n": 5,
+     "km": 202000
+    },
+    "2010": {
+     "med": 665000,
+     "lo": 600000,
+     "hi": 780000,
+     "n": 3,
+     "km": 258000
+    }
+   }
+  },
+  "vw-scirocco": {
+   "url": "https://otokarar.net/model/volkswagen/scirocco",
+   "engines": [],
+   "years": {
+    "2016": {
+     "med": 1365000,
+     "lo": 955000,
+     "hi": 1760000,
+     "n": 3,
+     "km": 174000
+    },
+    "2015": {
+     "med": 1395000,
+     "lo": 1153000,
+     "hi": 1395000,
+     "n": 4,
+     "km": 178000
+    },
+    "2014": {
+     "med": 1395000,
+     "lo": 1011000,
+     "hi": 1395000,
+     "n": 4,
+     "km": 196000
+    },
+    "2013": {
+     "med": 1258000,
+     "lo": 1258000,
+     "hi": 1375000,
+     "n": 6,
+     "km": 189000
+    },
+    "2012": {
+     "med": 850000,
+     "lo": 850000,
+     "hi": 850000,
+     "n": 5,
+     "km": 220000
+    },
+    "2011": {
+     "med": 802000,
+     "lo": 444000,
+     "hi": 802000,
+     "n": 5,
+     "km": 215000
+    },
+    "2010": {
+     "med": 735000,
+     "lo": 650000,
+     "hi": 800000,
+     "n": 3,
+     "km": 239000
+    },
+    "2009": {
+     "med": 620000,
+     "lo": 620000,
+     "hi": 620000,
+     "n": 1,
+     "km": 245000
+    }
+   }
+  },
+  "vw-arteon": {
+   "url": "https://otokarar.net/model/volkswagen/arteon",
+   "engines": [
+    {
+     "name": "1.5 TSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2019,
+     "lo": 1950000,
+     "hi": 2750000,
+     "n": 62
+    },
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2019,
+     "lo": 2050000,
+     "hi": 2550000,
+     "n": 22
+    }
+   ],
+   "years": {
+    "2019": {
+     "med": 2550000,
+     "lo": 2200000,
+     "hi": 2750000,
+     "n": 3,
+     "km": 159000
+    },
+    "2018": {
+     "med": 2159000,
+     "lo": 2155000,
+     "hi": 2180000,
+     "n": 3,
+     "km": 148000
+    },
+    "2017": {
+     "med": 2050000,
+     "lo": 1950000,
+     "hi": 2050000,
+     "n": 5,
+     "km": 200000
+    }
+   }
+  },
+  "audi-a1": {
+   "url": "https://otokarar.net/model/audi/a1",
+   "engines": [],
+   "years": {
+    "2018": {
+     "med": 1375000,
+     "lo": 1375000,
+     "hi": 1375000,
+     "n": 1
+    },
+    "2016": {
+     "med": 1180000,
+     "lo": 1180000,
+     "hi": 1350000,
+     "n": 3
+    },
+    "2015": {
+     "med": 1150000,
+     "lo": 925000,
+     "hi": 1150000,
+     "n": 5
+    },
+    "2014": {
+     "med": 1070000,
+     "lo": 875000,
+     "hi": 1080000,
+     "n": 10
+    },
+    "2013": {
+     "med": 1070000,
+     "lo": 980000,
+     "hi": 1090000,
+     "n": 6,
+     "km": 175000
+    },
+    "2012": {
+     "med": 971000,
+     "lo": 923000,
+     "hi": 1020000,
+     "n": 8,
+     "km": 180000
+    },
+    "2011": {
+     "med": 900000,
+     "lo": 770000,
+     "hi": 1000000,
+     "n": 15,
+     "km": 195000
+    }
+   }
+  },
+  "audi-q2": {
+   "url": "https://otokarar.net/model/audi/q2",
+   "engines": [
+    {
+     "name": "1.6 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2016,
+     "to": 2020,
+     "lo": 1625000,
+     "hi": 1890000,
+     "n": 348
+    },
+    {
+     "name": "35 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2026,
+     "lo": 1810000,
+     "hi": 2570000,
+     "n": 234
+    },
+    {
+     "name": "30 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2020,
+     "lo": 1750000,
+     "hi": 1890000,
+     "n": 176
+    },
+    {
+     "name": "1.0 TFSI",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2019,
+     "lo": 1645000,
+     "hi": 1800000,
+     "n": 97
+    }
+   ],
+   "years": {
+    "2026": {
+     "med": 2570000,
+     "lo": 2570000,
+     "hi": 2570000,
+     "n": 1,
+     "km": 10000
+    },
+    "2025": {
+     "med": 2470000,
+     "lo": 2470000,
+     "hi": 2470000,
+     "n": 1,
+     "km": 14000
+    },
+    "2024": {
+     "med": 2349000,
+     "lo": 2349000,
+     "hi": 2349000,
+     "n": 2,
+     "km": 37000
+    },
+    "2023": {
+     "med": 2298000,
+     "lo": 2298000,
+     "hi": 2298000,
+     "n": 2,
+     "km": 53000
+    },
+    "2022": {
+     "med": 2145000,
+     "lo": 2145000,
+     "hi": 2145000,
+     "n": 1,
+     "km": 66000
+    },
+    "2021": {
+     "med": 1992000,
+     "lo": 1992000,
+     "hi": 1992000,
+     "n": 1,
+     "km": 68000
+    },
+    "2020": {
+     "med": 1890000,
+     "lo": 1835000,
+     "hi": 2037000,
+     "n": 7,
+     "km": 100000
+    },
+    "2019": {
+     "med": 1800000,
+     "lo": 1750000,
+     "hi": 1837000,
+     "n": 10,
+     "km": 98000
+    },
+    "2018": {
+     "med": 1713000,
+     "lo": 1670000,
+     "hi": 1820000,
+     "n": 8,
+     "km": 119000
+    },
+    "2017": {
+     "med": 1650000,
+     "lo": 1527000,
+     "hi": 1874000,
+     "n": 9,
+     "km": 134000
+    },
+    "2016": {
+     "med": 1625000,
+     "lo": 1570000,
+     "hi": 1775000,
+     "n": 4,
+     "km": 134000
+    }
+   }
+  },
+  "audi-q5": {
+   "url": "https://otokarar.net/model/audi/q5",
+   "engines": [
+    {
+     "name": "2.0 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2010,
+     "to": 2025,
+     "lo": 1380000,
+     "hi": 6975000,
+     "n": 53
+    },
+    {
+     "name": "40 TDI",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2024,
+     "lo": 3100000,
+     "hi": 6550000,
+     "n": 10
+    }
+   ],
+   "years": {
+    "2025": {
+     "med": 7300000,
+     "lo": 6975000,
+     "hi": 7300000,
+     "n": 2
+    },
+    "2024": {
+     "med": 6550000,
+     "lo": 6490000,
+     "hi": 6550000,
+     "n": 2
+    },
+    "2023": {
+     "med": 5475000,
+     "lo": 5000000,
+     "hi": 5500000,
+     "n": 3
+    },
+    "2021": {
+     "med": 5428000,
+     "lo": 4173000,
+     "hi": 5428000,
+     "n": 2,
+     "km": 86000
+    },
+    "2020": {
+     "med": 3290000,
+     "lo": 3290000,
+     "hi": 3290000,
+     "n": 1,
+     "km": 151000
+    },
+    "2019": {
+     "med": 3100000,
+     "lo": 3050000,
+     "hi": 3600000,
+     "n": 3
+    },
+    "2017": {
+     "med": 2716000,
+     "lo": 2659000,
+     "hi": 2716000,
+     "n": 2,
+     "km": 178000
+    },
+    "2016": {
+     "med": 1940000,
+     "lo": 1750000,
+     "hi": 1940000,
+     "n": 2,
+     "km": 223000
+    },
+    "2015": {
+     "med": 1900000,
+     "lo": 1900000,
+     "hi": 1900000,
+     "n": 2,
+     "km": 210000
+    },
+    "2014": {
+     "med": 1829000,
+     "lo": 1829000,
+     "hi": 1829000,
+     "n": 2,
+     "km": 223000
+    },
+    "2013": {
+     "med": 1850000,
+     "lo": 1850000,
+     "hi": 1850000,
+     "n": 1,
+     "km": 270000
+    },
+    "2012": {
+     "med": 2100000,
+     "lo": 2100000,
+     "hi": 2100000,
+     "n": 1,
+     "km": 258000
+    },
+    "2011": {
+     "med": 1380000,
+     "lo": 1380000,
+     "hi": 1380000,
+     "n": 1,
+     "km": 259000
+    },
+    "2010": {
+     "med": 1700000,
+     "lo": 1500000,
+     "hi": 1700000,
+     "n": 2,
+     "km": 242000
+    }
+   }
+  },
+  "mercedes-gla": {
+   "url": "https://otokarar.net/model/mercedes-benz/gla",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2018,
+     "lo": 1388000,
+     "hi": 2110000,
+     "n": 110
+    },
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2025,
+     "lo": 2575000,
+     "hi": 3847000,
+     "n": 106
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2020,
+     "lo": 1615000,
+     "hi": 2838000,
+     "n": 63
+    },
+    {
+     "name": "1.3",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 3373000,
+     "hi": 3629000,
+     "n": 24
+    }
+   ],
+   "years": {
+    "2025": {
+     "med": 3847000,
+     "lo": 3629000,
+     "hi": 3847000,
+     "n": 2,
+     "km": 9000
+    },
+    "2024": {
+     "med": 3535000,
+     "lo": 3485000,
+     "hi": 3535000,
+     "n": 2
+    },
+    "2023": {
+     "med": 3285000,
+     "lo": 3285000,
+     "hi": 3373000,
+     "n": 4,
+     "km": 39000
+    },
+    "2022": {
+     "med": 3125000,
+     "lo": 3119000,
+     "hi": 3125000,
+     "n": 2,
+     "km": 62000
+    },
+    "2021": {
+     "med": 2999000,
+     "lo": 2999000,
+     "hi": 2999000,
+     "n": 2,
+     "km": 67000
+    },
+    "2020": {
+     "med": 2695000,
+     "lo": 2575000,
+     "hi": 4861000,
+     "n": 5,
+     "km": 86000
+    },
+    "2019": {
+     "med": 2250000,
+     "lo": 2250000,
+     "hi": 2250000,
+     "n": 1
+    },
+    "2018": {
+     "med": 2110000,
+     "lo": 2080000,
+     "hi": 2350000,
+     "n": 3,
+     "km": 86000
+    },
+    "2017": {
+     "med": 1995000,
+     "lo": 1985000,
+     "hi": 2263000,
+     "n": 4,
+     "km": 124000
+    },
+    "2016": {
+     "med": 1715000,
+     "lo": 1715000,
+     "hi": 1965000,
+     "n": 7,
+     "km": 140000
+    },
+    "2015": {
+     "med": 1630000,
+     "lo": 1630000,
+     "hi": 1850000,
+     "n": 7,
+     "km": 166000
+    },
+    "2014": {
+     "med": 1680000,
+     "lo": 1388000,
+     "hi": 1699000,
+     "n": 5,
+     "km": 174000
+    }
+   }
+  },
+  "mercedes-glc": {
+   "url": "https://otokarar.net/model/mercedes-benz/glc",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 4411000,
+     "hi": 7168000,
+     "n": 129
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2025,
+     "lo": 4411000,
+     "hi": 7168000,
+     "n": 129
+    },
+    {
+     "name": "2.0",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 5324000,
+     "hi": 9173000,
+     "n": 54
+    },
+    {
+     "name": "220d",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2023,
+     "lo": 2650000,
+     "hi": 4911000,
+     "n": 19
+    },
+    {
+     "name": "1.9",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2022,
+     "lo": 3975000,
+     "hi": 4621000,
+     "n": 10
+    }
+   ],
+   "years": {
+    "2026": {
+     "med": 6978000,
+     "lo": 6978000,
+     "hi": 6978000,
+     "n": 1,
+     "km": 6000
+    },
+    "2025": {
+     "med": 7315000,
+     "lo": 7168000,
+     "hi": 9367000,
+     "n": 4,
+     "km": 19000
+    },
+    "2024": {
+     "med": 6797000,
+     "lo": 6750000,
+     "hi": 9173000,
+     "n": 6,
+     "km": 25000
+    },
+    "2023": {
+     "med": 4911000,
+     "lo": 4411000,
+     "hi": 6924000,
+     "n": 7,
+     "km": 55000
+    },
+    "2022": {
+     "med": 5324000,
+     "lo": 4614000,
+     "hi": 5324000,
+     "n": 2,
+     "km": 75000
+    },
+    "2021": {
+     "med": 4200000,
+     "lo": 4200000,
+     "hi": 4200000,
+     "n": 1
+    },
+    "2020": {
+     "med": 4621000,
+     "lo": 4359000,
+     "hi": 4621000,
+     "n": 2,
+     "km": 122000
+    },
+    "2019": {
+     "med": 4425000,
+     "lo": 3975000,
+     "hi": 4425000,
+     "n": 2
+    },
+    "2018": {
+     "med": 3000000,
+     "lo": 2998000,
+     "hi": 3000000,
+     "n": 2,
+     "km": 173000
+    },
+    "2017": {
+     "med": 3050000,
+     "lo": 2999000,
+     "hi": 3160000,
+     "n": 3,
+     "km": 136000
+    },
+    "2016": {
+     "med": 3232000,
+     "lo": 3100000,
+     "hi": 3232000,
+     "n": 2,
+     "km": 166000
+    },
+    "2015": {
+     "med": 2650000,
+     "lo": 2375000,
+     "hi": 3215000,
+     "n": 5,
+     "km": 176000
+    }
+   }
+  },
+  "hyundai-ix35": {
+   "url": "https://otokarar.net/model/hyundai/ix35",
+   "engines": [
+    {
+     "name": "1.6 GDI",
+     "fuel": "Benzin+LPG",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2015,
+     "lo": 909000,
+     "hi": 1249000,
+     "n": 278
+    },
+    {
+     "name": "1.6 GDI",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2015,
+     "lo": 700000,
+     "hi": 1260000,
+     "n": 278
+    }
+   ],
+   "years": {
+    "2015": {
+     "med": 1225000,
+     "lo": 1131000,
+     "hi": 1249000,
+     "n": 8,
+     "km": 143000
+    },
+    "2014": {
+     "med": 1260000,
+     "lo": 1139000,
+     "hi": 1260000,
+     "n": 6,
+     "km": 165000
+    },
+    "2013": {
+     "med": 1086000,
+     "lo": 984000,
+     "hi": 1150000,
+     "n": 8,
+     "km": 162000
+    },
+    "2012": {
+     "med": 1099000,
+     "lo": 909000,
+     "hi": 1100000,
+     "n": 6,
+     "km": 196000
+    },
+    "2011": {
+     "med": 920000,
+     "lo": 700000,
+     "hi": 995000,
+     "n": 5,
+     "km": 216000
+    },
+    "2010": {
+     "med": 895000,
+     "lo": 855000,
+     "hi": 895000,
+     "n": 2
+    }
+   }
+  },
+  "hyundai-santafe": {
+   "url": "https://otokarar.net/model/hyundai/santa-fe",
+   "engines": [],
+   "years": {
+    "2025": {
+     "med": 5300000,
+     "lo": 5300000,
+     "hi": 5300000,
+     "n": 1
+    },
+    "2024": {
+     "med": 4200000,
+     "lo": 3970000,
+     "hi": 4450000,
+     "n": 3
+    },
+    "2023": {
+     "med": 2800000,
+     "lo": 2800000,
+     "hi": 2800000,
+     "n": 2,
+     "km": 88000
+    },
+    "2022": {
+     "med": 3050000,
+     "lo": 2680000,
+     "hi": 3050000,
+     "n": 2,
+     "km": 81000
+    },
+    "2021": {
+     "med": 2835000,
+     "lo": 2250000,
+     "hi": 2835000,
+     "n": 2
+    },
+    "2015": {
+     "med": 1970000,
+     "lo": 1970000,
+     "hi": 1970000,
+     "n": 1
+    },
+    "2014": {
+     "med": 1350000,
+     "lo": 1350000,
+     "hi": 1350000,
+     "n": 1
+    },
+    "2013": {
+     "med": 1220000,
+     "lo": 1220000,
+     "hi": 1220000,
+     "n": 1
+    }
+   }
+  },
+  "kia-sorento": {
+   "url": "https://otokarar.net/model/kia/sorento",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2026,
+     "lo": 2801000,
+     "hi": 5990000,
+     "n": 32
+    },
+    {
+     "name": "1.6",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2022,
+     "to": 2025,
+     "lo": 2801000,
+     "hi": 5790000,
+     "n": 16
+    }
+   ],
+   "years": {
+    "2026": {
+     "med": 5990000,
+     "lo": 5990000,
+     "hi": 5990000,
+     "n": 1
+    },
+    "2025": {
+     "med": 5790000,
+     "lo": 5550000,
+     "hi": 5790000,
+     "n": 2
+    },
+    "2024": {
+     "med": 5500000,
+     "lo": 4200000,
+     "hi": 5500000,
+     "n": 2
+    },
+    "2023": {
+     "med": 3365000,
+     "lo": 3100000,
+     "hi": 3365000,
+     "n": 3,
+     "km": 54000
+    },
+    "2022": {
+     "med": 2801000,
+     "lo": 2801000,
+     "hi": 2801000,
+     "n": 3,
+     "km": 98000
+    },
+    "2018": {
+     "med": 2490000,
+     "lo": 2490000,
+     "hi": 2490000,
+     "n": 1
+    },
+    "2016": {
+     "med": 1700000,
+     "lo": 1490000,
+     "hi": 1700000,
+     "n": 2
+    },
+    "2015": {
+     "med": 1730000,
+     "lo": 1730000,
+     "hi": 1730000,
+     "n": 1
+    },
+    "2014": {
+     "med": 1375000,
+     "lo": 1130000,
+     "hi": 1375000,
+     "n": 2
+    },
+    "2011": {
+     "med": 990000,
+     "lo": 990000,
+     "hi": 990000,
+     "n": 1
+    },
+    "2010": {
+     "med": 1250000,
+     "lo": 870000,
+     "hi": 1250000,
+     "n": 2,
+     "km": 282000
+    }
+   }
+  },
+  "nissan-note": {
+   "url": "https://otokarar.net/model/nissan/note",
+   "engines": [],
+   "years": {
+    "2014": {
+     "med": 670000,
+     "lo": 650000,
+     "hi": 875000,
+     "n": 3
+    },
+    "2013": {
+     "med": 658000,
+     "lo": 520000,
+     "hi": 850000,
+     "n": 8
+    },
+    "2012": {
+     "med": 700000,
+     "lo": 525000,
+     "hi": 750000,
+     "n": 4
+    },
+    "2011": {
+     "med": 556000,
+     "lo": 515000,
+     "hi": 720000,
+     "n": 4
+    },
+    "2010": {
+     "med": 580000,
+     "lo": 500000,
+     "hi": 625000,
+     "n": 5
+    }
+   }
+  },
+  "jeep-renegade": {
+   "url": "https://otokarar.net/model/jeep/renegade",
+   "engines": [
+    {
+     "name": "1.6 Multijet",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2017,
+     "to": 2020,
+     "lo": 1255000,
+     "hi": 1480000,
+     "n": 252
+    },
+    {
+     "name": "1.3",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2019,
+     "to": 2022,
+     "lo": 1291000,
+     "hi": 1475000,
+     "n": 190
+    },
+    {
+     "name": "1.5",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2023,
+     "to": 2024,
+     "lo": 1430000,
+     "hi": 1798000,
+     "n": 56
+    },
+    {
+     "name": "1.0",
+     "fuel": "Benzin",
+     "trans": "Manuel",
+     "from": 2020,
+     "to": 2021,
+     "lo": 1110000,
+     "hi": 1434000,
+     "n": 38
+    },
+    {
+     "name": "1.6 Multijet",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2014,
+     "to": 2017,
+     "lo": 1030000,
+     "hi": 1280000,
+     "n": 35
+    },
+    {
+     "name": "1.4 MultiAir",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2018,
+     "lo": 1228000,
+     "hi": 1358000,
+     "n": 34
+    },
+    {
+     "name": "1.4 MultiAir",
+     "fuel": "Benzin+LPG",
+     "trans": "Otomatik",
+     "from": 2015,
+     "to": 2017,
+     "lo": 1225000,
+     "hi": 1298000,
+     "n": 17
+    }
+   ],
+   "years": {
+    "2024": {
+     "med": 1798000,
+     "lo": 1798000,
+     "hi": 1798000,
+     "n": 1
+    },
+    "2023": {
+     "med": 1552000,
+     "lo": 1430000,
+     "hi": 1645000,
+     "n": 3,
+     "km": 65000
+    },
+    "2022": {
+     "med": 1475000,
+     "lo": 1439000,
+     "hi": 1475000,
+     "n": 6,
+     "km": 83000
+    },
+    "2021": {
+     "med": 1410000,
+     "lo": 1110000,
+     "hi": 1410000,
+     "n": 6,
+     "km": 80000
+    },
+    "2020": {
+     "med": 1434000,
+     "lo": 1325000,
+     "hi": 1480000,
+     "n": 4,
+     "km": 114000
+    },
+    "2019": {
+     "med": 1415000,
+     "lo": 1291000,
+     "hi": 1419000,
+     "n": 3,
+     "km": 120000
+    },
+    "2018": {
+     "med": 1379000,
+     "lo": 1358000,
+     "hi": 1379000,
+     "n": 6,
+     "km": 126000
+    },
+    "2017": {
+     "med": 1280000,
+     "lo": 1228000,
+     "hi": 1298000,
+     "n": 8,
+     "km": 155000
+    },
+    "2016": {
+     "med": 1254000,
+     "lo": 1084000,
+     "hi": 1254000,
+     "n": 10,
+     "km": 140000
+    },
+    "2015": {
+     "med": 1225000,
+     "lo": 1060000,
+     "hi": 1238000,
+     "n": 7,
+     "km": 172000
+    },
+    "2014": {
+     "med": 1030000,
+     "lo": 1000000,
+     "hi": 1175000,
+     "n": 4,
+     "km": 212000
+    }
+   }
+  },
+  "mini-cooper": {
+   "url": "https://otokarar.net/model/mini/cooper",
+   "engines": [
+    {
+     "name": "1.5",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2025,
+     "lo": 1219000,
+     "hi": 2631000,
+     "n": 377
+    },
+    {
+     "name": "1.5",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2014,
+     "to": 2019,
+     "lo": 956000,
+     "hi": 1658000,
+     "n": 168
+    }
+   ],
+   "years": {
+    "2025": {
+     "med": 2600000,
+     "lo": 2585000,
+     "hi": 4959000,
+     "n": 3,
+     "km": 11000
+    },
+    "2024": {
+     "med": 2345000,
+     "lo": 2272000,
+     "hi": 2631000,
+     "n": 5,
+     "km": 24000
+    },
+    "2023": {
+     "med": 2061000,
+     "lo": 2000000,
+     "hi": 2561000,
+     "n": 5,
+     "km": 30000
+    },
+    "2022": {
+     "med": 1925000,
+     "lo": 1818000,
+     "hi": 1925000,
+     "n": 5,
+     "km": 47000
+    },
+    "2021": {
+     "med": 1615000,
+     "lo": 1516000,
+     "hi": 1615000,
+     "n": 7,
+     "km": 58000
+    },
+    "2020": {
+     "med": 1575000,
+     "lo": 1553000,
+     "hi": 1656000,
+     "n": 6,
+     "km": 93000
+    },
+    "2019": {
+     "med": 1390000,
+     "lo": 1390000,
+     "hi": 1658000,
+     "n": 6,
+     "km": 90000
+    },
+    "2018": {
+     "med": 1400000,
+     "lo": 1330000,
+     "hi": 1550000,
+     "n": 6,
+     "km": 110000
+    },
+    "2017": {
+     "med": 1437000,
+     "lo": 1313000,
+     "hi": 1437000,
+     "n": 8,
+     "km": 116000
+    },
+    "2016": {
+     "med": 1265000,
+     "lo": 1250000,
+     "hi": 1542000,
+     "n": 5,
+     "km": 130000
+    },
+    "2015": {
+     "med": 1269000,
+     "lo": 1255000,
+     "hi": 1382000,
+     "n": 8,
+     "km": 146000
+    },
+    "2014": {
+     "med": 1219000,
+     "lo": 956000,
+     "hi": 1409000,
+     "n": 6,
+     "km": 136000
+    },
+    "2013": {
+     "med": 1150000,
+     "lo": 925000,
+     "hi": 1250000,
+     "n": 4,
+     "km": 140000
+    },
+    "2012": {
+     "med": 869000,
+     "lo": 810000,
+     "hi": 869000,
+     "n": 7,
+     "km": 160000
+    },
+    "2011": {
+     "med": 930000,
+     "lo": 703000,
+     "hi": 985000,
+     "n": 7,
+     "km": 199000
+    },
+    "2010": {
+     "med": 730000,
+     "lo": 522000,
+     "hi": 920000,
+     "n": 4
+    }
+   }
+  },
+  "volvo-s60": {
+   "url": "https://otokarar.net/model/volvo/s60",
+   "engines": [
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Otomatik",
+     "from": 2012,
+     "to": 2016,
+     "lo": 875000,
+     "hi": 1175000,
+     "n": 267
+    },
+    {
+     "name": "2.0",
+     "fuel": "Hibrit",
+     "trans": "Otomatik",
+     "from": 2020,
+     "to": 2024,
+     "lo": 2725000,
+     "hi": 3460000,
+     "n": 58
+    },
+    {
+     "name": "1.6",
+     "fuel": "Dizel",
+     "trans": "Manuel",
+     "from": 2011,
+     "to": 2013,
+     "lo": 829000,
+     "hi": 1025000,
+     "n": 54
+    },
+    {
+     "name": "2.0",
+     "fuel": "Benzin",
+     "trans": "Otomatik",
+     "from": 2011,
+     "to": 2023,
+     "lo": 955000,
+     "hi": 3412000,
+     "n": 45
+    }
+   ],
+   "years": {
+    "2024": {
+     "med": 3460000,
+     "lo": 3460000,
+     "hi": 3460000,
+     "n": 1,
+     "km": 67000
+    },
+    "2023": {
+     "med": 3289000,
+     "lo": 3250000,
+     "hi": 3412000,
+     "n": 3,
+     "km": 93000
+    },
+    "2022": {
+     "med": 3100000,
+     "lo": 3100000,
+     "hi": 3250000,
+     "n": 4,
+     "km": 82000
+    },
+    "2021": {
+     "med": 2852000,
+     "lo": 2725000,
+     "hi": 3108000,
+     "n": 3,
+     "km": 124000
+    },
+    "2020": {
+     "med": 2855000,
+     "lo": 2716000,
+     "hi": 2906000,
+     "n": 4,
+     "km": 120000
+    },
+    "2018": {
+     "med": 1312000,
+     "lo": 1200000,
+     "hi": 1312000,
+     "n": 2
+    },
+    "2017": {
+     "med": 1550000,
+     "lo": 1335000,
+     "hi": 1875000,
+     "n": 4
+    },
+    "2016": {
+     "med": 1450000,
+     "lo": 1085000,
+     "hi": 1630000,
+     "n": 5,
+     "km": 316000
+    },
+    "2015": {
+     "med": 1100000,
+     "lo": 1008000,
+     "hi": 1175000,
+     "n": 9,
+     "km": 238000
+    },
+    "2014": {
+     "med": 995000,
+     "lo": 925000,
+     "hi": 995000,
+     "n": 4,
+     "km": 244000
+    },
+    "2013": {
+     "med": 945000,
+     "lo": 943000,
+     "hi": 983000,
+     "n": 8,
+     "km": 252000
+    },
+    "2012": {
+     "med": 829000,
+     "lo": 718000,
+     "hi": 875000,
+     "n": 9,
+     "km": 253000
+    },
+    "2011": {
+     "med": 1025000,
+     "lo": 825000,
+     "hi": 1300000,
+     "n": 9,
+     "km": 252000
+    },
+    "2010": {
+     "med": 950000,
+     "lo": 950000,
+     "hi": 950000,
+     "n": 1
     }
    }
   }

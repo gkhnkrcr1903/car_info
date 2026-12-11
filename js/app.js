@@ -318,6 +318,7 @@
           ${dmgBox(r)}
           ${engineBox(r.ei)}
           ${listingLinks(car, r.s.year)}
+          ${(() => { const h = marketEngines(car, r.s.year); return h ? `<details class="mkt-d"><summary>📊 Piyasadaki motor/şanzıman seçenekleri</summary>${h.replace(/<h3>.*?<\/h3>/, "")}</details>` : ""; })()}
           ${(() => { const n = negotiation(r); return `<div class="nego"><h4>🤝 Pazarlık rehberi</h4>
             <div class="nego-row"><div><small>Açılış teklifi</small><b>${tl(n.open)}</b></div><div class="mid"><small>Adil hedef</small><b>${tl(n.target)}</b></div><div><small>Üst sınır</small><b>${tl(n.max)}</b></div></div>
             <div class="hint">Geniş piyasa bandı: ${tl(r.val.low)} – ${tl(r.val.high)} (±%${Math.round(r.val.spread * 100)}). Donanım, renk, hasar ve km bu bandın neresinde olduğunu belirler.</div>
@@ -853,6 +854,19 @@
     return [...sameYear, ...newer, ...cheaper].filter(a => { const k = a.y + "-" + a.ei; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 5);
   }
 
+  // Piyasada görülen motor/şanzıman seçenekleri (ilan sayısı ve fiyat aralığıyla)
+  function marketEngines(car, year) {
+    const m = MARKET && MARKET.models[car.id];
+    if (!m || !m.engines || !m.engines.length) return "";
+    const rows = [...m.engines].sort((a, b) => b.n - a.n).map(x => {
+      const hit = year >= x.from && year <= x.to;
+      return `<tr class="${hit ? "hit" : ""}"><td>${x.name} ${x.fuel}</td><td>${x.trans}</td><td>${x.from}–${x.to}</td><td>${num(x.n)}</td><td>${tl(x.lo)} – ${tl(x.hi)}</td></tr>`;
+    }).join("");
+    return `<section class="mkt-eng"><h3>📊 Piyasadaki motor / şanzıman seçenekleri</h3>
+      <p class="hint">İlan sayısı arttıkça satmak ve pazarlık için karşılaştırma yapmak kolaylaşır. ${year} model yılına uyanlar vurgulu. Kaynak: OtoKarar ilan endeksi (${new Date(MARKET.asOf).toLocaleDateString("tr-TR")}).</p>
+      <div class="tbl-wrap"><table class="own-t"><tr><th>Motor</th><th>Şanzıman</th><th>Yıllar</th><th>İlan</th><th>2. el aralık</th></tr>${rows}</table></div></section>`;
+  }
+
   function openDetail(x, rank) {
     const { c, g, e, v } = x;
     const pr = { car: c, gen: g, eng: e, val: v, s: { km: "" }, ei: engineInfo(c, e, x.y) };
@@ -961,6 +975,7 @@
           <div class="alts">${alts.map(a => `<button class="alt" data-y="${a.y}" data-e="${a.ei}"><b>${a.y} · ${a.e.name}</b><small>${a.e.fuel} · ${a.e.trans}</small><span>≈ ${tl(a.v.fair)}</span></button>`).join("")}</div>
           <p class="hint">Tıklayınca o seçenek karşılaştırmaya eklenir.</p></section>` : ""}
 
+        ${marketEngines(c, x.y)}
         <section><h3>🚗 Bu modelin kasaları</h3><ul class="gens">${gens}</ul></section>
         ${c.wikiDesc ? `<section><h3>📖 Hakkında</h3><p class="hint">${c.wikiDesc}</p></section>` : ""}
 
