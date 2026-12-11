@@ -635,7 +635,8 @@
   const n = (x, a, b) => Math.min(1, Math.max(0, (x - a) / (b - a)));
   const auto = (e) => /Manuel/.test(e.trans) ? 0 : 1;
   const hyb = (e) => /Hibrit|Elektrik/.test(e.fuel) ? 1 : 0.3;
-  const profile = { age: "26-35", uses: ["ekonomi", "deger"], budgetMin: "", budget: "", fuels: [], bodies: [], gear: "any", fuelImp: "mid", annualKm: "mid", minYear: 2006, tramer: "none" };
+  const YEARS = Array.from({ length: CURRENT_YEAR - 2005 }, (_, i) => 2006 + i);
+  const profile = { age: "26-35", uses: ["ekonomi", "deger"], budgetMin: "", budget: "", fuels: [], bodies: [], gear: "any", fuelImp: "mid", annualKm: "mid", minYear: 2006, maxYear: CURRENT_YEAR, tramer: "none" };
   const TRAMER = { none: "Hasarsız olsun", small: "Küçük kayıt olabilir", mid: "Orta kayıt da olur" };
   const TRAMER_DISC = { none: 0, small: 0.05, mid: 0.13 };
   const GEARS = { any: "Farketmez", auto: "Otomatik", manual: "Manuel" };
@@ -687,8 +688,13 @@
           <input id="budgetMin" type="number" step="50000" placeholder="en az" value="${profile.budgetMin}">
           <span>–</span>
           <input id="budget" type="number" step="50000" placeholder="en çok, ör. 1500000" value="${profile.budget}">
-          <label class="toggle">En eski model yılı
-            <select id="minYear">${Array.from({ length: CURRENT_YEAR - 2005 }, (_, i) => 2006 + i).map(y => `<option ${y == profile.minYear ? "selected" : ""}>${y}</option>`).join("")}</select></label></div>
+        </div>
+        <div class="pf-row"><span class="pf-l">Model yılı</span>
+          <select id="minYear">${YEARS.map(y => `<option ${y == profile.minYear ? "selected" : ""}>${y}</option>`).join("")}</select>
+          <span>–</span>
+          <select id="maxYear">${YEARS.map(y => `<option ${y == profile.maxYear ? "selected" : ""}>${y}</option>`).join("")}</select>
+          ${[["Tümü", 2006, CURRENT_YEAR], ["Son 3 yıl", CURRENT_YEAR - 2, CURRENT_YEAR], ["4–7 yaş", CURRENT_YEAR - 7, CURRENT_YEAR - 4], ["8–12 yaş", CURRENT_YEAR - 12, CURRENT_YEAR - 8], ["12+ yaş", 2006, CURRENT_YEAR - 12]].map(([l, a, b]) =>
+            `<button class="chip ${profile.minYear === a && profile.maxYear === b ? "on" : ""}" data-yr="${a}-${b}">${l}</button>`).join("")}</div>
       </div>
       <p class="pf-note">💡 ${AGES[profile.age].note}</p>
       <div id="recs" class="recs"></div>`;
@@ -700,7 +706,10 @@
     });
     $("#budget").onchange = (ev) => { profile.budget = ev.target.value; renderProfile(); };
     $("#budgetMin").onchange = (ev) => { profile.budgetMin = ev.target.value; renderProfile(); };
-    $("#minYear").onchange = (ev) => { profile.minYear = +ev.target.value; renderProfile(); };
+    const setYears = (a, b) => { profile.minYear = Math.min(a, b); profile.maxYear = Math.max(a, b); renderProfile(); };
+    $("#minYear").onchange = (ev) => setYears(+ev.target.value, profile.maxYear);
+    $("#maxYear").onchange = (ev) => setYears(profile.minYear, +ev.target.value);
+    box.querySelectorAll("[data-yr]").forEach(b => b.onclick = () => { const [a, c] = b.dataset.yr.split("-").map(Number); setYears(a, c); });
     renderRecs();
   }
 
@@ -731,7 +740,7 @@
       if (profile.bodies.length && !profile.bodies.includes(c.body)) return;
       let best = null;
       yearsOf(c).forEach(y => {
-        if (y < profile.minYear) return;
+        if (y < profile.minYear || y > profile.maxYear) return;
         const g = genOf(c, y);
         g.engines.forEach((e, ei) => {
           if (profile.gear === "auto" && !auto(e)) return;
@@ -753,7 +762,7 @@
     // çeşitlilik: aynı markadan en fazla 2
     const top = [], perBrand = {};
     for (const x of list) { if ((perBrand[x.c.brand] || 0) >= 2) continue; perBrand[x.c.brand] = (perBrand[x.c.brand] || 0) + 1; top.push(x); if (top.length === 5) break; }
-    $("#recs").innerHTML = top.length ? `<h3>Size önerdiğimiz 5 araç${isFinite(budget) ? ` (≤ ${tl(budget)})` : ""}</h3>
+    $("#recs").innerHTML = top.length ? `<h3>Size önerdiğimiz 5 araç${isFinite(budget) ? ` (≤ ${tl(budget)})` : ""} · ${profile.minYear === profile.maxYear ? profile.minYear : profile.minYear + "–" + profile.maxYear} model</h3>
       <div class="rec5">${top.map((x, i) => {
         const pr = { car: x.c, gen: x.g, eng: x.e, val: x.v, s: { km: "" } };
         const o = ownership(pr), k = kmInfo(pr), ng = negotiation(pr);
