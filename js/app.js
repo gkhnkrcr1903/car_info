@@ -39,22 +39,75 @@
       kmFactor = Math.min(1.08, Math.max(0.78, kmFactor));
     }
     const fair = v * kmFactor;
-    const spread = 0.04 + (5 - car.liquidity) * 0.015;  // az likit araçta aralık geniş
-    return { fair, low: fair * (1 - spread), high: fair * (1 + spread), expectedKm, kmFactor, age };
+    // Geniş piyasa bandı: likidite düştükçe ve araç yaşlandıkça ilan fiyatları daha çok dağılır
+    const spread = 0.12 + (5 - car.liquidity) * 0.03 + Math.min(age, 20) * 0.004;
+    return { fair, low: fair * (1 - spread), high: fair * (1 + spread), spread, expectedKm, kmFactor, age };
   }
 
   function verdict(car, val, ask) {
     if (!ask) return null;
     const r = ask / val.fair;
     const pct = Math.round((r - 1) * 100);
+    const sp = val.spread;
     const liq = car.liquidity >= 5 ? "Araç çok likit; doğru fiyattan alırsanız satarken zorlanmazsınız."
       : car.liquidity === 4 ? "Satılabilirliği iyi; makul fiyatla birkaç haftada el değiştirir."
       : "Satışı zaman alabilir; alırken bunu pazarlıkta koz olarak kullanın.";
-    if (r < 0.85) return { cls: "warn", r, title: `Piyasanın %${-pct} altında — dikkat!`, text: `Fiyat şüpheli derecede düşük. Ağır hasar/tramer kaydı, değişen parça, km düşürme veya rehin/haciz kontrolü yapmadan kapora vermeyin. ${liq}` };
-    if (r < 0.95) return { cls: "good", r, title: `Fırsat: piyasanın ~%${-pct} altında`, text: `Ekspertiz temiz çıkarsa alınır. ${liq}` };
-    if (r <= 1.04) return { cls: "ok", r, title: "Makul fiyat — alınabilir", text: `Fiyat piyasa ortalamasında. Ufak pazarlıkla ${tl(val.fair * 0.97)} civarı hedefleyin. ${liq}` };
-    if (r <= 1.12) return { cls: "warn", r, title: `Biraz pahalı (+%${pct})`, text: `Pazarlık payı var; ${tl(val.fair)} civarı teklif edin. Ekstra donanım/düşük km yoksa bu fiyat fazla.` };
+    if (r < 1 - sp * 1.25) return { cls: "warn", r, title: `Piyasanın %${-pct} altında — dikkat!`, text: `Fiyat şüpheli derecede düşük. Ağır hasar/tramer kaydı, değişen parça, km düşürme veya rehin/haciz kontrolü yapmadan kapora vermeyin. ${liq}` };
+    if (r < 1 - sp * 0.45) return { cls: "good", r, title: `Fırsat: piyasanın ~%${-pct} altında`, text: `Ekspertiz temiz çıkarsa alınır. ${liq}` };
+    if (r <= 1 + sp * 0.35) return { cls: "ok", r, title: "Piyasa bandında — alınabilir", text: `Fiyat piyasa ortalamasında. Ufak pazarlıkla ${tl(val.fair * 0.97)} civarı hedefleyin. ${liq}` };
+    if (r <= 1 + sp) return { cls: "warn", r, title: `Biraz pahalı (+%${pct})`, text: `Pazarlık payı var; ${tl(val.fair)} civarı teklif edin. Ekstra donanım/düşük km yoksa bu fiyat fazla.` };
     return { cls: "bad", r, title: `Pahalı (+%${pct}) — bu fiyata alınmaz`, text: `Bu araç ortalama ${tl(val.low)} – ${tl(val.high)} aralığında etmeli. Aynı paraya daha yeni model yıl veya üst segment bakılabilir.` };
+  }
+
+  // ---------- Sahip olma maliyeti (tahmini, Aralık 2026 TL) ----------
+  const isPrem = (c) => /Premium/.test(c.segment);
+  function ownership(r) {
+    const { car, eng, val } = r;
+    const pf = [1.9, 1.5, 1.2, 1.0, 0.8][car.parts - 1] * (isPrem(car) ? 1.6 : 1);
+    const ev = eng.fuel === "Elektrik";
+    const big = eng.cc > 1800 ? 1.2 : 1;
+    const t = eng.trans;
+    const dual = /DSG|DCT|EDC|Powershift|S tronic|Robotize|Dualogic|DCS/.test(t);
+    const autoT = !/Manuel/.test(t);
+    const rows = [
+      ["Periyodik bakım (yağ + filtreler)", (ev ? 0.45 : 1) * 9500 * pf * big, "Yılda / 15.000 km"],
+      [ev ? "Batarya/elektrik sistemi kontrolü" : "Büyük bakım (triger/zincir, bujiler)", (ev ? 6000 : 28000) * pf * big, ev ? "Yılda bir" : "60–90 bin km'de bir"],
+      ["Fren balata + disk (ön)", 13000 * pf * (car.body === "SUV" ? 1.2 : 1), "40–60 bin km'de bir"],
+      ["Lastik takımı (4 adet)", 20000 * (car.body === "SUV" ? 1.4 : 1) * (isPrem(car) ? 1.6 : 1) * (ev ? 1.2 : 1), "40–50 bin km'de bir"],
+      ev ? null : [dual ? "Kavrama / mekatronik (çift kavramalı)" : autoT ? "Şanzıman yağı & bakım (otomatik)" : "Debriyaj seti", (dual ? 48000 : autoT ? 14000 : 19000) * pf, dual ? "Risk kalemi: 100–150 bin km" : autoT ? "60 bin km'de bir" : "120–150 bin km'de bir"],
+      ["Kasko (yıllık, ortalama)", val.fair * (isPrem(car) ? 0.03 : 0.024), "Sürücü profiline göre ±%40"],
+    ].filter(Boolean);
+    const yearly = rows[0][1] + rows[1][1] / (ev ? 1 : 5) + rows[2][1] / 3.3 + rows[3][1] / 3 + (ev ? 0 : rows[4][1] / (dual ? 8 : 6)) + rows[rows.length - 1][1];
+    const fuelCost = ev ? eng.cons * 150 * 8 : eng.cons * 150 * (/Dizel/.test(eng.fuel) ? 52 : /LPG/.test(eng.fuel) ? 30 : 48);
+    return { rows, yearly, fuelCost };
+  }
+
+  // ---------- Kilometreye göre satılabilirlik ----------
+  function kmInfo(r) {
+    const { car, eng } = r;
+    const fuelBase = /Elektrik/.test(eng.fuel) ? 120000 : /Hibrit/.test(eng.fuel) ? 200000 : /Dizel/.test(eng.fuel) ? 190000 : /LPG/.test(eng.fuel) ? 160000 : 150000;
+    const easy = Math.round(fuelBase * (0.7 + car.liquidity / 5 * 0.15 + car.reliab / 5 * 0.15) / 10000) * 10000;
+    const hard = Math.round(easy * 1.5 / 10000) * 10000;
+    const km = r.s.km === "" ? r.val.expectedKm : +r.s.km;
+    const status = km <= easy * 0.6 ? ["good", "Düşük km — en hızlı satılan aralık"] : km <= easy ? ["ok", "Kolay satılır aralıkta"] : km <= hard ? ["warn", "Satış yavaşlar, fiyat kırılır (%5–15)"] : ["bad", "Yüksek km — alıcı kitlesi daralır (%15–25 kırım)"];
+    return { easy, hard, km, status, estimated: r.s.km === "" };
+  }
+
+  // ---------- Pazarlık rehberi ----------
+  function negotiation(r) {
+    const { val, car } = r;
+    const open = val.fair * (1 - val.spread * 0.6);
+    const target = val.fair * (1 - val.spread * 0.2);
+    const max = val.fair * (1 + val.spread * 0.35);
+    const tips = [
+      "TRAMER kaydı ve hasar geçmişini plaka ile sorgulayın; her 10.000 ₺'lik kayıt pazarlık gerekçesidir.",
+      "Bağımsız ekspertiz yaptırın: boyalı/değişen parça başına %1–3 indirim isteyin.",
+      "Servis kayıtları eksikse bir sonraki büyük bakım maliyetini fiyattan düşürün.",
+      r.s.km !== "" && +r.s.km > kmInfo(r).easy ? "Km kolay satış sınırının üzerinde; bunu satarken yaşayacağınız fiyat kırımı olarak masaya koyun." : null,
+      car.liquidity <= 3 ? "Bu model yavaş satıldığından satıcının elinde kalma süresi pazarlık gücünüzü artırır." : "Model çok aranıyor; adil fiyattaki ilanı kaçırmamak için hızlı karar gerekebilir.",
+      /DSG|DCT|EDC|Powershift|S tronic|Dualogic/.test(r.eng.trans) ? "Çift kavramalı şanzımanı soğuk/sıcak test edin; vuruntu varsa kavrama maliyetini düşürün." : null,
+    ].filter(Boolean);
+    return { open, target, max, tips };
   }
 
   const liqText = (l) => ["", "Çok zor (2 ay+)", "Zor (1–2 ay)", "Orta (3–6 hafta)", "Kolay (2–4 hafta)", "Çok kolay (1–2 hafta)"][l];
@@ -203,6 +256,19 @@
           </div>
           ${gallery(r)}
           ${car.wikiDesc ? `<details class="about"><summary>Model hakkında (Wikipedia)</summary><p>${car.wikiDesc}</p></details>` : ""}
+          ${(() => { const n = negotiation(r); return `<div class="nego"><h4>🤝 Pazarlık rehberi</h4>
+            <div class="nego-row"><div><small>Açılış teklifi</small><b>${tl(n.open)}</b></div><div class="mid"><small>Adil hedef</small><b>${tl(n.target)}</b></div><div><small>Üst sınır</small><b>${tl(n.max)}</b></div></div>
+            <div class="hint">Geniş piyasa bandı: ${tl(r.val.low)} – ${tl(r.val.high)} (±%${Math.round(r.val.spread * 100)}). Donanım, renk, hasar ve km bu bandın neresinde olduğunu belirler.</div>
+            <ul class="tips">${n.tips.map(t => `<li>${t}</li>`).join("")}</ul></div>`; })()}
+          ${(() => { const k = kmInfo(r); const pos = Math.min(100, k.km / (k.hard * 1.25) * 100); return `<div class="kmbox"><h4>📍 Kilometreye göre satılabilirlik</h4>
+            <div class="kmbar"><span class="z1" style="width:${k.easy / (k.hard * 1.25) * 100}%"></span><span class="z2" style="width:${(k.hard - k.easy) / (k.hard * 1.25) * 100}%"></span><i style="left:${pos}%"></i></div>
+            <div class="gauge-l"><span>0</span><span>${num(k.easy)} km</span><span>${num(k.hard)} km</span></div>
+            <p class="kmtxt ${k.status[0]}"><b>${num(Math.round(k.km))} km${k.estimated ? " (tahmini ortalama)" : ""}:</b> ${k.status[1]}. Bu model <b>${num(k.easy)} km</b>'ye kadar kolay satılır, <b>${num(k.hard)} km</b> üzerinde zorlaşır.</p></div>`; })()}
+          ${(() => { const o = ownership(r); return `<div class="own"><h4>🔧 Örnek bakım ve sahip olma masrafları</h4>
+            <table class="own-t">${o.rows.map(x => `<tr><td>${x[0]}<small>${x[2]}</small></td><td>${tl(x[1])}</td></tr>`).join("")}
+            <tr class="tot"><td>Yıllık ortalama bakım + kasko<small>15.000 km/yıl varsayımı</small></td><td>${tl(o.yearly)}</td></tr>
+            <tr><td>Yıllık enerji/yakıt<small>15.000 km, ${r.eng.cons} ${r.eng.fuel === "Elektrik" ? "kWh" : "L"}/100km</small></td><td>${tl(o.fuelCost)}</td></tr></table>
+            <div class="hint">Yetkili servis dışı (özel servis) fiyatlar %30–50 daha düşük olabilir. Tahmini değerlerdir.</div></div>`; })()}
           ${depreciationBars(r)}
           <div class="proscons">
             <div class="pros"><h4>Artıları</h4><ul>${car.pros.map(p => `<li>${p}</li>`).join("")}</ul></div>
@@ -295,6 +361,10 @@
       ["Satılabilirlik", r => r.car.liquidity, (x) => `${x}/5 · ${liqText(x)}`, "max"],
       ["Güvenilirlik", r => r.car.reliab, x => `${x}/5`, "max"],
       ["Parça/servis ucuzluğu", r => r.car.parts, x => `${x}/5`, "max"],
+      ["Kolay satış km sınırı", r => kmInfo(r).easy, x => `${num(x)} km`, "max"],
+      ["Yıllık bakım + kasko", r => ownership(r).yearly, tl, "min"],
+      ["Yıllık yakıt/enerji", r => ownership(r).fuelCost, tl, "min"],
+      ["Pazarlık hedefi", r => negotiation(r).target, tl, null],
     ];
     const t = $("#compare");
     t.classList.toggle("show-all", !$("#diffOnly").checked);
@@ -341,6 +411,8 @@
     rs.forEach(r => {
       if (r.v) items.push(`${name(r)}: ${r.v.title}. Adil aralık ${tl(r.val.low)} – ${tl(r.val.high)}.`);
       else items.push(`${name(r)} için ödenmesi gereken makul fiyat ≈ ${tl(r.val.fair)} (${tl(r.val.low)} – ${tl(r.val.high)}).`);
+      const n = negotiation(r), k = kmInfo(r), o = ownership(r);
+      items.push(`${name(r)} pazarlık: ${tl(n.open)} ile açın, ${tl(n.target)} hedefleyin, ${tl(n.max)} üzerine çıkmayın. ${num(k.easy)} km'ye kadar kolay satılır; yıllık bakım+kasko ≈ ${tl(o.yearly)}.`);
     });
     box.innerHTML = `<h3>🧭 Öneri</h3><ol>${items.map(x => `<li>${x}</li>`).join("")}</ol>`;
   }
