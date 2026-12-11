@@ -27,3 +27,8 @@ python -m http.server 8000
 Tüm araçlar ve fiyatlar `js/data.js` içindedir. Fiyatlar **tahminidir** (Aralık 2026); `base`, `newPrice`, `dep` alanlarını güncel piyasaya göre düzenleyin. Yeni model eklemek için mevcut bir girdiyi kopyalamanız yeterli.
 
 > Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırın.
+
+## Tramer, arıza ve kaynaklar
+- **Tramer / hasar:** Her araçta tramer tutarı, boyalı/değişen parça ve ağır hasar/pert bilgisi girilebilir; adil değer, piyasa bandı, karar ve pazarlık buna göre düşer. Öneri bölümünde "hasar kaydı kabulü" seçilebilir.
+- **Motor & şanzıman:** `js/engines.js` her motor/şanzıman için kronik arızaları, arıza sıklığını (1–5), olası masraf aralıklarını ve alırken kontrol listesini içerir; risk, öneri puanını ve pazarlık rezervini etkiler.
+- **Kaynaklar:** `data/prices.json` içindeki kaynaklar tür (ikinci el, sıfır, tramer, arıza, teknik) ve tarihe göre "Canlı / Güncel / Yakın tarihli / Eski" olarak gösterilir. sahibinden.com, arabam.com ve otoplus'ta seçilen araç için ilan araması bağlantısı verilir.

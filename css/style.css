@@ -232,3 +232,49 @@ table.show-all tr.same { display: table-row; }
 .gens small { display: block; color: var(--muted); font-size: 11.5px; }
 .md-foot { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 16px; }
 @media (max-width: 760px) { .md-kpis { grid-template-columns: 1fr 1fr; } .md-cols { grid-template-columns: 1fr; } .bd-r { grid-template-columns: 120px 1fr 30px; } }
+
+/* ---------- v6: tramer, motor/şanzıman, ilanlar, kaynaklar ---------- */
+.dmg-in { margin-top: 10px; border: 1px dashed var(--line, #e2e8f0); border-radius: 10px; padding: 8px 10px; }
+.dmg-in summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
+.dmg-in summary small { color: var(--muted); font-weight: 500; }
+.dmg { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: #f0fdf4; border: 1px solid #bbf7d0; }
+.dmg.lv0 { background: #f8fafc; border-color: #e2e8f0; }
+.dmg.lv2 { background: #fffbeb; border-color: #fde68a; }
+.dmg.lv3, .dmg.lv4 { background: #fef2f2; border-color: #fecaca; }
+.dmg h4, .eng summary span { margin: 0 0 6px; font-size: .95rem; }
+.dmg p { margin: 6px 0 0; font-size: .86rem; }
+.eng { margin-top: 14px; border: 1px solid var(--line, #e2e8f0); border-radius: 12px; padding: 10px 14px; background: #fff; }
+.eng summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 700; list-style: none; }
+.eng summary::-webkit-details-marker { display: none; }
+.risk { font-style: normal; font-size: .78rem; padding: 3px 9px; border-radius: 99px; white-space: nowrap; }
+.risk.r1, .risk.r2 { background: #dcfce7; color: #166534; }
+.risk.r3 { background: #fef3c7; color: #92400e; }
+.risk.r4, .risk.r5 { background: #fee2e2; color: #991b1b; }
+.eng-g { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 10px 0; }
+@media (max-width: 700px) { .eng-g { grid-template-columns: 1fr; } }
+.eng-g small { display: block; color: var(--muted); text-transform: uppercase; font-size: .7rem; letter-spacing: .04em; margin-top: 4px; }
+.eng-g b { display: block; font-size: .9rem; }
+.eng-g ul { margin: 6px 0 0; padding-left: 18px; font-size: .84rem; }
+.eng-g li { margin: 3px 0; }
+.fqr { display: flex; align-items: center; gap: 8px; font-size: .8rem; margin-top: 4px; }
+.fqr b { display: inline; font-size: .8rem; }
+.fq { display: inline-block; width: 80px; height: 7px; background: #e2e8f0; border-radius: 99px; overflow: hidden; }
+.fq i { display: block; height: 100%; }
+.fq.f1 i, .fq.f2 i { background: #16a34a; } .fq.f3 i { background: #d97706; } .fq.f4 i, .fq.f5 i { background: #dc2626; }
+.own-t th { text-align: left; font-size: .78rem; color: var(--muted); padding: 4px 6px; }
+.chk { font-size: .84rem; margin: 8px 0; padding: 8px 10px; background: #eff6ff; border-radius: 8px; }
+.lst { margin-top: 12px; font-size: .86rem; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lst a { padding: 4px 10px; border-radius: 99px; background: #eef2ff; color: #3730a3; text-decoration: none; font-weight: 600; }
+.lst a:hover { background: #e0e7ff; }
+.sources { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-top: 10px; }
+.src-sum { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.src-g { border: 1px solid var(--line, #e2e8f0); border-radius: 12px; padding: 10px 14px; background: #fff; }
+.src-g h4 { margin: 0 0 6px; }
+.src-g ul { list-style: none; margin: 0; padding: 0; }
+.src-g li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 5px 0; border-top: 1px solid #f1f5f9; font-size: .85rem; }
+.src-g li:first-child { border-top: 0; }
+.src-g li small { color: var(--muted); margin-left: auto; }
+.sb { font-size: .7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; }
+.sb.live { background: #dbeafe; color: #1e40af; } .sb.new { background: #dcfce7; color: #166534; }
+.sb.mid { background: #fef3c7; color: #92400e; } .sb.old { background: #fee2e2; color: #991b1b; }
+.md-eng .eng { margin-top: 0; }

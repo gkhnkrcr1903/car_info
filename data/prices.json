@@ -4,55 +4,165 @@
   "sources": [
     {
       "name": "arabalar.com.tr – Sıfır araba fiyatları",
-      "url": "https://www.arabalar.com.tr/araba-fiyatlari"
+      "url": "https://www.arabalar.com.tr/araba-fiyatlari",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "arabayorum.com – Aralık 2026 sıfır araç fiyatları",
-      "url": "https://arabayorum.com/sifir-arac-fiyatlari"
+      "url": "https://arabayorum.com/sifir-arac-fiyatlari",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "24 Saat Gazetesi – Aralık 2026 kampanyalar ve fiyatlar",
-      "url": "https://www.24saatgazetesi.com/aralik-2026-sifir-otomobil-kampanyalari-guncel-fiyatlar"
+      "url": "https://www.24saatgazetesi.com/aralik-2026-sifir-otomobil-kampanyalari-guncel-fiyatlar",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "Yeni Ankara – Togg Aralık 2026 fiyat listesi",
-      "url": "https://www.yeniankara.com.tr/otomotiv/togg-aralik-2026-fiyat-listesi-t10x-ve-t10f-fiyatlari-ne-kadar-192659"
+      "url": "https://www.yeniankara.com.tr/otomotiv/togg-aralik-2026-fiyat-listesi-t10x-ve-t10f-fiyatlari-ne-kadar-192659",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "Webtekno – Volkswagen Aralık 2026",
-      "url": "https://www.webtekno.com/volkswagen-aralik-2026-fiyat-listesi-h230086.html"
+      "url": "https://www.webtekno.com/volkswagen-aralik-2026-fiyat-listesi-h230086.html",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "Webtekno – Peugeot Aralık 2026",
-      "url": "https://webtekno.com/peugeot-aralik-2026-fiyat-listesi-h229792.html"
+      "url": "https://webtekno.com/peugeot-aralik-2026-fiyat-listesi-h229792.html",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "Webtekno – Opel Aralık 2026",
-      "url": "https://www.webtekno.com/opel-aralik-2026-fiyat-listesi-h229930.html"
+      "url": "https://www.webtekno.com/opel-aralik-2026-fiyat-listesi-h229930.html",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "CNBCE – BMW Aralık 2026",
-      "url": "https://www.cnbce.com/otomotiv/bmwnin-aralik-tarifesi-belli-oldu-bmw-5-serisine-zam-geldi-iste-yeni-fiyat-listesi-h43147"
+      "url": "https://www.cnbce.com/otomotiv/bmwnin-aralik-tarifesi-belli-oldu-bmw-5-serisine-zam-geldi-iste-yeni-fiyat-listesi-h43147",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "Webtekno – Hyundai Kasım 2026",
-      "url": "https://www.webtekno.com/hyundai-kasim-2026-fiyat-listesi-h228271.html"
+      "url": "https://www.webtekno.com/hyundai-kasim-2026-fiyat-listesi-h228271.html",
+      "type": "Sıfır fiyat",
+      "date": "2026-11-01"
     },
     {
       "name": "Webtekno – Skoda Ekim 2026",
-      "url": "https://www.webtekno.com/ekim-2026-skoda-fiyat-listesi-h226352.html"
+      "url": "https://www.webtekno.com/ekim-2026-skoda-fiyat-listesi-h226352.html",
+      "type": "Sıfır fiyat",
+      "date": "2026-10-01"
     },
     {
       "name": "arabalar.com.tr – Mercedes C Serisi",
-      "url": "https://www.arabalar.com.tr/mercedes/c-serisi"
+      "url": "https://www.arabalar.com.tr/mercedes/c-serisi",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "arabalar.com.tr – Kia Sportage GT-Line",
-      "url": "https://www.arabalar.com.tr/kia/sportage/2026/1-6-gt-line-design"
+      "url": "https://www.arabalar.com.tr/kia/sportage/2026/1-6-gt-line-design",
+      "type": "Sıfır fiyat",
+      "date": "2026-12-01"
     },
     {
       "name": "ShiftDelete – Civic Türkiye satışı durduruldu",
-      "url": "https://shiftdelete.net/honda-civic-satislari-turkiye-pazari-icin-durduruldu?amp=1"
+      "url": "https://shiftdelete.net/honda-civic-satislari-turkiye-pazari-icin-durduruldu?amp=1",
+      "type": "Haber",
+      "date": "2026-01-15"
+    },
+    {
+      "name": "sahibinden.com – İkinci el otomobil ilanları",
+      "url": "https://www.sahibinden.com/otomobil",
+      "type": "İkinci el fiyat",
+      "live": true
+    },
+    {
+      "name": "arabam.com – İkinci el ilanlar ve fiyat endeksi",
+      "url": "https://www.arabam.com/ikinci-el/otomobil",
+      "type": "İkinci el fiyat",
+      "live": true
+    },
+    {
+      "name": "otoplus – Ekspertizli ikinci el araçlar",
+      "url": "https://www.otoplus.com/",
+      "type": "İkinci el fiyat",
+      "live": true
+    },
+    {
+      "name": "arabam.com – Aracım ne kadar? değerleme",
+      "url": "https://www.arabam.com/arabam-kac-para",
+      "type": "İkinci el fiyat",
+      "live": true
+    },
+    {
+      "name": "TSB – Kasko değer listesi",
+      "url": "https://www.tsb.org.tr/tr/kasko-deger-listesi",
+      "type": "İkinci el fiyat",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "SBM – Tramer / hasar kaydı sorgulama",
+      "url": "https://www.sbm.org.tr/",
+      "type": "Tramer",
+      "live": true
+    },
+    {
+      "name": "e-Devlet – Araç hasar kaydı sorgulama",
+      "url": "https://www.turkiye.gov.tr/",
+      "type": "Tramer",
+      "live": true
+    },
+    {
+      "name": "ADAC Pannenstatistik – arıza istatistikleri",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/adac-pannenstatistik/",
+      "type": "Arıza/güvenilirlik",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "TÜV Report – muayene kusur oranları",
+      "url": "https://www.tuev-verband.de/",
+      "type": "Arıza/güvenilirlik",
+      "date": "2025-11-01"
+    },
+    {
+      "name": "Şikayetvar – marka/model kullanıcı şikayetleri",
+      "url": "https://www.sikayetvar.com/",
+      "type": "Arıza/güvenilirlik",
+      "live": true
+    },
+    {
+      "name": "DonanımHaber Otomobil forumu – kronik sorunlar",
+      "url": "https://forum.donanimhaber.com/",
+      "type": "Arıza/güvenilirlik",
+      "live": true
+    },
+    {
+      "name": "Wikipedia – teknik özellikler ve kasa bilgileri",
+      "url": "https://tr.wikipedia.org/",
+      "type": "Teknik",
+      "live": true
+    },
+    {
+      "name": "Wikimedia Commons – kasa fotoğrafları",
+      "url": "https://commons.wikimedia.org/",
+      "type": "Teknik",
+      "live": true
+    },
+    {
+      "name": "Euro NCAP – güvenlik testleri",
+      "url": "https://www.euroncap.com/",
+      "type": "Teknik",
+      "date": "2026-11-01"
     }
   ],
   "models": {

@@ -59,6 +59,26 @@
     return { cls: "bad", r, title: `Pahalı (+%${pct}) — bu fiyata alınmaz`, text: `Bu araç ortalama ${tl(val.low)} – ${tl(val.high)} aralığında etmeli. Aynı paraya daha yeni model yıl veya üst segment bakılabilir.` };
   }
 
+  // ---------- Tramer / hasar etkisi ----------
+  // Piyasa pratiği: kayıt tutarının araç değerine oranı arttıkça indirim büyür; değişen parça boyadan, ağır hasar her şeyden ağır basar.
+  function damage(s, clean) {
+    const tr = +s.tramer || 0, boya = Math.min(13, +s.boya || 0), deg = Math.min(13, +s.degisen || 0);
+    const rows = [];
+    if (tr > 0) { const ratio = tr / clean; const d = Math.min(0.3, 0.015 + ratio * 0.7); rows.push([`Tramer kaydı ${tl(tr)} (araç değerinin %${(ratio * 100).toFixed(1)}'i)`, d]); }
+    if (boya) rows.push([`${boya} boyalı parça`, Math.min(0.12, boya * 0.012)]);
+    if (deg) rows.push([`${deg} değişen parça`, Math.min(0.25, deg * 0.025)]);
+    if (s.agir === "agir") rows.push(["Ağır hasar kaydı", 0.3]);
+    if (s.agir === "pert") rows.push(["Pert / çekme belgeli", 0.42]);
+    const total = Math.min(0.55, rows.reduce((a, r) => a + r[1], 0));
+    const level = s.agir ? 4 : total >= 0.15 ? 3 : total >= 0.06 ? 2 : total > 0 ? 1 : 0;
+    const text = ["Hasar kaydı girilmedi: fiyatlar hasarsız/tramersiz araç içindir. Plaka ile mutlaka sorgulayın.",
+      "Küçük kayıt: alıcıların çoğu kabul eder, satışta küçük bir pazarlık payı olur.",
+      "Orta kayıt: satış süresi uzar; ekspertizde şasi/podye ve airbag kontrolü şart.",
+      "Yüksek kayıt: alıcı kitlesi belirgin daralır, kasko primi artabilir. Ancak çok uygun fiyata alınmalı.",
+      "Ağır hasar/pert: kredi ve kasko sınırlı, ikinci elde zor satılır. Yalnızca çok düşük fiyata ve uzman kontrolüyle."][level];
+    return { rows, total, level, text, tr, boya, deg };
+  }
+
   // ---------- Sahip olma maliyeti (tahmini, Aralık 2026 TL) ----------
   const isPrem = (c) => /Premium/.test(c.segment);
   function ownership(r) {
@@ -103,6 +123,8 @@
       "TRAMER kaydı ve hasar geçmişini plaka ile sorgulayın; her 10.000 ₺'lik kayıt pazarlık gerekçesidir.",
       "Bağımsız ekspertiz yaptırın: boyalı/değişen parça başına %1–3 indirim isteyin.",
       "Servis kayıtları eksikse bir sonraki büyük bakım maliyetini fiyattan düşürün.",
+      r.dmg && r.dmg.total ? `Hasar kayıtları nedeniyle adil değer hasarsız muadilinden ~%${Math.round(r.dmg.total * 100)} (${tl(r.val.clean - r.val.fair)}) düşük hesaplandı; satıcı "küçük kayıt" dese de bu farkı isteyin.` : null,
+      r.ei && r.ei.reserve ? `Motor/şanzıman için olası kronik masraf rezervi ~${tl(r.ei.reserve)}: ${r.ei.motor.title} (${FREQ_TEXT[r.ei.motor.freq].toLowerCase()} arıza sıklığı). Bakım kaydı yoksa bu tutarı teklifinizden düşün.` : null,
       r.s.km !== "" && +r.s.km > kmInfo(r).easy ? "Km kolay satış sınırının üzerinde; bunu satarken yaşayacağınız fiyat kırımı olarak masaya koyun." : null,
       car.liquidity <= 3 ? "Bu model yavaş satıldığından satıcının elinde kalma süresi pazarlık gücünüzü artırır." : "Model çok aranıyor; adil fiyattaki ilanı kaçırmamak için hızlı karar gerekebilir.",
       /DSG|DCT|EDC|Powershift|S tronic|Dualogic/.test(r.eng.trans) ? "Çift kavramalı şanzımanı soğuk/sıcak test edin; vuruntu varsa kavrama maliyetini düşürün." : null,
@@ -168,7 +190,17 @@
           <select data-k="eng">${gen ? gen.engines.map((e, j) => !engOk(e, s) ? "" : `<option value="${j}" ${j == s.eng ? "selected" : ""}>${e.name}</option>`).join("") : ""}</select></div>
         <div class="field"><label>İlan / teklif fiyatı (₺)</label>
           <input data-k="ask" type="number" min="0" step="10000" placeholder="ör. 950000" value="${s.ask}">
-          <div class="hint">Girerseniz "bu fiyata alınır mı?" analizi yapılır.</div></div>`;
+          <div class="hint">Girerseniz "bu fiyata alınır mı?" analizi yapılır.</div></div>
+        <details class="dmg-in" ${s.tramer || s.boya || s.degisen || s.agir ? "open" : ""}><summary>🧾 Tramer / hasar bilgisi <small>(fiyatı etkiler)</small></summary>
+          <div class="row2">
+            <div class="field"><label>Tramer kaydı toplamı (₺)</label><input data-k="tramer" type="number" min="0" step="1000" placeholder="0 = kayıt yok" value="${s.tramer || ""}"></div>
+            <div class="field"><label>Hasar durumu</label><select data-k="agir">${[["", "Normal"], ["agir", "Ağır hasar kayıtlı"], ["pert", "Pert / çekme belgeli"]].map(([v, l]) => `<option value="${v}" ${s.agir === v ? "selected" : ""}>${l}</option>`).join("")}</select></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label>Boyalı parça</label><input data-k="boya" type="number" min="0" max="13" placeholder="0" value="${s.boya || ""}"></div>
+            <div class="field"><label>Değişen parça</label><input data-k="degisen" type="number" min="0" max="13" placeholder="0" value="${s.degisen || ""}"></div>
+          </div>
+          <div class="hint">Tramer kaydını e-Devlet veya SBM (5664'e plaka SMS) ile sorgulayabilirsiniz.</div></details>`;
       el.querySelectorAll("[data-k]").forEach(inp => {
         const ev = inp.tagName === "INPUT" ? "input" : "change";
         inp.addEventListener(ev, () => {
@@ -178,6 +210,7 @@
           else if (k === "carId") { s.carId = inp.value; s.eng = 0; renderSlots(); }
           else if (k === "year") { s.year = +inp.value; renderSlots(); }
           else { s[k] = inp.value; }
+          if (k === "agir") { renderResults(); return; }
           renderResults();
         });
       });
@@ -202,14 +235,18 @@
       const car = carById(s.carId); if (!car) return null;
       const gen = genOf(car, +s.year); if (!gen) return null;
       const eng = gen.engines[s.eng] || gen.engines[0];
-      const val = valuation(car, gen, eng, +s.year, s.km === "" ? "" : +s.km);
+      const val0 = valuation(car, gen, eng, +s.year, s.km === "" ? "" : +s.km);
+      const dmg = damage(s, val0.fair);
+      const f = 1 - dmg.total, sp = val0.spread + (dmg.total ? 0.03 : 0);
+      const val = { ...val0, clean: val0.fair, fair: val0.fair * f, spread: sp, low: val0.fair * f * (1 - sp), high: val0.fair * f * (1 + sp) };
       const ask = s.ask ? +s.ask : null;
+      const ei = engineInfo(car, eng, +s.year);
       const latest = car.gens[car.gens.length - 1];
       const minMult = (g) => Math.min(...g.engines.map(x => x.mult));
       const entry = car.notSold ? null : car.entryPrice || (latest.newPrice ? latest.newPrice * (car.scale || 1) * minMult(latest) : null);
       const newPrice = gen.newPrice && entry ? entry * eng.mult / minMult(gen) : null;
       const newRef = latest.newPrice ? entry : null;
-      return { i, s, car, gen, eng, val, ask, newPrice, newRef, v: verdict(car, val, ask), color: COLORS[i] };
+      return { i, s, car, gen, eng, val, ask, newPrice, newRef, dmg, ei, v: verdict(car, val, ask), color: COLORS[i] };
     });
   }
 
@@ -256,6 +293,9 @@
           </div>
           ${gallery(r)}
           ${car.wikiDesc ? `<details class="about"><summary>Model hakkında (Wikipedia)</summary><p>${car.wikiDesc}</p></details>` : ""}
+          ${dmgBox(r)}
+          ${engineBox(r.ei)}
+          ${listingLinks(car, r.s.year)}
           ${(() => { const n = negotiation(r); return `<div class="nego"><h4>🤝 Pazarlık rehberi</h4>
             <div class="nego-row"><div><small>Açılış teklifi</small><b>${tl(n.open)}</b></div><div class="mid"><small>Adil hedef</small><b>${tl(n.target)}</b></div><div><small>Üst sınır</small><b>${tl(n.max)}</b></div></div>
             <div class="hint">Geniş piyasa bandı: ${tl(r.val.low)} – ${tl(r.val.high)} (±%${Math.round(r.val.spread * 100)}). Donanım, renk, hasar ve km bu bandın neresinde olduğunu belirler.</div>
@@ -285,6 +325,38 @@
     });
     renderTable(rs);
     renderSummary(rs);
+  }
+
+  function dmgBox(r) {
+    const d = r.dmg;
+    return `<div class="dmg lv${d.level}"><h4>🧾 Tramer & hasar etkisi</h4>
+      ${d.rows.length ? `<table class="own-t">${d.rows.map(x => `<tr><td>${x[0]}</td><td>−%${(x[1] * 100).toFixed(1)}</td></tr>`).join("")}
+        <tr class="tot"><td>Toplam değer etkisi<small>Hasarsız muadili: ${tl(r.val.clean)}</small></td><td>−${tl(r.val.clean - r.val.fair)}</td></tr></table>` : ""}
+      <p>${d.text}</p></div>`;
+  }
+
+  function engineBox(ei, open) {
+    if (!ei) return "";
+    const fbar = (f) => `<span class="fq f${f}"><i style="width:${f * 20}%"></i></span><b>${FREQ_TEXT[f]}</b>`;
+    const costs = [...ei.motor.costs, ...ei.gear.costs, ...(ei.extra ? ei.extra.costs : [])];
+    return `<details class="eng" ${open ? "open" : ""}><summary><span>⚙️ Motor & şanzıman: arıza ve olası masraflar</span><em class="risk r${ei.risk}">Risk: ${FREQ_TEXT[ei.risk]}</em></summary>
+      <div class="eng-g"><div><small>Motor</small><b>${ei.motor.title}</b><div class="fqr">Arıza sıklığı ${fbar(ei.motor.freq)}</div><div class="hint">Ömür: ${ei.motor.life}</div>
+        <ul>${ei.motor.issues.map(i => `<li>${i}</li>`).join("")}</ul></div>
+      <div><small>Şanzıman</small><b>${ei.gear.title}</b><div class="fqr">Arıza sıklığı ${fbar(ei.gear.freq)}</div>
+        <ul>${ei.gear.issues.map(i => `<li>${i}</li>`).join("")}</ul>
+        ${ei.extra ? `<small>Ek</small><b>${ei.extra.title}</b><ul>${ei.extra.issues.map(i => `<li>${i}</li>`).join("")}</ul>` : ""}</div></div>
+      <table class="own-t"><tr><th>Olası masraf kalemi</th><th>Tahmini aralık</th></tr>${costs.map(c => `<tr><td>${c[0]}</td><td>${tl(c[1])} – ${tl(c[2])}</td></tr>`).join("")}
+        <tr class="tot"><td>Kronik masraf rezervi<small>Arıza olasılığı × kalem maliyeti</small></td><td>${tl(ei.reserve)}</td></tr></table>
+      ${ei.motor.check ? `<div class="chk"><b>✅ Alırken kontrol edin:</b> ${ei.motor.check.join(" · ")}</div>` : ""}
+      <div class="hint">Alt sınır özel servis/yan sanayi, üst sınır yetkili servis; Aralık 2026 tahmini. Kaynak: ADAC/TÜV arıza istatistikleri, servis bültenleri, kullanıcı şikayetleri.</div></details>`;
+  }
+
+  function listingLinks(car, year) {
+    const q = encodeURIComponent(`${car.brand} ${car.model} ${year}`);
+    return `<div class="lst">🔎 Güncel ilanlarla karşılaştırın:
+      <a href="https://www.sahibinden.com/otomobil?query_text=${q}" target="_blank" rel="noopener">sahibinden.com</a>
+      <a href="https://www.arabam.com/ikinci-el/otomobil?searchText=${q}" target="_blank" rel="noopener">arabam.com</a>
+      <a href="https://www.otoplus.com/ikinci-el-araba?q=${q}" target="_blank" rel="noopener">otoplus</a></div>`;
   }
 
   async function fetchCommons(q) {
@@ -337,6 +409,9 @@
       ["Fiyat"],
       ["Ort. ikinci el değeri", r => r.val.fair, tl, "min"],
       ["İlan fiyatı", r => r.ask, tl, null],
+      ["Hasar etkisi", r => -r.dmg.total, x => x ? "−%" + Math.round(-x * 100) : "Hasarsız", "max"],
+      ["Motor/şanzıman arıza riski", r => r.ei.risk, x => FREQ_TEXT[x], "min"],
+      ["Kronik masraf rezervi", r => r.ei.reserve, tl, "min"],
       ["İlan / piyasa", r => r.v ? r.v.r : null, x => x ? `%${Math.round(x * 100)}` : "—", "min"],
       ["Sıfır fiyatı (2026)", r => r.newPrice || r.newRef, tl, null],
       ["Yıllık değer kaybı", r => r.car.dep * 100, x => `%${x.toFixed(1)}`, "min"],
@@ -432,7 +507,25 @@
       c.scale = m.scale || 1; c.entryPrice = m.entryPrice || null; c.verified = !!m.verified; c.priceRemark = m.remark || ""; c.priceAsOf = m.asOf || ""; c.notSold = !!m.notSold;
     });
     $("#lastUpdate").textContent = `Fiyatlar: ${new Date(p.updatedAt).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })}`;
-    $("#sources").innerHTML = (p.sources || []).map(x => `<a href="${x.url}" target="_blank" rel="noopener">${x.name}</a>`).join(" · ");
+    renderSources(p);
+  }
+
+  function renderSources(p) {
+    const ref = new Date();
+    const fresh = (x) => {
+      if (x.live) return { cls: "live", l: "Canlı", d: -1, t: "Her ziyarette güncel" };
+      const days = Math.round((ref - new Date(x.date)) / 864e5);
+      const t = new Date(x.date).toLocaleDateString("tr-TR", { month: "long", year: "numeric" });
+      return days <= 45 ? { cls: "new", l: "Güncel", d: days, t } : days <= 180 ? { cls: "mid", l: "Yakın tarihli", d: days, t } : { cls: "old", l: "Eski", d: days, t };
+    };
+    const list = (p.sources || []).map(x => ({ ...x, f: fresh(x) })).sort((a, b) => a.f.d - b.f.d);
+    const types = [...new Set(list.map(x => x.type || "Diğer"))];
+    const order = ["İkinci el fiyat", "Sıfır fiyat", "Tramer", "Arıza/güvenilirlik", "Teknik", "Haber", "Diğer"];
+    types.sort((a, b) => order.indexOf(a) - order.indexOf(b));
+    const cnt = (c) => list.filter(x => x.f.cls === c).length;
+    $("#sources").innerHTML = `<div class="src-sum"><span class="sb live">Canlı ${cnt("live")}</span><span class="sb new">Güncel ${cnt("new")}</span><span class="sb mid">Yakın tarihli ${cnt("mid")}</span><span class="sb old">Eski ${cnt("old")}</span><span class="hint">Fiyat verisi: ${new Date(p.updatedAt).toLocaleDateString("tr-TR")}</span></div>` +
+      types.map(t => `<div class="src-g"><h4>${t}</h4><ul>${list.filter(x => (x.type || "Diğer") === t).map(x =>
+        `<li><span class="sb ${x.f.cls}">${x.f.l}</span><a href="${x.url}" target="_blank" rel="noopener">${x.name}</a><small>${x.f.t}</small></li>`).join("")}</ul></div>`).join("");
   }
 
   async function loadPrices(remote) {
@@ -492,13 +585,15 @@
   const n = (x, a, b) => Math.min(1, Math.max(0, (x - a) / (b - a)));
   const auto = (e) => /Manuel/.test(e.trans) ? 0 : 1;
   const hyb = (e) => /Hibrit|Elektrik/.test(e.fuel) ? 1 : 0.3;
-  const profile = { age: "26-35", uses: ["ekonomi", "deger"], budgetMin: "", budget: "", fuels: [], bodies: [], gear: "any", fuelImp: "mid", annualKm: "mid", minYear: 2006 };
+  const profile = { age: "26-35", uses: ["ekonomi", "deger"], budgetMin: "", budget: "", fuels: [], bodies: [], gear: "any", fuelImp: "mid", annualKm: "mid", minYear: 2006, tramer: "none" };
+  const TRAMER = { none: "Hasarsız olsun", small: "Küçük kayıt olabilir", mid: "Orta kayıt da olur" };
+  const TRAMER_DISC = { none: 0, small: 0.05, mid: 0.13 };
   const GEARS = { any: "Farketmez", auto: "Otomatik", manual: "Manuel" };
   const FUEL_IMP = { low: "Önemsiz", mid: "Orta", high: "Çok önemli" };
   const ANNUAL = { low: "< 10.000 km", mid: "10–25 bin km", high: "25.000 km +" };
   const cost100 = (e) => e.fuel === "Elektrik" ? e.cons * 8 : e.cons * (/Dizel/.test(e.fuel) ? 52 : /LPG/.test(e.fuel) ? 30 : 48);
 
-  function fitScore(c, g, e) {
+  function fitScore(c, g, e, y) {
     const a = AGES[profile.age];
     let tot = 0, wsum = 0;
     const uses = profile.uses.length ? profile.uses : ["deger"];
@@ -514,6 +609,8 @@
     if (profile.age === "50+" && !auto(e)) s *= 0.85;
     if (profile.age === "18-25" && /Premium/.test(c.segment)) s *= 0.85;  // kasko/bakım yükü
     if (profile.gear === "auto" && !auto(e)) s *= 0.6;
+    const risk = engineInfo(c, e, y || g.from).risk;           // kronik arızalı motor/şanzıman cezası
+    if (risk >= 3) s -= (risk - 2) * 0.035;
     return Math.max(0, Math.min(100, Math.round(s * 100)));
   }
 
@@ -535,6 +632,7 @@
         <div class="pf-row"><span class="pf-l">Vites</span>${chips(GEARS, "gear")}</div>
         <div class="pf-row"><span class="pf-l">Yakıt masrafı</span>${chips(FUEL_IMP, "fuelImp")}</div>
         <div class="pf-row"><span class="pf-l">Yıllık yol</span>${chips(ANNUAL, "annualKm")}</div>
+        <div class="pf-row"><span class="pf-l">Tramer / hasar</span>${chips(TRAMER, "tramer")}<span class="pf-hint">kayıtlı araç daha ucuzdur → bütçe daha üst modele yeter, ama satışı zorlaşır</span></div>
         <div class="pf-row"><span class="pf-l">Bütçe (₺)</span>
           <input id="budgetMin" type="number" step="50000" placeholder="en az" value="${profile.budgetMin}">
           <span>–</span>
@@ -568,7 +666,11 @@
     if (profile.uses.includes("performans")) r.push(`🏁 ${e.hp} HP, 0-100: ${String(e.acc).replace(".", ",")} sn`);
     if (auto(e)) r.push(`⚙️ ${e.trans}`);
     if (c.parts >= 5) r.push("🔧 Parça/servis ucuz");
-    return r.slice(0, 4);
+    const ei = engineInfo(c, e, x.y);
+    if (ei.risk <= 2) r.unshift(`🛡️ ${FREQ_TEXT[ei.risk]} arıza riski`);
+    else r.push(`⚠️ ${ei.risk >= 4 ? "Kronik arıza riski" : "Orta arıza riski"}: ${ei.motor.title.split(" (")[0]}`);
+    if (profile.tramer !== "none" && x.v.clean) r.push(`🧾 Hasarsızı ~${tl(x.v.clean)}`);
+    return r.slice(0, 5);
   }
 
   function renderRecs() {
@@ -585,9 +687,12 @@
           if (profile.gear === "auto" && !auto(e)) return;
           if (profile.gear === "manual" && auto(e)) return;
           if (profile.fuels.length && !profile.fuels.includes(fuelCat(e.fuel))) return;
-          const v = valuation(c, g, e, y, "");
+          const v0 = valuation(c, g, e, y, "");
+          const disc = TRAMER_DISC[profile.tramer];
+          const v = disc ? { ...v0, clean: v0.fair, fair: v0.fair * (1 - disc), low: v0.low * (1 - disc), high: v0.high * (1 - disc) } : v0;
           if (v.fair > budget || v.fair < bmin) return;
-          const fit = fitScore(c, g, e);
+          let fit = fitScore(c, g, e, y);
+          if (disc) fit = Math.round(fit * (1 - (5 - c.liquidity) * 0.02 - disc * 0.3));   // hasarlı + yavaş satılan araç daha da zor satılır
           const sc = fit + (y - 2006) * 0.5;                 // yeni model yılı hafif avantaj
           if (!best || sc > best.sc) best = { c, g, e, ei, y, v, sc, fit };
         });
@@ -658,7 +763,7 @@
 
   function openDetail(x, rank) {
     const { c, g, e, v } = x;
-    const pr = { car: c, gen: g, eng: e, val: v, s: { km: "" } };
+    const pr = { car: c, gen: g, eng: e, val: v, s: { km: "" }, ei: engineInfo(c, e, x.y) };
     const o = ownership(pr), k = kmInfo(pr), ng = negotiation(pr);
     const latest = c.gens[c.gens.length - 1];
     const mm = (gg) => Math.min(...gg.engines.map(z => z.mult));
@@ -749,6 +854,7 @@
           </section>
         </div>
 
+        <section class="md-eng"><h3>⚙️ Motor & şanzıman: kronik arızalar ve olası masraflar</h3>${engineBox(engineInfo(c, e, x.y), true)}${listingLinks(c, x.y)}</section>
         <section><h3>🤝 Pazarlık stratejisi</h3>
           <div class="nego-row"><div><small>Açılış teklifi</small><b>${tl(ng.open)}</b></div><div class="mid"><small>Adil hedef</small><b>${tl(ng.target)}</b></div><div><small>Üst sınır</small><b>${tl(ng.max)}</b></div></div>
           <ul class="tips">${ng.tips.map(t => `<li>${t}</li>`).join("")}</ul>

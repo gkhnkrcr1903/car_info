@@ -18,6 +18,7 @@
         <a href="#sonuc">Analiz</a>
         <a href="#profil">Öneriler</a>
         <a href="#karsilastirma">Karşılaştırma</a>
+        <a href="#kaynaklar">Kaynaklar</a>
       </nav>
       <div class="upd"><span id="lastUpdate" class="upd-t"></span><button id="updateBtn" class="btn sm" title="Fiyat, özellik ve görselleri kaynaklardan yenile">⟳ Güncelle</button></div>
     </div>
@@ -60,8 +61,13 @@
 
     <p class="disclaimer">
       ⚠️ Fiyatlar 2026 piyasa koşullarına göre <b>tahmini</b> değerlerdir; donanım paketi, hasar/tramer kaydı, boya-değişen, servis geçmişi ve bölgeye göre ±%10–15 değişebilir.
-      Satın almadan önce mutlaka ekspertiz yaptırın.<br>Fiyat kaynakları: <span id="sources"></span> Görseller Wikipedia/Wikimedia Commons kaynaklıdır ve ilgili kasayı temsil eder.
+      Satın almadan önce mutlaka ekspertiz yaptırın.
     </p>
+    <section id="kaynaklar">
+      <h2>📚 Kaynaklar ve güncellik durumu</h2>
+      <p class="hint">Kaynaklar güncelliğe göre sıralanır. <b>Canlı</b> kaynaklar (ilan siteleri, tramer sorgu) her açılışta günceldir; tarihli kaynaklar fiyat listesi/rapor tarihine göre işaretlenir. "Güncelle" butonu bu listeyi de yeniler.</p>
+      <div id="sources" class="sources"></div>
+    </section>
   </main>
 
   <div id="toast" class="toast"></div>
@@ -71,6 +77,7 @@
   <script src="js/data.js"></script>
   <script src="js/data-more.js"></script>
   <script src="js/images.js"></script>
+  <script src="js/engines.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
