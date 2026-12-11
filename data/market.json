@@ -171,6 +171,134 @@
      "n": 10,
      "km": 170000
     }
+   },
+   "trims": {
+    "Easy": {
+     "r": 0.956,
+     "n": 35,
+     "from": 2017,
+     "to": 2020
+    },
+    "Easy Plus": {
+     "r": 1.0,
+     "n": 33,
+     "from": 2017,
+     "to": 2020
+    },
+    "Urban Plus": {
+     "r": 1.01,
+     "n": 38,
+     "from": 2017,
+     "to": 2020
+    },
+    "Lounge": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2017,
+     "to": 2018
+    },
+    "Urban": {
+     "r": 1.013,
+     "n": 22,
+     "from": 2017,
+     "to": 2020
+    },
+    "Lounge Plus": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2017,
+     "to": 2020
+    },
+    "Comfort": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2017,
+     "to": 2018
+    },
+    "Mirror": {
+     "r": 1.0,
+     "n": 22,
+     "from": 2018,
+     "to": 2020
+    },
+    "Street": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2018,
+     "to": 2020
+    },
+    "Easy Stil": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2018,
+     "to": 2020
+    },
+    "E-Torq Urban Plus": {
+     "r": 0.99,
+     "n": 7,
+     "from": 2018,
+     "to": 2019
+    },
+    "E-Torq Easy Plus": {
+     "r": 0.937,
+     "n": 3,
+     "from": 2018,
+     "to": 2019
+    },
+    "E-Torq Urban": {
+     "r": 0.918,
+     "n": 4,
+     "from": 2018,
+     "to": 2019
+    },
+    "E-Torq Easy": {
+     "r": 0.879,
+     "n": 2,
+     "from": 2019,
+     "to": 2019
+    },
+    "E-Torq Mirror": {
+     "r": 1.032,
+     "n": 4,
+     "from": 2018,
+     "to": 2019
+    },
+    "E-Torq Street": {
+     "r": 0.974,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "E-Torq Lounge Plus": {
+     "r": 1.048,
+     "n": 4,
+     "from": 2018,
+     "to": 2019
+    },
+    "E-Torq Sport": {
+     "r": 1.153,
+     "n": 2,
+     "from": 2019,
+     "to": 2019
+    },
+    "E-Torq S-Design": {
+     "r": 1.158,
+     "n": 2,
+     "from": 2019,
+     "to": 2019
+    },
+    "S-Design": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "Sport": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2019,
+     "to": 2020
+    }
    }
   },
   "renault-clio": {
@@ -377,6 +505,140 @@
      "n": 40,
      "km": 223000
     }
+   },
+   "trims": {
+    "Touch": {
+     "r": 1.0,
+     "n": 27,
+     "from": 2012,
+     "to": 2020
+    },
+    "Icon": {
+     "r": 1.028,
+     "n": 25,
+     "from": 2012,
+     "to": 2020
+    },
+    "Authentique": {
+     "r": 0.787,
+     "n": 6,
+     "from": 2012,
+     "to": 2012
+    },
+    "Grandtour Night & Day": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2011,
+     "to": 2012
+    },
+    "Extreme": {
+     "r": 0.981,
+     "n": 10,
+     "from": 2011,
+     "to": 2012
+    },
+    "Joy": {
+     "r": 0.976,
+     "n": 18,
+     "from": 2012,
+     "to": 2020
+    },
+    "Grandtour Extreme": {
+     "r": 1.0,
+     "n": 12,
+     "from": 2011,
+     "to": 2012
+    },
+    "Night & Day": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2012
+    },
+    "Authentique Edition": {
+     "r": 0.787,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Grandtour Authentique Edition": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Extreme Edition": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "SportTourer Joy": {
+     "r": 0.955,
+     "n": 6,
+     "from": 2012,
+     "to": 2014
+    },
+    "Expression": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2011,
+     "to": 2014
+    },
+    "Tom Tom Edition": {
+     "r": 0.987,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Executive": {
+     "r": 0.986,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Sport Tourer Icon": {
+     "r": 1.018,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "GT Line": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2014
+    },
+    "SportTourer Touch": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "SportTourer Icon": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "Sport Tourer Joy": {
+     "r": 0.975,
+     "n": 3,
+     "from": 2020,
+     "to": 2020
+    },
+    "Sport Tourer Touch": {
+     "r": 1.009,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "RS Line": {
+     "r": 0.991,
+     "n": 3,
+     "from": 2020,
+     "to": 2020
+    }
    }
   },
   "renault-megane": {
@@ -582,6 +844,134 @@
      "hi": 780000,
      "n": 39,
      "km": 260000
+    }
+   },
+   "trims": {
+    "Sport Edition": {
+     "r": 1.022,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Dynamique": {
+     "r": 1.0,
+     "n": 16,
+     "from": 2010,
+     "to": 2012
+    },
+    "Sport Tourer Privilege": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2010,
+     "to": 2012
+    },
+    "Expression": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2010,
+     "to": 2016
+    },
+    "Sport Tourer GT-Line": {
+     "r": 1.01,
+     "n": 2,
+     "from": 2012,
+     "to": 2016
+    },
+    "GT-Line": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2012,
+     "to": 2017
+    },
+    "Icon": {
+     "r": 1.008,
+     "n": 18,
+     "from": 2012,
+     "to": 2017
+    },
+    "Extreme": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2010,
+     "to": 2012
+    },
+    "Impressor": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2012
+    },
+    "Business": {
+     "r": 1.022,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Touch": {
+     "r": 1.0,
+     "n": 20,
+     "from": 2012,
+     "to": 2017
+    },
+    "Privilege": {
+     "r": 1.127,
+     "n": 14,
+     "from": 2010,
+     "to": 2012
+    },
+    "Play": {
+     "r": 1.065,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Authentique": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2010,
+     "to": 2012
+    },
+    "GT-Line Energy Sport Tourer": {
+     "r": 0.932,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "GT-Line Energy": {
+     "r": 1.044,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Joy": {
+     "r": 0.887,
+     "n": 9,
+     "from": 2016,
+     "to": 2017
+    },
+    "Touch Plus": {
+     "r": 0.991,
+     "n": 9,
+     "from": 2016,
+     "to": 2017
+    },
+    "Touchrome": {
+     "r": 1.009,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Exception": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2010
+    },
+    "Sport Tourer Expression": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
     }
    }
   },
@@ -796,6 +1186,86 @@
      "n": 1,
      "km": 257000
     }
+   },
+   "trims": {
+    "1.33 Comfort": {
+     "r": 1.006,
+     "n": 2,
+     "from": 2013,
+     "to": 2013
+    },
+    "1.33 Life": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2013,
+     "to": 2013
+    },
+    "Comfort": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "Touch": {
+     "r": 1.0,
+     "n": 20,
+     "from": 2013,
+     "to": 2017
+    },
+    "Elegant": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2013
+    },
+    "Comfort Extra": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2017
+    },
+    "Premium": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2013,
+     "to": 2016
+    },
+    "Active": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2013,
+     "to": 2016
+    },
+    "Life": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2015
+    },
+    "Advance": {
+     "r": 1.01,
+     "n": 19,
+     "from": 2013,
+     "to": 2017
+    },
+    "Plusline": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2017
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2017,
+     "to": 2017
+    },
+    "Premium 50. Yıl": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2017,
+     "to": 2017
+    }
    }
   },
   "honda-civic": {
@@ -1001,6 +1471,110 @@
      "hi": 827000,
      "n": 1,
      "km": 241000
+    }
+   },
+   "trims": {
+    "RS": {
+     "r": 0.99,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "Sport": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2012,
+     "to": 2021
+    },
+    "Sport Plus": {
+     "r": 1.002,
+     "n": 4,
+     "from": 2018,
+     "to": 2021
+    },
+    "1.6i VTEC Eco Elegance": {
+     "r": 0.984,
+     "n": 5,
+     "from": 2018,
+     "to": 2021
+    },
+    "Elegance": {
+     "r": 0.986,
+     "n": 9,
+     "from": 2012,
+     "to": 2021
+    },
+    "1.6i VTEC Executive": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2018,
+     "to": 2021
+    },
+    "1.6i VTEC Eco Premium": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "1.6i VTEC Elegance": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2018,
+     "to": 2021
+    },
+    "1.6i VTEC Eco Executive": {
+     "r": 1.004,
+     "n": 6,
+     "from": 2018,
+     "to": 2021
+    },
+    "Eco Elegance": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2012,
+     "to": 2021
+    },
+    "Eco Executive": {
+     "r": 1.008,
+     "n": 3,
+     "from": 2018,
+     "to": 2021
+    },
+    "Executive": {
+     "r": 1.021,
+     "n": 4,
+     "from": 2018,
+     "to": 2019
+    },
+    "Eco Premium": {
+     "r": 0.981,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "Eco Executive Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "Executive Plus": {
+     "r": 1.036,
+     "n": 4,
+     "from": 2019,
+     "to": 2021
+    },
+    "Comfort": {
+     "r": 0.961,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Eco Dream": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
     }
    }
   },
@@ -1215,6 +1789,80 @@
      "n": 1,
      "km": 230000
     }
+   },
+   "trims": {
+    "Comfortline": {
+     "r": 0.981,
+     "n": 35,
+     "from": 2012,
+     "to": 2017
+    },
+    "Midline Plus": {
+     "r": 0.977,
+     "n": 8,
+     "from": 2012,
+     "to": 2017
+    },
+    "Highline": {
+     "r": 1.051,
+     "n": 28,
+     "from": 2012,
+     "to": 2017
+    },
+    "Pulse": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2012
+    },
+    "Trendline": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2012,
+     "to": 2012
+    },
+    "Fan Edition": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2015
+    },
+    "R 4Motion": {
+     "r": 1.027,
+     "n": 3,
+     "from": 2012,
+     "to": 2016
+    },
+    "Allstar": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2015,
+     "to": 2017
+    },
+    "Cup": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Life": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "R BlueMotion": {
+     "r": 0.973,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    }
    }
   },
   "vw-passat": {
@@ -1398,6 +2046,50 @@
      "hi": 940000,
      "n": 30,
      "km": 259000
+    }
+   },
+   "trims": {
+    "Trendline": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2010,
+     "to": 2015
+    },
+    "Exclusive": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2010,
+     "to": 2015
+    },
+    "Highline": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2010,
+     "to": 2015
+    },
+    "R Line": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2011,
+     "to": 2015
+    },
+    "Comfortline": {
+     "r": 1.011,
+     "n": 21,
+     "from": 2010,
+     "to": 2015
+    },
+    "Impression": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2015
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2015
     }
    }
   },
@@ -1605,6 +2297,104 @@
      "n": 11,
      "km": 202000
     }
+   },
+   "trims": {
+    "Jump": {
+     "r": 1.0,
+     "n": 16,
+     "from": 2012,
+     "to": 2016
+    },
+    "Elite": {
+     "r": 1.0,
+     "n": 18,
+     "from": 2012,
+     "to": 2016
+    },
+    "Style": {
+     "r": 1.014,
+     "n": 24,
+     "from": 2014,
+     "to": 2016
+    },
+    "CVVT Sense": {
+     "r": 0.999,
+     "n": 6,
+     "from": 2012,
+     "to": 2014
+    },
+    "CVVT Jump": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2012,
+     "to": 2014
+    },
+    "CVVT Elite": {
+     "r": 1.095,
+     "n": 5,
+     "from": 2012,
+     "to": 2014
+    },
+    "CVVT Go": {
+     "r": 1.457,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "Sense": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2014
+    },
+    "Elite Smart": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2014,
+     "to": 2016
+    },
+    "Style Plus": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Elite Panorama": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "D-CVVT Jump": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "D-CVVT Sense": {
+     "r": 1.087,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "CVVT Team": {
+     "r": 0.974,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "Team": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Tune": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    }
    }
   },
   "hyundai-tucson": {
@@ -1751,6 +2541,86 @@
      "lo": 790000,
      "hi": 790000,
      "n": 1
+    }
+   },
+   "trims": {
+    "Prime": {
+     "r": 0.925,
+     "n": 7,
+     "from": 2023,
+     "to": 2025
+    },
+    "Elite": {
+     "r": 1.037,
+     "n": 8,
+     "from": 2020,
+     "to": 2025
+    },
+    "Elite Plus": {
+     "r": 1.017,
+     "n": 12,
+     "from": 2020,
+     "to": 2025
+    },
+    "Comfort": {
+     "r": 0.9,
+     "n": 7,
+     "from": 2023,
+     "to": 2025
+    },
+    "Prime Plus": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2023,
+     "to": 2025
+    },
+    "Hibrit Elite Plus": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Hibrit Elite": {
+     "r": 1.104,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "Smart": {
+     "r": 0.964,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Style Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Elite Red Pack": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "N Line": {
+     "r": 1.017,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "N Line Plus": {
+     "r": 1.056,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "N-Line": {
+     "r": 1.007,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
     }
    }
   },
@@ -1951,6 +2821,98 @@
      "n": 44,
      "km": 265000
     }
+   },
+   "trims": {
+    "GTDi Titanium": {
+     "r": 0.785,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "GTDi Style": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "GTDi Trend X": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Trend": {
+     "r": 0.986,
+     "n": 13,
+     "from": 2011,
+     "to": 2012
+    },
+    "Titanium": {
+     "r": 1.103,
+     "n": 24,
+     "from": 2011,
+     "to": 2017
+    },
+    "Ti-VCT Style": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2012,
+     "to": 2017
+    },
+    "Ti-VCT Trend X": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2012,
+     "to": 2017
+    },
+    "Ti-VCT Trend": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2012,
+     "to": 2012
+    },
+    "Ti-VCT Titanium": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2012,
+     "to": 2017
+    },
+    "Ti-VCT Style Plus": {
+     "r": 1.033,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Trend X": {
+     "r": 1.0,
+     "n": 32,
+     "from": 2011,
+     "to": 2017
+    },
+    "Comfort": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "Collection": {
+     "r": 1.005,
+     "n": 8,
+     "from": 2011,
+     "to": 2012
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2011,
+     "to": 2017
+    },
+    "ST Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    }
    }
   },
   "peugeot-208": {
@@ -2041,6 +3003,38 @@
      "hi": 762000,
      "n": 11,
      "km": 206000
+    }
+   },
+   "trims": {
+    "Access": {
+     "r": 0.923,
+     "n": 9,
+     "from": 2012,
+     "to": 2016
+    },
+    "Active": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2016
+    },
+    "Allure": {
+     "r": 1.061,
+     "n": 5,
+     "from": 2015,
+     "to": 2016
+    },
+    "GT Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Urban Soul": {
+     "r": 1.016,
+     "n": 2,
+     "from": 2013,
+     "to": 2013
     }
    }
   },
@@ -2248,6 +3242,122 @@
      "n": 7,
      "km": 244000
     }
+   },
+   "trims": {
+    "Allure Dynamic": {
+     "r": 0.924,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Active Prime": {
+     "r": 0.97,
+     "n": 3,
+     "from": 2020,
+     "to": 2024
+    },
+    "GT Line Dynamic": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2020,
+     "to": 2020
+    },
+    "Active Dynamic": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Active Style": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Active Prime Edition": {
+     "r": 0.985,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "GT Line": {
+     "r": 1.035,
+     "n": 6,
+     "from": 2019,
+     "to": 2020
+    },
+    "Active Life Sky Pack": {
+     "r": 0.985,
+     "n": 3,
+     "from": 2019,
+     "to": 2020
+    },
+    "Allure": {
+     "r": 1.0,
+     "n": 17,
+     "from": 2020,
+     "to": 2025
+    },
+    "Allure Selection": {
+     "r": 0.982,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "Active Life Sport Pack": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2019,
+     "to": 2020
+    },
+    "GT Selection": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Active Life Prime Edition": {
+     "r": 1.001,
+     "n": 5,
+     "from": 2019,
+     "to": 2020
+    },
+    "GT": {
+     "r": 1.16,
+     "n": 13,
+     "from": 2020,
+     "to": 2025
+    },
+    "Active SkyPack": {
+     "r": 0.904,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Active": {
+     "r": 0.985,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Active Sport Pack": {
+     "r": 1.002,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Active Drive Prime Edition": {
+     "r": 0.965,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "GT-Line": {
+     "r": 1.035,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    }
    }
   },
   "dacia-duster": {
@@ -2438,6 +3548,68 @@
      "lo": 680000,
      "hi": 875000,
      "n": 4
+    }
+   },
+   "trims": {
+    "ECO-G Comfort": {
+     "r": 0.991,
+     "n": 6,
+     "from": 2019,
+     "to": 2022
+    },
+    "Comfort": {
+     "r": 0.997,
+     "n": 26,
+     "from": 2019,
+     "to": 2022
+    },
+    "ECO-G Prestige": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2019,
+     "to": 2022
+    },
+    "Prestige": {
+     "r": 1.005,
+     "n": 13,
+     "from": 2019,
+     "to": 2022
+    },
+    "ECO-G Essential": {
+     "r": 1.037,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "Essential": {
+     "r": 1.003,
+     "n": 4,
+     "from": 2022,
+     "to": 2022
+    },
+    "ECO-G Expression": {
+     "r": 1.125,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "Prestige Plus": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2019,
+     "to": 2022
+    },
+    "Journey": {
+     "r": 1.056,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "Laureate": {
+     "r": 1.004,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
     }
    }
   },
@@ -2652,6 +3824,74 @@
      "n": 1,
      "km": 186000
     }
+   },
+   "trims": {
+    "Twinport Essentia": {
+     "r": 0.946,
+     "n": 15,
+     "from": 2010,
+     "to": 2015
+    },
+    "Twinport Enjoy 111": {
+     "r": 1.0,
+     "n": 18,
+     "from": 2010,
+     "to": 2012
+    },
+    "Twinport Enjoy": {
+     "r": 1.0,
+     "n": 21,
+     "from": 2010,
+     "to": 2015
+    },
+    "Enjoy": {
+     "r": 1.0,
+     "n": 22,
+     "from": 2010,
+     "to": 2015
+    },
+    "Enjoy 111": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2010,
+     "to": 2012
+    },
+    "Essentia": {
+     "r": 0.995,
+     "n": 11,
+     "from": 2010,
+     "to": 2015
+    },
+    "Color Edition": {
+     "r": 1.011,
+     "n": 8,
+     "from": 2011,
+     "to": 2015
+    },
+    "Twinport Color Edition": {
+     "r": 0.953,
+     "n": 3,
+     "from": 2011,
+     "to": 2011
+    },
+    "Twinport Cosmo": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Sport": {
+     "r": 0.923,
+     "n": 2,
+     "from": 2010,
+     "to": 2015
+    },
+    "Twinport Active": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    }
    }
   },
   "skoda-octavia": {
@@ -2858,6 +4098,62 @@
      "n": 9,
      "km": 208000
     }
+   },
+   "trims": {
+    "Ambition": {
+     "r": 0.983,
+     "n": 11,
+     "from": 2013,
+     "to": 2017
+    },
+    "Optimal": {
+     "r": 0.861,
+     "n": 16,
+     "from": 2013,
+     "to": 2017
+    },
+    "Style": {
+     "r": 1.011,
+     "n": 9,
+     "from": 2015,
+     "to": 2017
+    },
+    "Sport": {
+     "r": 1.055,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Combi Style": {
+     "r": 0.964,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Style CR": {
+     "r": 1.0,
+     "n": 15,
+     "from": 2015,
+     "to": 2017
+    },
+    "Elegance": {
+     "r": 1.038,
+     "n": 4,
+     "from": 2013,
+     "to": 2015
+    },
+    "Elegance CR": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2013,
+     "to": 2015
+    },
+    "Ambiente": {
+     "r": 0.983,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    }
    }
   },
   "bmw-3": {
@@ -3043,6 +4339,380 @@
      "hi": 1630000,
      "n": 24,
      "km": 284000
+    }
+   },
+   "trims": {
+    "M Sport": {
+     "r": 1.015,
+     "n": 19,
+     "from": 2012,
+     "to": 2015
+    },
+    "Technology": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "Sport Line": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2012,
+     "to": 2015
+    },
+    "Comfort": {
+     "r": 0.951,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Techno Plus": {
+     "r": 0.975,
+     "n": 13,
+     "from": 2012,
+     "to": 2015
+    },
+    "Standart": {
+     "r": 0.983,
+     "n": 13,
+     "from": 2012,
+     "to": 2015
+    },
+    "Luxury Line": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2012,
+     "to": 2015
+    },
+    "Modern Line": {
+     "r": 1.025,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Comfort Plus": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "Joy": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Luxury Line Plus": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Premium Line": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Sport Line Plus": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "Sport Plus": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Türkiye Paketi": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "M Plus": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "40th Year Edition": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2012,
+     "to": 2015
+    },
+    "Prestige": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Edition Luxury Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Edition Sport Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Executive M Sport Edition": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Luxury Plus": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "M Sport Edition": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Pure": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "M Joy": {
+     "r": 1.005,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "M Joy Plus": {
+     "r": 1.01,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "xDrive Techno Plus": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "Luxury": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2012,
+     "to": 2015
+    },
+    "xDrive GT Gran Turismo": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "xDrive Luxury Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "ED Techno Plus": {
+     "r": 0.955,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Standart": {
+     "r": 0.955,
+     "n": 5,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Luxury M Plus": {
+     "r": 0.969,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "ED Modern Line": {
+     "r": 1.031,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Sport Line": {
+     "r": 1.067,
+     "n": 5,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Luxury Line": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Luxury Line Plus": {
+     "r": 1.029,
+     "n": 4,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED M Plus": {
+     "r": 1.028,
+     "n": 5,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Modern Line Plus": {
+     "r": 1.007,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "ED M Sport": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "ED Edition": {
+     "r": 1.067,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Edition M Sport": {
+     "r": 1.093,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "ED 40th Year Edition": {
+     "r": 1.099,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "ED Sport Plus": {
+     "r": 1.085,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "xDrive GT M Sport": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "xDrive Premium": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "Premium": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2014
+    },
+    "xDrive GT Modern Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "Advantage": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2014
+    },
+    "Exclusive": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Exclusive Edition": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Sport Edition": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Sport": {
+     "r": 1.015,
+     "n": 3,
+     "from": 2012,
+     "to": 2014
+    },
+    "Gran Turismo": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "xDrive Standart": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "GT Luxury": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "GT Gran Turismo": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "xDrive Modern Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "xDrive M Sport": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2013
+    },
+    "Edition Comfort": {
+     "r": 0.911,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "xDrive Comfort": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
     }
    }
   },
@@ -3245,6 +4915,152 @@
      "hi": 1208000,
      "n": 1,
      "km": 260000
+    }
+   },
+   "trims": {
+    "Komp. BlueEfficiency Fascination": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Komp. BlueEfficiency Avantgarde": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2011,
+     "to": 2012
+    },
+    "Komp. BlueEfficiency AMG": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2011,
+     "to": 2012
+    },
+    "Komp. BlueEfficiency Diamond": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "BlueEfficiency Avantgarde": {
+     "r": 1.008,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "AMG": {
+     "r": 1.027,
+     "n": 28,
+     "from": 2011,
+     "to": 2016
+    },
+    "BlueEfficiency Fascination": {
+     "r": 0.979,
+     "n": 4,
+     "from": 2011,
+     "to": 2015
+    },
+    "BlueEfficiency Elegance": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2011,
+     "to": 2012
+    },
+    "Komp. BlueEfficiency Elegance": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "BlueEfficiency Selection Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "BlueEfficiency Estate": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Komp. Avantgarde": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "BlueEfficiency Prime": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Komp. BlueEfficiency Prime": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "BlueEfficiency Sport": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Avantgarde": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2011,
+     "to": 2016
+    },
+    "BlueEfficiency AMG": {
+     "r": 1.043,
+     "n": 6,
+     "from": 2011,
+     "to": 2015
+    },
+    "Exclusive": {
+     "r": 0.998,
+     "n": 12,
+     "from": 2015,
+     "to": 2016
+    },
+    "Fascination": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2015,
+     "to": 2016
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2015,
+     "to": 2016
+    },
+    "Comfort": {
+     "r": 0.869,
+     "n": 5,
+     "from": 2015,
+     "to": 2016
+    },
+    "BlueEfficiency C-Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Komp. BlueEfficiency Luxury": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "BlueEfficiency Start": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
     }
    }
   },
@@ -3451,6 +5267,86 @@
      "hi": 1150000,
      "n": 4
     }
+   },
+   "trims": {
+    "Premium": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2014,
+     "to": 2017
+    },
+    "Concept Plus": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2017
+    },
+    "Standart": {
+     "r": 1.001,
+     "n": 2,
+     "from": 2014,
+     "to": 2017
+    },
+    "Comfort": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2017
+    },
+    "Concept": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2017
+    },
+    "GT-Line Prestige": {
+     "r": 0.997,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Hibrit Cool": {
+     "r": 0.992,
+     "n": 4,
+     "from": 2023,
+     "to": 2023
+    },
+    "Hibrit Elegance Konfor": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2023,
+     "to": 2023
+    },
+    "Hibrit Prestige": {
+     "r": 1.017,
+     "n": 5,
+     "from": 2023,
+     "to": 2023
+    },
+    "Elegance Konfor": {
+     "r": 0.955,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Hibrit Prestige Smart": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    },
+    "Hibrit Anniversary Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Prestige": {
+     "r": 1.032,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    }
    }
   },
   "citroen-celysee": {
@@ -3589,6 +5485,44 @@
      "n": 5,
      "km": 216000
     }
+   },
+   "trims": {
+    "Confort": {
+     "r": 0.972,
+     "n": 10,
+     "from": 2013,
+     "to": 2017
+    },
+    "Attraction": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2013,
+     "to": 2017
+    },
+    "Exclusive": {
+     "r": 1.007,
+     "n": 11,
+     "from": 2013,
+     "to": 2017
+    },
+    "Feel": {
+     "r": 0.885,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Live": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Shine": {
+     "r": 1.203,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    }
    }
   },
   "fiat-linea": {
@@ -3711,6 +5645,74 @@
      "hi": 555000,
      "n": 17,
      "km": 282000
+    }
+   },
+   "trims": {
+    "Active": {
+     "r": 0.977,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Pop": {
+     "r": 1.012,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "Active Plus": {
+     "r": 0.999,
+     "n": 14,
+     "from": 2012,
+     "to": 2015
+    },
+    "Easy": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "Emotion Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Actual": {
+     "r": 0.995,
+     "n": 6,
+     "from": 2012,
+     "to": 2015
+    },
+    "Actual Plus": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2012,
+     "to": 2015
+    },
+    "VIA": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Urban": {
+     "r": 1.068,
+     "n": 10,
+     "from": 2012,
+     "to": 2015
+    },
+    "Lounge": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2015
+    },
+    "Mood": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2015,
+     "to": 2015
     }
    }
   },
@@ -3842,6 +5844,170 @@
      "hi": 650000,
      "n": 17,
      "km": 219000
+    }
+   },
+   "trims": {
+    "Pop S&S": {
+     "r": 0.979,
+     "n": 8,
+     "from": 2012,
+     "to": 2014
+    },
+    "EVO 1.4 Fire My Life": {
+     "r": 1.031,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "EVO 1.4 Fire Dynamic": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Grande 1.4 Fire S&S": {
+     "r": 0.986,
+     "n": 5,
+     "from": 2011,
+     "to": 2013
+    },
+    "Mair Lounge S&S": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2013
+    },
+    "EVO 1.4 Fire Active": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "EVO 1.4 Multiair Dynamic": {
+     "r": 1.016,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Dynamic": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "EVO 1.4 Dynamic": {
+     "r": 1.055,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "Easy S&S": {
+     "r": 1.014,
+     "n": 10,
+     "from": 2012,
+     "to": 2014
+    },
+    "Grande 1.3 Multijet Active": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Grande 1.3 Multijet 1.3 Multijet": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "EVO 1.3 Multijet My Life": {
+     "r": 0.996,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Grande 1.3 Multijet Dynamic": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "EVO 1.3 Multijet Dynamic": {
+     "r": 1.012,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "EVO 1.3 Multijet Active": {
+     "r": 1.085,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "EVO 1.4 Active": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Grande 1.4 Fire Active": {
+     "r": 0.984,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Grande 1.4 Fire Dynamic": {
+     "r": 0.984,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Pop": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2014
+    },
+    "Easy": {
+     "r": 0.983,
+     "n": 3,
+     "from": 2013,
+     "to": 2014
+    },
+    "Popstar": {
+     "r": 1.025,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Lounge": {
+     "r": 1.178,
+     "n": 3,
+     "from": 2013,
+     "to": 2014
+    },
+    "Lounge S&S": {
+     "r": 1.158,
+     "n": 6,
+     "from": 2013,
+     "to": 2014
+    },
+    "PopStar": {
+     "r": 1.007,
+     "n": 2,
+     "from": 2014,
+     "to": 2014
+    },
+    "Popstar S&S": {
+     "r": 0.887,
+     "n": 2,
+     "from": 2014,
+     "to": 2014
+    },
+    "Urban S&S": {
+     "r": 1.045,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
     }
    }
   },
@@ -4007,6 +6173,62 @@
      "n": 14,
      "km": 245000
     }
+   },
+   "trims": {
+    "Authentique": {
+     "r": 0.949,
+     "n": 13,
+     "from": 2010,
+     "to": 2012
+    },
+    "Authentique Edition": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2013
+    },
+    "Expression": {
+     "r": 1.113,
+     "n": 17,
+     "from": 2010,
+     "to": 2012
+    },
+    "Expression Plus": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2010,
+     "to": 2012
+    },
+    "SL Collection": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2011,
+     "to": 2012
+    },
+    "Dynamique": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    },
+    "Joy": {
+     "r": 0.978,
+     "n": 2,
+     "from": 2013,
+     "to": 2013
+    },
+    "Touch Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "Touch": {
+     "r": 1.258,
+     "n": 3,
+     "from": 2013,
+     "to": 2013
+    }
    }
   },
   "renault-taliant": {
@@ -4072,7 +6294,8 @@
      "n": 8,
      "km": 118000
     }
-   }
+   },
+   "trims": {}
   },
   "renault-captur": {
    "url": "https://otokarar.net/model/renault/captur",
@@ -4254,6 +6477,50 @@
      "hi": 985000,
      "n": 9,
      "km": 154000
+    }
+   },
+   "trims": {
+    "Joy": {
+     "r": 0.998,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Touch": {
+     "r": 1.004,
+     "n": 8,
+     "from": 2015,
+     "to": 2020
+    },
+    "Icon": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2015,
+     "to": 2024
+    },
+    "Outdoor": {
+     "r": 0.996,
+     "n": 3,
+     "from": 2015,
+     "to": 2016
+    },
+    "Evolution": {
+     "r": 0.989,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Techno": {
+     "r": 0.989,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Esprit Alpine": {
+     "r": 1.022,
+     "n": 4,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -4459,6 +6726,32 @@
      "n": 6,
      "km": 179000
     }
+   },
+   "trims": {
+    "Ambiance": {
+     "r": 0.982,
+     "n": 4,
+     "from": 2013,
+     "to": 2017
+    },
+    "Stepway": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2013,
+     "to": 2016
+    },
+    "Stepway Easy-R": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2016,
+     "to": 2016
+    },
+    "Stepway Ambiance": {
+     "r": 0.984,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    }
    }
   },
   "toyota-auris": {
@@ -4589,6 +6882,74 @@
      "n": 16,
      "km": 212000
     }
+   },
+   "trims": {
+    "Touch Skypack": {
+     "r": 0.919,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "Active Skypack": {
+     "r": 0.964,
+     "n": 8,
+     "from": 2013,
+     "to": 2015
+    },
+    "Touch": {
+     "r": 0.969,
+     "n": 7,
+     "from": 2014,
+     "to": 2015
+    },
+    "Premium": {
+     "r": 0.969,
+     "n": 6,
+     "from": 2013,
+     "to": 2015
+    },
+    "Advance": {
+     "r": 1.027,
+     "n": 15,
+     "from": 2013,
+     "to": 2016
+    },
+    "Advance Skypack": {
+     "r": 1.018,
+     "n": 11,
+     "from": 2013,
+     "to": 2016
+    },
+    "Active": {
+     "r": 1.025,
+     "n": 14,
+     "from": 2013,
+     "to": 2016
+    },
+    "Touring Sports Advance Skypack": {
+     "r": 0.906,
+     "n": 3,
+     "from": 2014,
+     "to": 2015
+    },
+    "Touring Sports Premium": {
+     "r": 0.918,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "1.33 Comfort": {
+     "r": 0.971,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "1.33 Life": {
+     "r": 1.029,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    }
    }
   },
   "toyota-chr": {
@@ -4661,6 +7022,62 @@
      "hi": 2240000,
      "n": 10
     }
+   },
+   "trims": {
+    "Advance": {
+     "r": 1.007,
+     "n": 10,
+     "from": 2016,
+     "to": 2018
+    },
+    "Diamond Premium": {
+     "r": 0.98,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "Diamond": {
+     "r": 0.998,
+     "n": 6,
+     "from": 2016,
+     "to": 2018
+    },
+    "Dynamic": {
+     "r": 0.963,
+     "n": 6,
+     "from": 2016,
+     "to": 2018
+    },
+    "Dynamic Premium": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "Dynamic Techno": {
+     "r": 1.05,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "Flame": {
+     "r": 0.969,
+     "n": 3,
+     "from": 2020,
+     "to": 2020
+    },
+    "Passion": {
+     "r": 1.016,
+     "n": 5,
+     "from": 2020,
+     "to": 2020
+    },
+    "Passion X-Pack": {
+     "r": 1.058,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    }
    }
   },
   "honda-city": {
@@ -4727,6 +7144,26 @@
      "lo": 545000,
      "hi": 785000,
      "n": 8
+    }
+   },
+   "trims": {
+    "LS": {
+     "r": 0.979,
+     "n": 5,
+     "from": 2010,
+     "to": 2011
+    },
+    "ES": {
+     "r": 1.023,
+     "n": 6,
+     "from": 2010,
+     "to": 2011
+    },
+    "i-VTEC Executive": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -4816,6 +7253,44 @@
      "lo": 1250000,
      "hi": 1480000,
      "n": 4
+    }
+   },
+   "trims": {
+    "e-HEV Elegance": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2022,
+     "to": 2025
+    },
+    "e-HEV Advance": {
+     "r": 0.994,
+     "n": 6,
+     "from": 2022,
+     "to": 2025
+    },
+    "e-HEV Style Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "e-HEV Style": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2022,
+     "to": 2024
+    },
+    "i-VTEC Executive": {
+     "r": 0.979,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "i-VTEC Elegance": {
+     "r": 1.021,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
     }
    }
   },
@@ -5016,6 +7491,80 @@
      "n": 21,
      "km": 218000
     }
+   },
+   "trims": {
+    "Trendline": {
+     "r": 0.775,
+     "n": 10,
+     "from": 2013,
+     "to": 2015
+    },
+    "Fan Edition": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2013,
+     "to": 2015
+    },
+    "Pulse": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2012,
+     "to": 2015
+    },
+    "Tour": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2013,
+     "to": 2015
+    },
+    "Comfortline": {
+     "r": 1.015,
+     "n": 18,
+     "from": 2012,
+     "to": 2015
+    },
+    "Chrome Edition": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2013,
+     "to": 2015
+    },
+    "GTI": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2014
+    },
+    "Allstar": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2015
+    },
+    "Highline": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2015
+    },
+    "Lounge": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2014,
+     "to": 2015
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2015
+    },
+    "ACT BlueGT": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2015
+    }
    }
   },
   "vw-jetta": {
@@ -5159,6 +7708,56 @@
      "n": 32,
      "km": 280000
     }
+   },
+   "trims": {
+    "Trendline": {
+     "r": 0.962,
+     "n": 15,
+     "from": 2010,
+     "to": 2015
+    },
+    "Highline": {
+     "r": 1.0,
+     "n": 20,
+     "from": 2010,
+     "to": 2015
+    },
+    "Primeline": {
+     "r": 0.968,
+     "n": 17,
+     "from": 2010,
+     "to": 2015
+    },
+    "R Line": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2014,
+     "to": 2015
+    },
+    "Comfortline": {
+     "r": 1.015,
+     "n": 28,
+     "from": 2010,
+     "to": 2015
+    },
+    "Exclusive": {
+     "r": 1.114,
+     "n": 8,
+     "from": 2010,
+     "to": 2011
+    },
+    "Midline": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2010,
+     "to": 2011
+    },
+    "Tour": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2010,
+     "to": 2011
+    }
    }
   },
   "vw-troc": {
@@ -5251,6 +7850,32 @@
      "hi": 1822000,
      "n": 3,
      "km": 109000
+    }
+   },
+   "trims": {
+    "Life": {
+     "r": 0.936,
+     "n": 8,
+     "from": 2022,
+     "to": 2026
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2022,
+     "to": 2026
+    },
+    "R Line": {
+     "r": 1.095,
+     "n": 5,
+     "from": 2022,
+     "to": 2025
+    },
+    "R-Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2026,
+     "to": 2026
     }
    }
   },
@@ -5458,6 +8083,50 @@
      "n": 8,
      "km": 297000
     }
+   },
+   "trims": {
+    "Team": {
+     "r": 0.986,
+     "n": 7,
+     "from": 2014,
+     "to": 2015
+    },
+    "Trendline": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2014,
+     "to": 2018
+    },
+    "Maxi Van": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2014,
+     "to": 2018
+    },
+    "Comfortline": {
+     "r": 1.011,
+     "n": 15,
+     "from": 2014,
+     "to": 2018
+    },
+    "Alltrack": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2017,
+     "to": 2018
+    },
+    "Exclusive": {
+     "r": 1.047,
+     "n": 6,
+     "from": 2017,
+     "to": 2018
+    },
+    "Cross": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2014,
+     "to": 2014
+    }
    }
   },
   "hyundai-accent": {
@@ -5580,6 +8249,56 @@
      "hi": 820000,
      "n": 11,
      "km": 233000
+    }
+   },
+   "trims": {
+    "CVVT Prime": {
+     "r": 0.992,
+     "n": 6,
+     "from": 2012,
+     "to": 2014
+    },
+    "CVVT Mode Plus": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2012,
+     "to": 2014
+    },
+    "CVVT Mode": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2013
+    },
+    "CVVT Biz": {
+     "r": 0.941,
+     "n": 2,
+     "from": 2012,
+     "to": 2013
+    },
+    "Mode Plus": {
+     "r": 0.962,
+     "n": 3,
+     "from": 2013,
+     "to": 2014
+    },
+    "Biz": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2014
+    },
+    "Prime": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Mode": {
+     "r": 1.017,
+     "n": 4,
+     "from": 2013,
+     "to": 2014
     }
    }
   },
@@ -5713,6 +8432,86 @@
      "n": 20,
      "km": 238000
     }
+   },
+   "trims": {
+    "Style": {
+     "r": 0.958,
+     "n": 13,
+     "from": 2013,
+     "to": 2015
+    },
+    "Style Design Pack": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Elite": {
+     "r": 1.041,
+     "n": 14,
+     "from": 2013,
+     "to": 2015
+    },
+    "CVVT Prime": {
+     "r": 0.919,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    },
+    "DOHC Mode": {
+     "r": 0.981,
+     "n": 2,
+     "from": 2010,
+     "to": 2010
+    },
+    "CVVT Mode": {
+     "r": 1.029,
+     "n": 3,
+     "from": 2010,
+     "to": 2010
+    },
+    "DOHC Team": {
+     "r": 1.066,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    },
+    "Mode Plus": {
+     "r": 0.967,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    },
+    "Team": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2010
+    },
+    "Prime": {
+     "r": 0.903,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    },
+    "Sports": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    },
+    "Mode": {
+     "r": 1.096,
+     "n": 4,
+     "from": 2010,
+     "to": 2010
+    },
+    "Blue Drive": {
+     "r": 1.119,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    }
    }
   },
   "hyundai-bayon": {
@@ -5821,6 +8620,26 @@
      "hi": 1420000,
      "n": 11,
      "km": 69000
+    }
+   },
+   "trims": {
+    "Jump": {
+     "r": 0.919,
+     "n": 7,
+     "from": 2022,
+     "to": 2024
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 12,
+     "from": 2021,
+     "to": 2024
+    },
+    "Elite": {
+     "r": 1.04,
+     "n": 10,
+     "from": 2021,
+     "to": 2024
     }
    }
   },
@@ -5998,6 +8817,50 @@
      "n": 19,
      "km": 235000
     }
+   },
+   "trims": {
+    "1.25 My Fiesta": {
+     "r": 0.987,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "1.25 Trend": {
+     "r": 1.013,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Trend": {
+     "r": 0.974,
+     "n": 16,
+     "from": 2011,
+     "to": 2016
+    },
+    "My Fiesta": {
+     "r": 1.043,
+     "n": 7,
+     "from": 2011,
+     "to": 2012
+    },
+    "Titanium": {
+     "r": 1.012,
+     "n": 21,
+     "from": 2011,
+     "to": 2016
+    },
+    "Trend X": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2016
+    },
+    "Ti-VCT Trend X": {
+     "r": 1.021,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    }
    }
   },
   "ford-puma": {
@@ -6093,6 +8956,26 @@
      "hi": 1335000,
      "n": 3,
      "km": 76000
+    }
+   },
+   "trims": {
+    "Titanium": {
+     "r": 0.874,
+     "n": 2,
+     "from": 2024,
+     "to": 2025
+    },
+    "ST-Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "ST-Line X": {
+     "r": 1.057,
+     "n": 2,
+     "from": 2024,
+     "to": 2025
     }
    }
   },
@@ -6214,6 +9097,26 @@
      "n": 5,
      "km": 237000
     }
+   },
+   "trims": {
+    "Access": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2013,
+     "to": 2018
+    },
+    "Active": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2013,
+     "to": 2018
+    },
+    "Allure": {
+     "r": 1.12,
+     "n": 6,
+     "from": 2013,
+     "to": 2018
+    }
    }
   },
   "peugeot-207": {
@@ -6271,6 +9174,92 @@
      "hi": 770000,
      "n": 25,
      "km": 205000
+    }
+   },
+   "trims": {
+    "Access": {
+     "r": 0.976,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Comfort": {
+     "r": 0.959,
+     "n": 6,
+     "from": 2010,
+     "to": 2011
+    },
+    "Trendy": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2010,
+     "to": 2011
+    },
+    "Millesim": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "Envy": {
+     "r": 1.065,
+     "n": 4,
+     "from": 2011,
+     "to": 2011
+    },
+    "Sportium": {
+     "r": 1.142,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Dynamic": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "Allure": {
+     "r": 1.011,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "Urban Move": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Active": {
+     "r": 0.894,
+     "n": 8,
+     "from": 2011,
+     "to": 2012
+    },
+    "Premium Outdoor": {
+     "r": 1.119,
+     "n": 3,
+     "from": 2010,
+     "to": 2012
+    },
+    "Outdoor Premium": {
+     "r": 0.987,
+     "n": 4,
+     "from": 2010,
+     "to": 2012
+    },
+    "Feline CC": {
+     "r": 1.026,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "Outdoor": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
     }
    }
   },
@@ -6446,6 +9435,104 @@
      "hi": 979000,
      "n": 6,
      "km": 181000
+    }
+   },
+   "trims": {
+    "Active Dynamic": {
+     "r": 0.987,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    },
+    "Active": {
+     "r": 0.994,
+     "n": 9,
+     "from": 2014,
+     "to": 2022
+    },
+    "GT Line": {
+     "r": 1.044,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Allure Dynamic": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2020,
+     "to": 2021
+    },
+    "Allure": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2014,
+     "to": 2022
+    },
+    "GT": {
+     "r": 1.067,
+     "n": 9,
+     "from": 2020,
+     "to": 2022
+    },
+    "Active SkyPack": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2020,
+     "to": 2022
+    },
+    "GT Dynamic": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "GT Dynamic Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "Active Prime": {
+     "r": 0.927,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "e-VTi Access": {
+     "r": 0.905,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "e-VTi Allure": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2014,
+     "to": 2014
+    },
+    "e-VTi Active": {
+     "r": 1.059,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "Access": {
+     "r": 0.907,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "e-HDi Active": {
+     "r": 0.971,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "e-HDi Allure": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2014,
+     "to": 2014
     }
    }
   },
@@ -6652,6 +9739,170 @@
      "n": 80,
      "km": 229000
     }
+   },
+   "trims": {
+    "Enjoy": {
+     "r": 0.989,
+     "n": 25,
+     "from": 2010,
+     "to": 2013
+    },
+    "Enjoy Plus": {
+     "r": 1.0,
+     "n": 22,
+     "from": 2010,
+     "to": 2013
+    },
+    "Edition": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2010,
+     "to": 2013
+    },
+    "Essentia Konfor": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2010,
+     "to": 2013
+    },
+    "EcoFLEX Enjoy Plus": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2010,
+     "to": 2013
+    },
+    "Essentia": {
+     "r": 1.0,
+     "n": 25,
+     "from": 2010,
+     "to": 2013
+    },
+    "EcoFLEX Sport": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2012
+    },
+    "Cosmo": {
+     "r": 1.037,
+     "n": 11,
+     "from": 2010,
+     "to": 2013
+    },
+    "Enjoy 111.Yıl": {
+     "r": 0.961,
+     "n": 7,
+     "from": 2010,
+     "to": 2013
+    },
+    "Sport": {
+     "r": 1.072,
+     "n": 13,
+     "from": 2010,
+     "to": 2013
+    },
+    "T Enjoy Plus": {
+     "r": 1.027,
+     "n": 9,
+     "from": 2010,
+     "to": 2012
+    },
+    "T Cosmo": {
+     "r": 1.0,
+     "n": 16,
+     "from": 2010,
+     "to": 2012
+    },
+    "T GTC Sport": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "T Enjoy": {
+     "r": 1.013,
+     "n": 8,
+     "from": 2010,
+     "to": 2013
+    },
+    "T Sport": {
+     "r": 1.0,
+     "n": 24,
+     "from": 2010,
+     "to": 2013
+    },
+    "Enjoy 111. Yıl": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2010,
+     "to": 2013
+    },
+    "Edition Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Classic": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "EcoFLEX Cosmo": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    },
+    "EcoFLEX Enjoy": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    },
+    "Enjoy Elegance": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2010,
+     "to": 2013
+    },
+    "Business": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2013,
+     "to": 2013
+    },
+    "Enjoy Active": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "Active": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "T Sport Stil": {
+     "r": 0.992,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "T Enjoy Active": {
+     "r": 1.079,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    }
    }
   },
   "skoda-fabia": {
@@ -6782,6 +10033,44 @@
      "lo": 550000,
      "hi": 755000,
      "n": 8
+    }
+   },
+   "trims": {
+    "Ambiente": {
+     "r": 1.005,
+     "n": 7,
+     "from": 2011,
+     "to": 2012
+    },
+    "Ambiente Dynamic": {
+     "r": 1.011,
+     "n": 4,
+     "from": 2011,
+     "to": 2011
+    },
+    "Ambition": {
+     "r": 0.966,
+     "n": 6,
+     "from": 2012,
+     "to": 2016
+    },
+    "Optimal": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "Combi Scout": {
+     "r": 1.266,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Style": {
+     "r": 1.025,
+     "n": 6,
+     "from": 2015,
+     "to": 2016
     }
    }
   },
@@ -6978,6 +10267,74 @@
      "hi": 1100000,
      "n": 3
     }
+   },
+   "trims": {
+    "Style": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2015,
+     "to": 2018
+    },
+    "Active": {
+     "r": 0.961,
+     "n": 7,
+     "from": 2015,
+     "to": 2018
+    },
+    "Prestige": {
+     "r": 1.052,
+     "n": 16,
+     "from": 2015,
+     "to": 2024
+    },
+    "Comfort": {
+     "r": 0.927,
+     "n": 4,
+     "from": 2017,
+     "to": 2018
+    },
+    "Laurin & Klement": {
+     "r": 1.104,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Elegance": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Elite": {
+     "r": 0.935,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Premium": {
+     "r": 0.943,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Crystal": {
+     "r": 1.006,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Laurin&Klement Crystal": {
+     "r": 1.044,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Laurin & Klement Crystal": {
+     "r": 0.989,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    }
    }
   },
   "skoda-kodiaq": {
@@ -7104,6 +10461,50 @@
      "hi": 1845000,
      "n": 6,
      "km": 154000
+    }
+   },
+   "trims": {
+    "Premium": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "Prestige": {
+     "r": 0.998,
+     "n": 8,
+     "from": 2019,
+     "to": 2024
+    },
+    "Sportline": {
+     "r": 1.078,
+     "n": 6,
+     "from": 2022,
+     "to": 2024
+    },
+    "Ambition": {
+     "r": 0.917,
+     "n": 2,
+     "from": 2019,
+     "to": 2019
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Elite": {
+     "r": 1.022,
+     "n": 2,
+     "from": 2019,
+     "to": 2023
+    },
+    "L&K Crystal": {
+     "r": 1.002,
+     "n": 2,
+     "from": 2022,
+     "to": 2023
     }
    }
   },
@@ -7257,6 +10658,68 @@
      "hi": 700000,
      "n": 6,
      "km": 209000
+    }
+   },
+   "trims": {
+    "Sport Coupe Sport": {
+     "r": 0.935,
+     "n": 3,
+     "from": 2012,
+     "to": 2014
+    },
+    "Sport Coupe FR": {
+     "r": 0.983,
+     "n": 2,
+     "from": 2012,
+     "to": 2014
+    },
+    "Reference": {
+     "r": 0.945,
+     "n": 8,
+     "from": 2011,
+     "to": 2015
+    },
+    "Sport Tourer Style": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2015
+    },
+    "Sport Tourer Reference": {
+     "r": 1.04,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Copa Plus": {
+     "r": 1.069,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Style": {
+     "r": 1.059,
+     "n": 10,
+     "from": 2011,
+     "to": 2015
+    },
+    "Copa": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2011,
+     "to": 2012
+    },
+    "Sport": {
+     "r": 0.965,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Stylance": {
+     "r": 0.995,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
     }
    }
   },
@@ -7454,6 +10917,80 @@
      "n": 21,
      "km": 210000
     }
+   },
+   "trims": {
+    "Attraction": {
+     "r": 0.979,
+     "n": 21,
+     "from": 2012,
+     "to": 2017
+    },
+    "Ambiente": {
+     "r": 1.005,
+     "n": 18,
+     "from": 2012,
+     "to": 2017
+    },
+    "Ambiante": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2015,
+     "to": 2016
+    },
+    "Ambition": {
+     "r": 1.011,
+     "n": 19,
+     "from": 2012,
+     "to": 2017
+    },
+    "Sport Line": {
+     "r": 1.0,
+     "n": 18,
+     "from": 2012,
+     "to": 2017
+    },
+    "Dynamic": {
+     "r": 0.928,
+     "n": 10,
+     "from": 2016,
+     "to": 2017
+    },
+    "1.6 TDI": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2015,
+     "to": 2017
+    },
+    "S Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "Design Line": {
+     "r": 1.05,
+     "n": 6,
+     "from": 2016,
+     "to": 2017
+    },
+    "Design": {
+     "r": 1.051,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Sport": {
+     "r": 1.055,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Pro S Line": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2012,
+     "to": 2012
+    }
    }
   },
   "audi-a6": {
@@ -7622,6 +11159,44 @@
      "hi": 1550000,
      "n": 5,
      "km": 350000
+    }
+   },
+   "trims": {
+    "Design": {
+     "r": 0.957,
+     "n": 2,
+     "from": 2020,
+     "to": 2021
+    },
+    "Quattro Design": {
+     "r": 0.999,
+     "n": 9,
+     "from": 2019,
+     "to": 2023
+    },
+    "Quattro S Line": {
+     "r": 1.001,
+     "n": 7,
+     "from": 2019,
+     "to": 2023
+    },
+    "Quattro Sport": {
+     "r": 1.009,
+     "n": 7,
+     "from": 2019,
+     "to": 2023
+    },
+    "Sport": {
+     "r": 1.045,
+     "n": 2,
+     "from": 2020,
+     "to": 2021
+    },
+    "Quattro Advanced": {
+     "r": 0.954,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
     }
    }
   },
@@ -7812,6 +11387,146 @@
      "n": 4,
      "km": 322000
     }
+   },
+   "trims": {
+    "Premium": {
+     "r": 1.0,
+     "n": 15,
+     "from": 2013,
+     "to": 2016
+    },
+    "M Sport": {
+     "r": 1.006,
+     "n": 6,
+     "from": 2013,
+     "to": 2016
+    },
+    "Comfort": {
+     "r": 0.986,
+     "n": 9,
+     "from": 2013,
+     "to": 2016
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "Prestige": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Executive": {
+     "r": 1.018,
+     "n": 4,
+     "from": 2013,
+     "to": 2016
+    },
+    "Executive M Sport": {
+     "r": 1.053,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "Executive Plus": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2014,
+     "to": 2016
+    },
+    "Executive Luxury Line": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2016
+    },
+    "Luxury Line": {
+     "r": 1.011,
+     "n": 4,
+     "from": 2013,
+     "to": 2016
+    },
+    "xDrive M Sport": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2016
+    },
+    "xDrive Executive M Sport": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "xDrive Comfort": {
+     "r": 0.966,
+     "n": 2,
+     "from": 2014,
+     "to": 2016
+    },
+    "xDrive xDrive": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "xDrive Premium": {
+     "r": 0.975,
+     "n": 6,
+     "from": 2013,
+     "to": 2016
+    },
+    "xDrive Executive Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "xDrive Executive": {
+     "r": 1.009,
+     "n": 3,
+     "from": 2014,
+     "to": 2016
+    },
+    "xDrive Luxury": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2016
+    },
+    "xDrive Executive Luxury": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2013,
+     "to": 2016
+    },
+    "Special Edition Luxury Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Modern Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2014
+    },
+    "Gran Turismo Luxury Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "xDrive Modern Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    }
    }
   },
   "mercedes-a": {
@@ -7984,6 +11699,62 @@
      "n": 10,
      "km": 156000
     }
+   },
+   "trims": {
+    "Urban": {
+     "r": 0.996,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "AMG Sport": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "BlueEfficiency AMG": {
+     "r": 1.014,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "AMG": {
+     "r": 1.046,
+     "n": 6,
+     "from": 2013,
+     "to": 2020
+    },
+    "Style": {
+     "r": 0.98,
+     "n": 7,
+     "from": 2016,
+     "to": 2020
+    },
+    "Progressive": {
+     "r": 1.003,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Style Blackart Edition": {
+     "r": 1.02,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "BlueEfficiency Urban": {
+     "r": 0.986,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "BlueEfficiency Style": {
+     "r": 0.986,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    }
    }
   },
   "citroen-c3": {
@@ -8117,6 +11888,92 @@
      "hi": 660000,
      "n": 9,
      "km": 223000
+    }
+   },
+   "trims": {
+    "Feel": {
+     "r": 0.996,
+     "n": 9,
+     "from": 2020,
+     "to": 2021
+    },
+    "Selection": {
+     "r": 0.951,
+     "n": 2,
+     "from": 2020,
+     "to": 2021
+    },
+    "Feel S Edition": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    },
+    "Shine S Edition": {
+     "r": 1.039,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Feel Bold": {
+     "r": 0.995,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    },
+    "Live": {
+     "r": 1.052,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Feel Adventure": {
+     "r": 1.065,
+     "n": 3,
+     "from": 2020,
+     "to": 2020
+    },
+    "Shine": {
+     "r": 1.026,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    },
+    "Shine SX Edition": {
+     "r": 1.076,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Attraction": {
+     "r": 0.961,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "Exclusive": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "Collection": {
+     "r": 1.083,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Confort": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Comfort": {
+     "r": 1.015,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
     }
    }
   },
@@ -8324,6 +12181,110 @@
      "n": 16,
      "km": 228000
     }
+   },
+   "trims": {
+    "Sky Pack": {
+     "r": 0.992,
+     "n": 8,
+     "from": 2014,
+     "to": 2016
+    },
+    "Tekna Sky Pack": {
+     "r": 1.014,
+     "n": 4,
+     "from": 2012,
+     "to": 2015
+    },
+    "Tekna": {
+     "r": 0.994,
+     "n": 14,
+     "from": 2012,
+     "to": 2016
+    },
+    "Black Edition": {
+     "r": 1.0,
+     "n": 15,
+     "from": 2012,
+     "to": 2016
+    },
+    "Platinum Premium Pack": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2014,
+     "to": 2016
+    },
+    "Black Edition Premium Pack": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2014,
+     "to": 2016
+    },
+    "Visia": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2012,
+     "to": 2016
+    },
+    "Platinum": {
+     "r": 1.009,
+     "n": 6,
+     "from": 2012,
+     "to": 2014
+    },
+    "DIG-T Tekna": {
+     "r": 0.943,
+     "n": 4,
+     "from": 2015,
+     "to": 2016
+    },
+    "DIG-T Visia": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2015,
+     "to": 2016
+    },
+    "DIG-T Black Edition": {
+     "r": 1.006,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "DIG-T Black Edition Premium Pack": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "DIG-T Platinum Premium Pack": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "DIG-T Sky Pack": {
+     "r": 1.064,
+     "n": 5,
+     "from": 2015,
+     "to": 2016
+    },
+    "Tekna Premium Pack": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Tekna Sport Pack": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Tekna Pack": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2012
+    }
    }
   },
   "nissan-juke": {
@@ -8516,6 +12477,56 @@
      "n": 18,
      "km": 210000
     }
+   },
+   "trims": {
+    "Visia": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2013
+    },
+    "Tekna": {
+     "r": 0.997,
+     "n": 10,
+     "from": 2011,
+     "to": 2016
+    },
+    "Sport Pack": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2011,
+     "to": 2013
+    },
+    "Skypack": {
+     "r": 0.998,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Special Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Black Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Platinum": {
+     "r": 1.174,
+     "n": 3,
+     "from": 2011,
+     "to": 2013
+    },
+    "DIG-T Sport Pack": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    }
    }
   },
   "nissan-micra": {
@@ -8663,6 +12674,74 @@
      "n": 2,
      "km": 164000
     }
+   },
+   "trims": {
+    "Passion": {
+     "r": 0.935,
+     "n": 6,
+     "from": 2011,
+     "to": 2013
+    },
+    "Puzzle": {
+     "r": 0.987,
+     "n": 3,
+     "from": 2012,
+     "to": 2013
+    },
+    "Punch": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Platinum": {
+     "r": 1.111,
+     "n": 6,
+     "from": 2012,
+     "to": 2019
+    },
+    "Street": {
+     "r": 0.971,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "Desire": {
+     "r": 0.971,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "Match": {
+     "r": 1.023,
+     "n": 2,
+     "from": 2013,
+     "to": 2013
+    },
+    "Mood": {
+     "r": 0.835,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Tekna": {
+     "r": 1.062,
+     "n": 4,
+     "from": 2011,
+     "to": 2019
+    },
+    "Visia": {
+     "r": 0.954,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Platinum Premium": {
+     "r": 1.15,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    }
    }
   },
   "kia-ceed": {
@@ -8769,6 +12848,80 @@
      "hi": 520000,
      "n": 1
     }
+   },
+   "trims": {
+    "Comfort": {
+     "r": 0.891,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Comfort SW": {
+     "r": 0.937,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Concept Plus SW": {
+     "r": 1.005,
+     "n": 6,
+     "from": 2012,
+     "to": 2015
+    },
+    "Concept Plus": {
+     "r": 1.028,
+     "n": 7,
+     "from": 2012,
+     "to": 2015
+    },
+    "Concept": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2011,
+     "to": 2015
+    },
+    "Premium": {
+     "r": 1.095,
+     "n": 4,
+     "from": 2012,
+     "to": 2015
+    },
+    "Premium SW": {
+     "r": 1.044,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "Concept SW": {
+     "r": 0.98,
+     "n": 4,
+     "from": 2011,
+     "to": 2013
+    },
+    "Motion SW": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "Motion": {
+     "r": 0.902,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Cool": {
+     "r": 1.1,
+     "n": 2,
+     "from": 2011,
+     "to": 2012
+    },
+    "Cool SW": {
+     "r": 0.927,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    }
    }
   },
   "kia-stonic": {
@@ -8871,6 +13024,74 @@
      "n": 3,
      "km": 130000
     }
+   },
+   "trims": {
+    "Cool": {
+     "r": 0.998,
+     "n": 17,
+     "from": 2020,
+     "to": 2024
+    },
+    "Elegance Design": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2020,
+     "to": 2021
+    },
+    "Elegance Konfor": {
+     "r": 1.016,
+     "n": 5,
+     "from": 2020,
+     "to": 2021
+    },
+    "1.25 Cool": {
+     "r": 0.948,
+     "n": 5,
+     "from": 2020,
+     "to": 2021
+    },
+    "Cool Plus": {
+     "r": 0.926,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "Prestige Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "Business Plus": {
+     "r": 1.006,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "Elegance Plus": {
+     "r": 1.01,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "Elegance": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2021,
+     "to": 2024
+    },
+    "Business": {
+     "r": 1.025,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "Prestige": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    }
    }
   },
   "chery-tiggo7": {
@@ -8912,6 +13133,32 @@
      "n": 6,
      "km": 50000
     }
+   },
+   "trims": {
+    "Comfort": {
+     "r": 0.961,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "Excellent": {
+     "r": 1.007,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "Luxury": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2023,
+     "to": 2024
+    },
+    "Avantgarde": {
+     "r": 1.031,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    }
    }
   },
   "chery-tiggo8": {
@@ -8952,6 +13199,26 @@
      "hi": 1740000,
      "n": 4,
      "km": 59000
+    }
+   },
+   "trims": {
+    "Excellent": {
+     "r": 1.004,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "Luxury": {
+     "r": 0.991,
+     "n": 3,
+     "from": 2023,
+     "to": 2024
+    },
+    "Avantgarde": {
+     "r": 1.041,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -9108,6 +13375,92 @@
      "hi": 1520000,
      "n": 1
     }
+   },
+   "trims": {
+    "B5 Plus Black Edition": {
+     "r": 0.966,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "B5 Plus Dark": {
+     "r": 0.992,
+     "n": 4,
+     "from": 2024,
+     "to": 2025
+    },
+    "B4 Plus Dark": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "T8 Recharge Plus Bright": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2024,
+     "to": 2025
+    },
+    "T8 Recharge Plus Black Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "T8 Recharge Ultimate Bright": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "T8 Recharge Plus Dark": {
+     "r": 1.085,
+     "n": 4,
+     "from": 2023,
+     "to": 2025
+    },
+    "T8 Recharge Polestar Engineered": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "B5 Plus Bright": {
+     "r": 1.006,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "B4 Plus Bright": {
+     "r": 0.962,
+     "n": 3,
+     "from": 2021,
+     "to": 2023
+    },
+    "B4 Inscription": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2021,
+     "to": 2021
+    },
+    "T8 Recharge Inscription": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "T8 Inscription": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "T8 Recharge Polestar": {
+     "r": 1.579,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    }
    }
   },
   "hyundai-kona": {
@@ -9198,6 +13551,50 @@
      "hi": 1255000,
      "n": 6,
      "km": 138000
+    }
+   },
+   "trims": {
+    "Style": {
+     "r": 0.929,
+     "n": 5,
+     "from": 2018,
+     "to": 2023
+    },
+    "Hibrit Elite": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    },
+    "Hibrit Style": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    },
+    "Smart": {
+     "r": 1.028,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Elite Smart": {
+     "r": 0.994,
+     "n": 3,
+     "from": 2018,
+     "to": 2020
+    },
+    "Hibrit Smart": {
+     "r": 1.049,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
+    },
+    "Elite": {
+     "r": 1.031,
+     "n": 3,
+     "from": 2018,
+     "to": 2023
     }
    }
   },
@@ -9300,6 +13697,26 @@
      "hi": 550000,
      "n": 1
     }
+   },
+   "trims": {
+    "Exclusive": {
+     "r": 0.692,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "Touch": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "Joy": {
+     "r": 1.006,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    }
    }
   },
   "peugeot-rifter": {
@@ -9392,6 +13809,56 @@
      "hi": 1105000,
      "n": 12,
      "km": 170000
+    }
+   },
+   "trims": {
+    "Allure": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2019,
+     "to": 2025
+    },
+    "GT": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2021,
+     "to": 2025
+    },
+    "Active": {
+     "r": 0.99,
+     "n": 2,
+     "from": 2019,
+     "to": 2021
+    },
+    "Active Comfort": {
+     "r": 0.962,
+     "n": 4,
+     "from": 2019,
+     "to": 2021
+    },
+    "Active SkyPack": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Plus Allure": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "GT Line": {
+     "r": 1.052,
+     "n": 4,
+     "from": 2019,
+     "to": 2021
+    },
+    "Active Pro": {
+     "r": 0.984,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
     }
    }
   },
@@ -9559,6 +14026,98 @@
      "n": 5,
      "km": 270000
     }
+   },
+   "trims": {
+    "Feel": {
+     "r": 0.889,
+     "n": 10,
+     "from": 2023,
+     "to": 2025
+    },
+    "You": {
+     "r": 0.984,
+     "n": 3,
+     "from": 2025,
+     "to": 2025
+    },
+    "Feel Bold": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2023,
+     "to": 2025
+    },
+    "Max": {
+     "r": 1.069,
+     "n": 7,
+     "from": 2024,
+     "to": 2025
+    },
+    "Plus": {
+     "r": 0.972,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    },
+    "Shine Bold": {
+     "r": 1.054,
+     "n": 5,
+     "from": 2023,
+     "to": 2025
+    },
+    "Standart": {
+     "r": 0.978,
+     "n": 6,
+     "from": 2023,
+     "to": 2024
+    },
+    "Shine": {
+     "r": 1.053,
+     "n": 2,
+     "from": 2023,
+     "to": 2024
+    },
+    "Combi": {
+     "r": 0.805,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Combi SX": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "Selection": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "X": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2012
+    },
+    "Combi X": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Combi Silverline": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Multispace": {
+     "r": 1.224,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    }
    }
   },
   "dacia-jogger": {
@@ -9640,6 +14199,38 @@
      "hi": 1055000,
      "n": 7,
      "km": 85000
+    }
+   },
+   "trims": {
+    "Extreme": {
+     "r": 0.977,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Essential": {
+     "r": 0.999,
+     "n": 2,
+     "from": 2022,
+     "to": 2023
+    },
+    "Expression": {
+     "r": 1.025,
+     "n": 2,
+     "from": 2022,
+     "to": 2023
+    },
+    "ECO-G Extreme": {
+     "r": 0.975,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "ECO-G Expression": {
+     "r": 1.025,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
     }
    }
   },
@@ -9730,6 +14321,38 @@
      "lo": 1220000,
      "hi": 1499000,
      "n": 3
+    }
+   },
+   "trims": {
+    "Multidrive S": {
+     "r": 1.012,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Extra Multidrive S": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2010,
+     "to": 2011
+    },
+    "Passion X-Pack": {
+     "r": 0.882,
+     "n": 2,
+     "from": 2020,
+     "to": 2023
+    },
+    "Flame": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Passion X-Sport": {
+     "r": 1.035,
+     "n": 2,
+     "from": 2020,
+     "to": 2023
     }
    }
   },
@@ -9907,6 +14530,38 @@
      "hi": 835000,
      "n": 6
     }
+   },
+   "trims": {
+    "D-CVVT Style": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2016,
+     "to": 2017
+    },
+    "D-CVVT Jump": {
+     "r": 0.941,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "D-CVVT Elite": {
+     "r": 0.985,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "D-CVVT Star": {
+     "r": 1.027,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "D-CVVT 25.Yıl Özel Seri": {
+     "r": 1.003,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    }
    }
   },
   "skoda-scala": {
@@ -9981,6 +14636,26 @@
      "hi": 1385000,
      "n": 6,
      "km": 172000
+    }
+   },
+   "trims": {
+    "Elite": {
+     "r": 0.982,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Premium": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2020,
+     "to": 2024
+    },
+    "Monte Carlo": {
+     "r": 1.082,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -10058,6 +14733,26 @@
      "n": 5,
      "km": 90000
     }
+   },
+   "trims": {
+    "Elite": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2023,
+     "to": 2025
+    },
+    "Premium": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2023,
+     "to": 2025
+    },
+    "Monte Carlo": {
+     "r": 1.031,
+     "n": 2,
+     "from": 2024,
+     "to": 2025
+    }
    }
   },
   "vw-tcross": {
@@ -10120,6 +14815,26 @@
      "n": 4,
      "km": 62000
     }
+   },
+   "trims": {
+    "Life": {
+     "r": 0.965,
+     "n": 5,
+     "from": 2022,
+     "to": 2025
+    },
+    "Style": {
+     "r": 1.027,
+     "n": 4,
+     "from": 2022,
+     "to": 2025
+    },
+    "R-Line": {
+     "r": 1.05,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    }
    }
   },
   "vw-taigo": {
@@ -10181,6 +14896,32 @@
      "hi": 1933000,
      "n": 10,
      "km": 79000
+    }
+   },
+   "trims": {
+    "Life": {
+     "r": 0.881,
+     "n": 9,
+     "from": 2022,
+     "to": 2025
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2022,
+     "to": 2025
+    },
+    "R-Line": {
+     "r": 1.034,
+     "n": 7,
+     "from": 2022,
+     "to": 2023
+    },
+    "R Line": {
+     "r": 1.002,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -10283,6 +15024,38 @@
      "hi": 1475000,
      "n": 3
     }
+   },
+   "trims": {
+    "EcoTSI FR": {
+     "r": 1.03,
+     "n": 5,
+     "from": 2017,
+     "to": 2023
+    },
+    "EcoTSI Style": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2018
+    },
+    "EcoTSI Xcellence": {
+     "r": 1.006,
+     "n": 3,
+     "from": 2017,
+     "to": 2020
+    },
+    "Ecomotive Style": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "EcoTSI Xperience": {
+     "r": 0.97,
+     "n": 3,
+     "from": 2020,
+     "to": 2023
+    }
    }
   },
   "cupra-formentor": {
@@ -10371,6 +15144,44 @@
      "hi": 2095000,
      "n": 1,
      "km": 90000
+    }
+   },
+   "trims": {
+    "eHybrid Phev Impulse": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "e-TSI Mhev VZ Line": {
+     "r": 1.097,
+     "n": 3,
+     "from": 2025,
+     "to": 2025
+    },
+    "e-TSI Mhev Impulse": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2025,
+     "to": 2025
+    },
+    "eHybrid Phev VZ": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "e-TSI Mhev Supreme": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    },
+    "eHybrid Phev Supreme": {
+     "r": 1.034,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
     }
    }
   },
@@ -10515,6 +15326,26 @@
      "n": 8,
      "km": 159000
     }
+   },
+   "trims": {
+    "Enjoy": {
+     "r": 0.973,
+     "n": 11,
+     "from": 2012,
+     "to": 2016
+    },
+    "Business": {
+     "r": 0.997,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Cosmo": {
+     "r": 1.034,
+     "n": 9,
+     "from": 2012,
+     "to": 2016
+    }
    }
   },
   "opel-grandland": {
@@ -10586,6 +15417,104 @@
      "hi": 1315000,
      "n": 4,
      "km": 146000
+    }
+   },
+   "trims": {
+    "D Enjoy": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2018,
+     "to": 2020
+    },
+    "D Innovation": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Excellence": {
+     "r": 0.978,
+     "n": 2,
+     "from": 2018,
+     "to": 2020
+    },
+    "D Enjoy Skyline": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Edition Özel Seri": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Enjoy Explorer": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Edition Explorer": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Essentia Özel Seri": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Ultimate": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2018,
+     "to": 2020
+    },
+    "D Enjoy Özel Seri": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "D Enjoy Black Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "T Edition": {
+     "r": 0.986,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
+    },
+    "T Essentia": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
+    },
+    "T Elegance": {
+     "r": 1.031,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "T Enjoy": {
+     "r": 0.918,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "T Excellence": {
+     "r": 1.082,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
     }
    }
   },
@@ -10716,6 +15645,44 @@
      "hi": 1375000,
      "n": 8
     }
+   },
+   "trims": {
+    "i-VTEC Executive": {
+     "r": 1.016,
+     "n": 6,
+     "from": 2010,
+     "to": 2010
+    },
+    "i-VTEC Elegance": {
+     "r": 0.998,
+     "n": 2,
+     "from": 2010,
+     "to": 2010
+    },
+    "i-DTEC Elegance": {
+     "r": 0.961,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "i-DTEC Premium": {
+     "r": 0.992,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "i-DTEC Executive": {
+     "r": 1.008,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "i-DTEC Executive +": {
+     "r": 1.008,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    }
    }
   },
   "citroen-c5ac": {
@@ -10818,6 +15785,86 @@
      "hi": 1595000,
      "n": 4,
      "km": 122000
+    }
+   },
+   "trims": {
+    "Selection": {
+     "r": 0.941,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Feel": {
+     "r": 0.99,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Exclusive": {
+     "r": 0.997,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Selection Business": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Feel Bold": {
+     "r": 0.951,
+     "n": 5,
+     "from": 2020,
+     "to": 2023
+    },
+    "Live Business": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Live": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Feel S Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Feel Adventure": {
+     "r": 1.013,
+     "n": 2,
+     "from": 2020,
+     "to": 2020
+    },
+    "Shine": {
+     "r": 1.003,
+     "n": 6,
+     "from": 2020,
+     "to": 2023
+    },
+    "Shine Bold": {
+     "r": 1.032,
+     "n": 6,
+     "from": 2020,
+     "to": 2023
+    },
+    "Plus": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    },
+    "Max": {
+     "r": 1.129,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
     }
    }
   },
@@ -10973,6 +16020,44 @@
      "n": 2,
      "km": 241000
     }
+   },
+   "trims": {
+    "Allure": {
+     "r": 0.91,
+     "n": 2,
+     "from": 2023,
+     "to": 2025
+    },
+    "GT": {
+     "r": 1.012,
+     "n": 4,
+     "from": 2020,
+     "to": 2025
+    },
+    "Allure Selection": {
+     "r": 0.994,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "GT Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Active Dynamic": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Allure Dynamic": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    }
    }
   },
   "renault-austral": {
@@ -11047,6 +16132,32 @@
      "hi": 2270000,
      "n": 9,
      "km": 54000
+    }
+   },
+   "trims": {
+    "Techno": {
+     "r": 0.99,
+     "n": 10,
+     "from": 2023,
+     "to": 2026
+    },
+    "Techno Esprit Alpine": {
+     "r": 1.003,
+     "n": 10,
+     "from": 2023,
+     "to": 2025
+    },
+    "Esprit Alpine": {
+     "r": 1.002,
+     "n": 2,
+     "from": 2025,
+     "to": 2026
+    },
+    "Evolution": {
+     "r": 0.956,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -11216,6 +16327,110 @@
      "n": 1,
      "km": 251000
     }
+   },
+   "trims": {
+    "20i sDrive X Line": {
+     "r": 0.942,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "20i sDrive M Sport": {
+     "r": 0.959,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "xDrive30e M Sport": {
+     "r": 1.125,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "18i sDrive X Line": {
+     "r": 0.976,
+     "n": 2,
+     "from": 2016,
+     "to": 2022
+    },
+    "18i sDrive": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "18i sDrive M Sport": {
+     "r": 1.023,
+     "n": 2,
+     "from": 2016,
+     "to": 2022
+    },
+    "18i sDrive Joy": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "18i sDrive Sport Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "18i sDrive Prestige": {
+     "r": 1.037,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "16i sDrive X Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "16i sDrive Sport Line": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "16i sDrive": {
+     "r": 1.106,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "20d xDrive M Sport": {
+     "r": 0.969,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "20d xDrive": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "20d xDrive 2.0d xDrive": {
+     "r": 1.204,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "18i sDrive Ultimate Edition X-Line": {
+     "r": 0.969,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "18i sDrive Ultimate Edition M Sport": {
+     "r": 1.031,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    }
    }
   },
   "audi-q3": {
@@ -11342,6 +16557,20 @@
      "hi": 1465000,
      "n": 1,
      "km": 213000
+    }
+   },
+   "trims": {
+    "Advanced": {
+     "r": 0.996,
+     "n": 3,
+     "from": 2022,
+     "to": 2024
+    },
+    "S Line": {
+     "r": 1.004,
+     "n": 3,
+     "from": 2022,
+     "to": 2024
     }
    }
   },
@@ -11502,6 +16731,140 @@
      "n": 9,
      "km": 161000
     }
+   },
+   "trims": {
+    "1.33 Terra Sporty": {
+     "r": 0.947,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "1.33 Fun": {
+     "r": 0.959,
+     "n": 6,
+     "from": 2012,
+     "to": 2016
+    },
+    "1.33 Style": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2012,
+     "to": 2016
+    },
+    "1.33 Cool": {
+     "r": 1.071,
+     "n": 4,
+     "from": 2012,
+     "to": 2012
+    },
+    "Standart": {
+     "r": 0.959,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Special": {
+     "r": 1.041,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Spirit": {
+     "r": 0.943,
+     "n": 3,
+     "from": 2012,
+     "to": 2016
+    },
+    "Cool": {
+     "r": 1.045,
+     "n": 5,
+     "from": 2012,
+     "to": 2017
+    },
+    "Life": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2015,
+     "to": 2016
+    },
+    "1.33 Fun Special": {
+     "r": 1.001,
+     "n": 4,
+     "from": 2015,
+     "to": 2017
+    },
+    "1.33 Style Skypack": {
+     "r": 0.995,
+     "n": 4,
+     "from": 2015,
+     "to": 2017
+    },
+    "1.33 Style X-Trend Skypack": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "1.33 Fun Skypack": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "1.33 Fun Special Skypack": {
+     "r": 1.028,
+     "n": 4,
+     "from": 2015,
+     "to": 2016
+    },
+    "X-Trend": {
+     "r": 0.989,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Spirit X-Trend": {
+     "r": 1.174,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "1.33 Style Red": {
+     "r": 0.899,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Style X-Trend": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Fun Special": {
+     "r": 0.974,
+     "n": 3,
+     "from": 2017,
+     "to": 2017
+    },
+    "Style": {
+     "r": 1.034,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "1.33 Style Red Skypack": {
+     "r": 0.99,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "1.33 Cool Skypack": {
+     "r": 1.007,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    }
    }
   },
   "honda-jazz": {
@@ -11593,6 +16956,32 @@
      "hi": 920000,
      "n": 7,
      "km": 167000
+    }
+   },
+   "trims": {
+    "Joy": {
+     "r": 0.977,
+     "n": 11,
+     "from": 2010,
+     "to": 2012
+    },
+    "Fun": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2010,
+     "to": 2012
+    },
+    "Premium": {
+     "r": 0.963,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Elegance": {
+     "r": 1.016,
+     "n": 2,
+     "from": 2016,
+     "to": 2016
     }
    }
   },
@@ -11800,6 +17189,80 @@
      "n": 6,
      "km": 203000
     }
+   },
+   "trims": {
+    "Chrome Edition": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2013,
+     "to": 2015
+    },
+    "Trend&Fun": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2013,
+     "to": 2016
+    },
+    "Cup": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2013,
+     "to": 2015
+    },
+    "Life": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2015
+    },
+    "Lounge": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "R Line": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2013,
+     "to": 2016
+    },
+    "White Night": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2015
+    },
+    "Sport&Style": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2013,
+     "to": 2016
+    },
+    "Trendline": {
+     "r": 0.937,
+     "n": 6,
+     "from": 2016,
+     "to": 2016
+    },
+    "Highline": {
+     "r": 1.051,
+     "n": 6,
+     "from": 2016,
+     "to": 2016
+    },
+    "Comfortline": {
+     "r": 0.993,
+     "n": 6,
+     "from": 2016,
+     "to": 2016
+    },
+    "R-Line": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    }
    }
   },
   "hyundai-elantra": {
@@ -11981,6 +17444,56 @@
      "hi": 1035000,
      "n": 10,
      "km": 244000
+    }
+   },
+   "trims": {
+    "D-CVVT Tune": {
+     "r": 0.946,
+     "n": 6,
+     "from": 2012,
+     "to": 2013
+    },
+    "D-CVVT Style": {
+     "r": 0.994,
+     "n": 3,
+     "from": 2012,
+     "to": 2013
+    },
+    "D-CVVT Prime Plus": {
+     "r": 1.036,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "D-CVVT Mode Plus": {
+     "r": 1.024,
+     "n": 11,
+     "from": 2011,
+     "to": 2013
+    },
+    "D-CVVT Mode": {
+     "r": 0.96,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "D-CVVT Prime": {
+     "r": 1.028,
+     "n": 3,
+     "from": 2011,
+     "to": 2013
+    },
+    "D-CVVT Style Design Pack": {
+     "r": 0.933,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "GLS": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2011,
+     "to": 2013
     }
    }
   },
@@ -12187,6 +17700,44 @@
      "hi": 745000,
      "n": 1
     }
+   },
+   "trims": {
+    "Trend X": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2013,
+     "to": 2015
+    },
+    "Titanium": {
+     "r": 1.009,
+     "n": 10,
+     "from": 2013,
+     "to": 2020
+    },
+    "Selective": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2013,
+     "to": 2015
+    },
+    "Style": {
+     "r": 0.946,
+     "n": 3,
+     "from": 2018,
+     "to": 2020
+    },
+    "Vignale": {
+     "r": 0.994,
+     "n": 2,
+     "from": 2018,
+     "to": 2020
+    },
+    "ST Line": {
+     "r": 1.033,
+     "n": 2,
+     "from": 2018,
+     "to": 2020
+    }
    }
   },
   "peugeot-308": {
@@ -12379,6 +17930,122 @@
      "n": 21,
      "km": 216000
     }
+   },
+   "trims": {
+    "Sportium": {
+     "r": 0.909,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Comfort Pack": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2010,
+     "to": 2011
+    },
+    "Comfort": {
+     "r": 1.036,
+     "n": 7,
+     "from": 2010,
+     "to": 2011
+    },
+    "Access": {
+     "r": 1.066,
+     "n": 3,
+     "from": 2011,
+     "to": 2016
+    },
+    "Premium Plus": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "Envy": {
+     "r": 1.035,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Feeline Plus": {
+     "r": 0.94,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Active": {
+     "r": 0.917,
+     "n": 11,
+     "from": 2011,
+     "to": 2017
+    },
+    "Confort Pack": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2010,
+     "to": 2011
+    },
+    "Premium": {
+     "r": 0.966,
+     "n": 2,
+     "from": 2010,
+     "to": 2010
+    },
+    "Millesim": {
+     "r": 1.046,
+     "n": 5,
+     "from": 2010,
+     "to": 2010
+    },
+    "Allure": {
+     "r": 1.204,
+     "n": 4,
+     "from": 2016,
+     "to": 2017
+    },
+    "GT Line": {
+     "r": 1.083,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "e-HDi Active": {
+     "r": 0.897,
+     "n": 2,
+     "from": 2016,
+     "to": 2016
+    },
+    "e-HDi Classic Edition Plus": {
+     "r": 1.015,
+     "n": 2,
+     "from": 2016,
+     "to": 2016
+    },
+    "e-HDi Classic Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "e-HDi Allure": {
+     "r": 1.103,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Style": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Classic Edition": {
+     "r": 0.931,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    }
    }
   },
   "opel-insignia": {
@@ -12555,6 +18222,134 @@
      "hi": 1250000,
      "n": 18,
      "km": 245000
+    }
+   },
+   "trims": {
+    "T Sports Tourer Enjoy": {
+     "r": 0.921,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "T Grand Sport Excellence": {
+     "r": 1.016,
+     "n": 2,
+     "from": 2017,
+     "to": 2020
+    },
+    "T Grand Sport Enjoy": {
+     "r": 1.024,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Cosmo": {
+     "r": 0.91,
+     "n": 2,
+     "from": 2011,
+     "to": 2017
+    },
+    "Grand Sport T Enjoy": {
+     "r": 0.984,
+     "n": 5,
+     "from": 2017,
+     "to": 2020
+    },
+    "Grand Sport T Design": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2017,
+     "to": 2020
+    },
+    "Elite": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Grand Sport T Exclusive": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2017,
+     "to": 2020
+    },
+    "Design": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Grand Sport T Elite": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Sports Tourer Excellence": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Edition Elegance": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Sport": {
+     "r": 1.037,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Grand Sport T Excellence": {
+     "r": 1.102,
+     "n": 3,
+     "from": 2017,
+     "to": 2020
+    },
+    "T Edition": {
+     "r": 0.922,
+     "n": 5,
+     "from": 2012,
+     "to": 2012
+    },
+    "T Edition Elegance": {
+     "r": 1.011,
+     "n": 10,
+     "from": 2011,
+     "to": 2012
+    },
+    "T Cosmo": {
+     "r": 0.994,
+     "n": 7,
+     "from": 2011,
+     "to": 2012
+    },
+    "T Sports Tourer Edition": {
+     "r": 1.146,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "T Sports Tourer Cosmo": {
+     "r": 1.349,
+     "n": 2,
+     "from": 2011,
+     "to": 2012
+    },
+    "Edition": {
+     "r": 0.943,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "T Grand Sport Edition": {
+     "r": 0.969,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
     }
    }
   },
@@ -12754,6 +18549,56 @@
      "n": 8,
      "km": 238000
     }
+   },
+   "trims": {
+    "EcoTSI FR": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2016,
+     "to": 2018
+    },
+    "EcoTSI Euroleague Edition": {
+     "r": 1.005,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "EcoTSI Xcellence": {
+     "r": 0.955,
+     "n": 3,
+     "from": 2017,
+     "to": 2018
+    },
+    "FR": {
+     "r": 0.963,
+     "n": 2,
+     "from": 2017,
+     "to": 2018
+    },
+    "Xcellence": {
+     "r": 1.096,
+     "n": 2,
+     "from": 2017,
+     "to": 2018
+    },
+    "EcoTSI Ecomotive Style": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2018,
+     "to": 2018
+    },
+    "Style": {
+     "r": 0.988,
+     "n": 2,
+     "from": 2018,
+     "to": 2018
+    },
+    "ST Style": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    }
    }
   },
   "audi-a4": {
@@ -12925,6 +18770,80 @@
      "hi": 1400000,
      "n": 6,
      "km": 259000
+    }
+   },
+   "trims": {
+    "Dynamic": {
+     "r": 0.951,
+     "n": 4,
+     "from": 2016,
+     "to": 2017
+    },
+    "Design": {
+     "r": 0.981,
+     "n": 4,
+     "from": 2016,
+     "to": 2017
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2012,
+     "to": 2017
+    },
+    "Advanced": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Design Edition": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "S Line": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2016,
+     "to": 2017
+    },
+    "Sport": {
+     "r": 1.044,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "Quattro Dynamic": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Advance": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Ambiente": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2016,
+     "to": 2017
+    },
+    "Quattro Design": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "Quattro Sport": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
     }
    }
   },
@@ -13103,6 +19022,200 @@
      "hi": 1050000,
      "n": 5,
      "km": 214000
+    }
+   },
+   "trims": {
+    "Joy": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "Advantage": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "MayFest Edition": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2015,
+     "to": 2020
+    },
+    "Premium Line": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "Premium Plus": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "Pure": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2015,
+     "to": 2020
+    },
+    "Sport Line": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "Sport Line M Plus": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2015,
+     "to": 2020
+    },
+    "Türkiye Paketi": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2015,
+     "to": 2020
+    },
+    "Urban Line": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "Urban Plus": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2015,
+     "to": 2020
+    },
+    "Joy Plus": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2015,
+     "to": 2020
+    },
+    "Standart": {
+     "r": 1.032,
+     "n": 3,
+     "from": 2015,
+     "to": 2016
+    },
+    "Sport Plus": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "One Edition": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2015,
+     "to": 2020
+    },
+    "ED Joy Plus": {
+     "r": 1.071,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "ED EfficientDynamics": {
+     "r": 1.071,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "M Sport": {
+     "r": 1.076,
+     "n": 8,
+     "from": 2015,
+     "to": 2020
+    },
+    "M Plus": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2015,
+     "to": 2020
+    },
+    "Exclusive": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Sport Line Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Joy Edition": {
+     "r": 1.05,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Comfort": {
+     "r": 1.05,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Premium": {
+     "r": 1.05,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Technology": {
+     "r": 1.05,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "First Edition Sport Line": {
+     "r": 0.976,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "First Edition M Sport": {
+     "r": 1.011,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "First Edition Luxury Line": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "Heritage": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "Luxury Line": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "Edition Sport": {
+     "r": 0.987,
+     "n": 4,
+     "from": 2019,
+     "to": 2020
+    },
+    "One Edition M": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
     }
    }
   },
@@ -13302,6 +19415,128 @@
      "n": 16,
      "km": 287000
     }
+   },
+   "trims": {
+    "BlueEfficiency": {
+     "r": 0.955,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Start": {
+     "r": 1.045,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "CGI Elegance": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "CGI BlueEfficiency Avantgarde": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    },
+    "CGI AMG": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2010,
+     "to": 2013
+    },
+    "CGI BlueEfficiency Dynamic": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "CGI BlueEfficiency Elegance": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "CGI Premium AMG": {
+     "r": 1.048,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "CGI Premium": {
+     "r": 1.074,
+     "n": 3,
+     "from": 2011,
+     "to": 2013
+    },
+    "Edition 1 AMG": {
+     "r": 0.992,
+     "n": 3,
+     "from": 2023,
+     "to": 2023
+    },
+    "Edition 1 Exclusive": {
+     "r": 1.004,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    },
+    "Standart": {
+     "r": 0.952,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "AMG": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2013,
+     "to": 2023
+    },
+    "Exclusive": {
+     "r": 0.984,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    },
+    "Elite": {
+     "r": 0.924,
+     "n": 4,
+     "from": 2013,
+     "to": 2013
+    },
+    "AMG Premium": {
+     "r": 1.02,
+     "n": 2,
+     "from": 2010,
+     "to": 2013
+    },
+    "Premium": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2010,
+     "to": 2013
+    },
+    "CGI 250 CGI": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "Avantgarde": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    },
+    "CGI BlueEfficiency Prime": {
+     "r": 0.918,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    }
    }
   },
   "citroen-c4": {
@@ -13431,6 +19666,68 @@
      "hi": 680000,
      "n": 12,
      "km": 240000
+    }
+   },
+   "trims": {
+    "e-HDi Confort Plus": {
+     "r": 0.99,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "e-HDi Confort": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2011,
+     "to": 2014
+    },
+    "e-HDi Exclusive": {
+     "r": 1.298,
+     "n": 5,
+     "from": 2011,
+     "to": 2014
+    },
+    "SX": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2010,
+     "to": 2011
+    },
+    "Confort Plus": {
+     "r": 0.951,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Attraction": {
+     "r": 0.971,
+     "n": 2,
+     "from": 2011,
+     "to": 2014
+    },
+    "SX PK": {
+     "r": 1.011,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "VTRPK": {
+     "r": 1.043,
+     "n": 4,
+     "from": 2010,
+     "to": 2011
+    },
+    "Confort": {
+     "r": 1.069,
+     "n": 3,
+     "from": 2011,
+     "to": 2014
+    },
+    "Easy": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
     }
    }
   },
@@ -13585,6 +19882,98 @@
      "n": 7,
      "km": 242000
     }
+   },
+   "trims": {
+    "1.25 CVVT Comfort": {
+     "r": 0.936,
+     "n": 3,
+     "from": 2017,
+     "to": 2017
+    },
+    "1.25 CVVT Concept": {
+     "r": 1.064,
+     "n": 3,
+     "from": 2017,
+     "to": 2017
+    },
+    "CVVT Concept": {
+     "r": 1.032,
+     "n": 6,
+     "from": 2015,
+     "to": 2017
+    },
+    "CVVT Comfort": {
+     "r": 0.97,
+     "n": 6,
+     "from": 2015,
+     "to": 2017
+    },
+    "Comfort": {
+     "r": 0.974,
+     "n": 3,
+     "from": 2015,
+     "to": 2017
+    },
+    "Concept Plus": {
+     "r": 1.025,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "Concept": {
+     "r": 1.043,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "Natty": {
+     "r": 1.026,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "EX Comfort": {
+     "r": 0.929,
+     "n": 5,
+     "from": 2011,
+     "to": 2011
+    },
+    "GSL Trend": {
+     "r": 1.053,
+     "n": 4,
+     "from": 2011,
+     "to": 2011
+    },
+    "EX Trend": {
+     "r": 1.084,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Trend": {
+     "r": 0.999,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "EX Advance": {
+     "r": 1.085,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Cool": {
+     "r": 0.972,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Elegance Tekno": {
+     "r": 1.028,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    }
    }
   },
   "mg-zs": {
@@ -13645,6 +20034,26 @@
      "hi": 1050000,
      "n": 1
     }
+   },
+   "trims": {
+    "Comfort": {
+     "r": 0.984,
+     "n": 4,
+     "from": 2023,
+     "to": 2024
+    },
+    "Luxury Plus": {
+     "r": 1.053,
+     "n": 2,
+     "from": 2023,
+     "to": 2024
+    },
+    "Luxury": {
+     "r": 1.032,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    }
    }
   },
   "tesla-model-y": {
@@ -13701,6 +20110,20 @@
      "lo": 1980000,
      "hi": 1980000,
      "n": 1
+    }
+   },
+   "trims": {
+    "Standart": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2023,
+     "to": 2026
+    },
+    "(Legacy)": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
     }
    }
   },
@@ -13788,6 +20211,56 @@
      "n": 4,
      "km": 150000
     }
+   },
+   "trims": {
+    "T2 Plus Bright": {
+     "r": 0.996,
+     "n": 3,
+     "from": 2022,
+     "to": 2024
+    },
+    "T2 Plus Dark": {
+     "r": 0.993,
+     "n": 2,
+     "from": 2023,
+     "to": 2024
+    },
+    "T3 Inscription": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2021,
+     "to": 2022
+    },
+    "Pro": {
+     "r": 0.986,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "Ultimate": {
+     "r": 1.014,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "T3 Momentum": {
+     "r": 0.899,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "T5 Recharge R-Design": {
+     "r": 0.978,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "T5 Recharge R-Design Expression": {
+     "r": 1.022,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    }
    }
   },
   "mazda-3": {
@@ -13849,6 +20322,80 @@
      "hi": 860000,
      "n": 14,
      "km": 210000
+    }
+   },
+   "trims": {
+    "Impressive": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2010,
+     "to": 2012
+    },
+    "Touring": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2010,
+     "to": 2011
+    },
+    "D Touring": {
+     "r": 0.971,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "90. Yıl": {
+     "r": 1.258,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Comfort": {
+     "r": 0.875,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "D Impressive": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "D Comfort": {
+     "r": 1.047,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Mirai": {
+     "r": 1.012,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "e-G Motion": {
+     "r": 0.913,
+     "n": 3,
+     "from": 2015,
+     "to": 2015
+    },
+    "e-G Reflex": {
+     "r": 1.069,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "e-G Power Sense": {
+     "r": 1.037,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "e-G Power": {
+     "r": 1.103,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
     }
    }
   },
@@ -13996,6 +20543,74 @@
      "lo": 275000,
      "hi": 615000,
      "n": 14
+    }
+   },
+   "trims": {
+    "Pop": {
+     "r": 0.973,
+     "n": 16,
+     "from": 2013,
+     "to": 2023
+    },
+    "Active": {
+     "r": 0.949,
+     "n": 2,
+     "from": 2013,
+     "to": 2017
+    },
+    "Safeline": {
+     "r": 1.023,
+     "n": 14,
+     "from": 2013,
+     "to": 2023
+    },
+    "Emotion": {
+     "r": 1.077,
+     "n": 10,
+     "from": 2013,
+     "to": 2017
+    },
+    "Premio": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2013,
+     "to": 2023
+    },
+    "100. Yıl Özel Seri": {
+     "r": 1.033,
+     "n": 4,
+     "from": 2023,
+     "to": 2023
+    },
+    "Eko Pop": {
+     "r": 0.89,
+     "n": 5,
+     "from": 2021,
+     "to": 2023
+    },
+    "Eko Safeline": {
+     "r": 1.036,
+     "n": 6,
+     "from": 2021,
+     "to": 2023
+    },
+    "Eko Premio": {
+     "r": 1.033,
+     "n": 6,
+     "from": 2021,
+     "to": 2023
+    },
+    "Dynamic": {
+     "r": 0.934,
+     "n": 4,
+     "from": 2013,
+     "to": 2013
+    },
+    "Trekking": {
+     "r": 1.14,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
     }
    }
   },
@@ -14155,6 +20770,68 @@
      "n": 15,
      "km": 221000
     }
+   },
+   "trims": {
+    "Trend": {
+     "r": 0.836,
+     "n": 9,
+     "from": 2016,
+     "to": 2023
+    },
+    "Delux": {
+     "r": 0.953,
+     "n": 14,
+     "from": 2016,
+     "to": 2023
+    },
+    "Journey Titanium Plus": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2016,
+     "to": 2023
+    },
+    "Journey Trend": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2016,
+     "to": 2023
+    },
+    "Journey Titanium": {
+     "r": 1.002,
+     "n": 6,
+     "from": 2016,
+     "to": 2023
+    },
+    "Titanium": {
+     "r": 1.045,
+     "n": 14,
+     "from": 2016,
+     "to": 2023
+    },
+    "Titanium Plus": {
+     "r": 1.148,
+     "n": 16,
+     "from": 2016,
+     "to": 2023
+    },
+    "Colorline": {
+     "r": 0.956,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    },
+    "Deluxe": {
+     "r": 0.805,
+     "n": 4,
+     "from": 2016,
+     "to": 2023
+    },
+    "Active": {
+     "r": 1.014,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    }
    }
   },
   "ford-connect": {
@@ -14303,6 +20980,44 @@
      "n": 15,
      "km": 283000
     }
+   },
+   "trims": {
+    "Deluxe": {
+     "r": 1.0,
+     "n": 14,
+     "from": 2010,
+     "to": 2013
+    },
+    "GLX": {
+     "r": 0.978,
+     "n": 18,
+     "from": 2010,
+     "to": 2013
+    },
+    "Standart": {
+     "r": 0.977,
+     "n": 13,
+     "from": 2010,
+     "to": 2013
+    },
+    "Blackline": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2012,
+     "to": 2013
+    },
+    "Trend": {
+     "r": 0.977,
+     "n": 7,
+     "from": 2010,
+     "to": 2012
+    },
+    "Silver": {
+     "r": 1.235,
+     "n": 11,
+     "from": 2010,
+     "to": 2013
+    }
    }
   },
   "dacia-lodgy": {
@@ -14388,6 +21103,26 @@
      "hi": 445000,
      "n": 2,
      "km": 310000
+    }
+   },
+   "trims": {
+    "Laureate": {
+     "r": 0.999,
+     "n": 4,
+     "from": 2017,
+     "to": 2018
+    },
+    "Stepway": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2017,
+     "to": 2018
+    },
+    "Stepway Style": {
+     "r": 1.179,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
     }
    }
   },
@@ -14532,6 +21267,44 @@
      "hi": 610000,
      "n": 2
     }
+   },
+   "trims": {
+    "1.0L Feel": {
+     "r": 0.979,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "1.0L Live": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2020,
+     "to": 2022
+    },
+    "1.0L Cool": {
+     "r": 1.013,
+     "n": 2,
+     "from": 2020,
+     "to": 2022
+    },
+    "Live": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Hiper": {
+     "r": 0.923,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "EX Hiper": {
+     "r": 1.077,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    }
    }
   },
   "skoda-karoq": {
@@ -14621,6 +21394,44 @@
      "hi": 1670000,
      "n": 7,
      "km": 160000
+    }
+   },
+   "trims": {
+    "Ambition": {
+     "r": 0.963,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "Style": {
+     "r": 1.019,
+     "n": 2,
+     "from": 2018,
+     "to": 2020
+    },
+    "Prestige": {
+     "r": 1.006,
+     "n": 3,
+     "from": 2020,
+     "to": 2024
+    },
+    "Premium": {
+     "r": 0.963,
+     "n": 3,
+     "from": 2020,
+     "to": 2024
+    },
+    "Elite": {
+     "r": 0.994,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "Sportline": {
+     "r": 1.096,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
     }
    }
   },
@@ -14724,6 +21535,38 @@
      "lo": 1200000,
      "hi": 1265000,
      "n": 3
+    }
+   },
+   "trims": {
+    "EcoTSI Xcellence": {
+     "r": 0.984,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
+    },
+    "EcoTSI FR": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2021,
+     "to": 2024
+    },
+    "EcoTSI Style Plus": {
+     "r": 1.027,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
+    },
+    "EcoTSI Style": {
+     "r": 0.97,
+     "n": 6,
+     "from": 2021,
+     "to": 2024
+    },
+    "EcoTSI Xperience": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2022,
+     "to": 2024
     }
    }
   },
@@ -14883,6 +21726,56 @@
      "hi": 1080000,
      "n": 2
     }
+   },
+   "trims": {
+    "Design": {
+     "r": 0.996,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "Sky": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
+    },
+    "Black": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2015
+    },
+    "Platinum Premium": {
+     "r": 1.065,
+     "n": 4,
+     "from": 2014,
+     "to": 2015
+    },
+    "DIG-T Platinum": {
+     "r": 0.96,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    },
+    "DIG-T Skypack": {
+     "r": 0.983,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "DIG-T Platinum Premium": {
+     "r": 1.009,
+     "n": 4,
+     "from": 2024,
+     "to": 2024
+    },
+    "Platinum": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    }
    }
   },
   "renault-kadjar": {
@@ -14998,6 +21891,32 @@
      "n": 8,
      "km": 171000
     }
+   },
+   "trims": {
+    "Touch": {
+     "r": 0.968,
+     "n": 4,
+     "from": 2016,
+     "to": 2017
+    },
+    "Touch Roof": {
+     "r": 0.983,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Icon": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2016,
+     "to": 2017
+    },
+    "Black Edition": {
+     "r": 1.137,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    }
    }
   },
   "chevrolet-cruze": {
@@ -15072,6 +21991,104 @@
      "hi": 595000,
      "n": 21,
      "km": 230000
+    }
+   },
+   "trims": {
+    "T Sport": {
+     "r": 0.8,
+     "n": 3,
+     "from": 2012,
+     "to": 2013
+    },
+    "T Sport Plus": {
+     "r": 0.993,
+     "n": 2,
+     "from": 2012,
+     "to": 2013
+    },
+    "T LT": {
+     "r": 0.995,
+     "n": 2,
+     "from": 2012,
+     "to": 2013
+    },
+    "WTCC Edition": {
+     "r": 0.943,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "LT Plus": {
+     "r": 0.997,
+     "n": 5,
+     "from": 2011,
+     "to": 2013
+    },
+    "Design Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "WTCC Edition Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "Standart": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "LT": {
+     "r": 0.997,
+     "n": 6,
+     "from": 2011,
+     "to": 2013
+    },
+    "Sport": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2012,
+     "to": 2013
+    },
+    "Sport Plus": {
+     "r": 1.003,
+     "n": 5,
+     "from": 2012,
+     "to": 2013
+    },
+    "D LT": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "D LTZ": {
+     "r": 1.325,
+     "n": 1,
+     "from": 2012,
+     "to": 2012
+    },
+    "LS": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2010,
+     "to": 2011
+    },
+    "LS Plus": {
+     "r": 1.019,
+     "n": 6,
+     "from": 2010,
+     "to": 2011
+    },
+    "T LTZ": {
+     "r": 1.015,
+     "n": 3,
+     "from": 2013,
+     "to": 2013
     }
    }
   },
@@ -15178,6 +22195,50 @@
      "n": 3,
      "km": 210000
     }
+   },
+   "trims": {
+    "LS": {
+     "r": 0.875,
+     "n": 9,
+     "from": 2011,
+     "to": 2013
+    },
+    "SE": {
+     "r": 1.0,
+     "n": 12,
+     "from": 2011,
+     "to": 2012
+    },
+    "LT": {
+     "r": 1.0,
+     "n": 20,
+     "from": 2011,
+     "to": 2013
+    },
+    "LTZ": {
+     "r": 1.154,
+     "n": 13,
+     "from": 2011,
+     "to": 2013
+    },
+    "D LS": {
+     "r": 1.009,
+     "n": 4,
+     "from": 2012,
+     "to": 2013
+    },
+    "D LTZ": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2013
+    },
+    "D LT": {
+     "r": 1.019,
+     "n": 4,
+     "from": 2012,
+     "to": 2013
+    }
    }
   },
   "hyundai-getz": {
@@ -15248,6 +22309,44 @@
      "hi": 620000,
      "n": 17,
      "km": 192000
+    }
+   },
+   "trims": {
+    "DOHC Start": {
+     "r": 1.0,
+     "n": 8,
+     "from": 2010,
+     "to": 2011
+    },
+    "DOHC HY KLM": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2010,
+     "to": 2011
+    },
+    "DOHC 1.4 AB AC": {
+     "r": 0.974,
+     "n": 7,
+     "from": 2010,
+     "to": 2011
+    },
+    "VGT Start": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "Comfort Plus": {
+     "r": 0.944,
+     "n": 1,
+     "from": 2010,
+     "to": 2010
+    },
+    "VGT": {
+     "r": 1.056,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
     }
    }
   },
@@ -15358,6 +22457,68 @@
      "hi": 750000,
      "n": 6
     }
+   },
+   "trims": {
+    "Concept Plus": {
+     "r": 0.97,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "Concept": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Concept Techno": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "Comfort": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2016,
+     "to": 2017
+    },
+    "GSL Cool": {
+     "r": 0.946,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "GSL Comfort": {
+     "r": 0.969,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "EX Comfort": {
+     "r": 1.036,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    },
+    "GSL Koup": {
+     "r": 0.996,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "GSL Concept": {
+     "r": 1.035,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "LX Basic": {
+     "r": 0.93,
+     "n": 2,
+     "from": 2010,
+     "to": 2010
+    }
    }
   },
   "mitsubishi-lancer": {
@@ -15399,6 +22560,20 @@
      "lo": 570000,
      "hi": 800000,
      "n": 3
+    }
+   },
+   "trims": {
+    "Invite": {
+     "r": 0.969,
+     "n": 4,
+     "from": 2011,
+     "to": 2011
+    },
+    "Inform": {
+     "r": 1.061,
+     "n": 3,
+     "from": 2011,
+     "to": 2011
     }
    }
   },
@@ -15502,6 +22677,32 @@
      "lo": 505000,
      "hi": 625000,
      "n": 2
+    }
+   },
+   "trims": {
+    "GL": {
+     "r": 0.927,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "GLX": {
+     "r": 1.073,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Hibrit GL Techno": {
+     "r": 0.954,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "Hibrit GLX Premium": {
+     "r": 1.046,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
     }
    }
   },
@@ -15635,6 +22836,38 @@
      "n": 6,
      "km": 145000
     }
+   },
+   "trims": {
+    "GL Plus": {
+     "r": 0.997,
+     "n": 4,
+     "from": 2017,
+     "to": 2018
+    },
+    "GLX": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2017,
+     "to": 2018
+    },
+    "Hibrit GL Elegance": {
+     "r": 0.968,
+     "n": 3,
+     "from": 2021,
+     "to": 2025
+    },
+    "Hibrit GLX Premium": {
+     "r": 1.032,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    },
+    "BoosterJet GL": {
+     "r": 1.046,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    }
    }
   },
   "mazda-cx5": {
@@ -15653,7 +22886,8 @@
      "hi": 1215000,
      "n": 1
     }
-   }
+   },
+   "trims": {}
   },
   "skoda-rapid": {
    "url": "https://otokarar.net/model/skoda/rapid",
@@ -15767,6 +23001,86 @@
      "hi": 850000,
      "n": 3
     }
+   },
+   "trims": {
+    "Spaceback Ambition": {
+     "r": 0.896,
+     "n": 3,
+     "from": 2014,
+     "to": 2015
+    },
+    "Spaceback Elegance": {
+     "r": 1.01,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "GreenTec Spaceback Ambition": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2015,
+     "to": 2016
+    },
+    "Elegance": {
+     "r": 1.036,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "GreenTec Style": {
+     "r": 0.935,
+     "n": 8,
+     "from": 2015,
+     "to": 2016
+    },
+    "GreenTec Spaceback Style": {
+     "r": 1.058,
+     "n": 7,
+     "from": 2015,
+     "to": 2016
+    },
+    "GreenTec Ambition": {
+     "r": 1.011,
+     "n": 2,
+     "from": 2015,
+     "to": 2016
+    },
+    "CR TDI Ambition": {
+     "r": 0.974,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "CR TDI Spaceback Ambition": {
+     "r": 0.947,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "CR TDI Elegance": {
+     "r": 1.026,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "CR TDI Spaceback Elegance": {
+     "r": 1.002,
+     "n": 2,
+     "from": 2014,
+     "to": 2015
+    },
+    "GreenTec Spaceback Monte Carlo": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Style": {
+     "r": 0.964,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    }
    }
   },
   "seat-toledo": {
@@ -15805,6 +23119,20 @@
      "hi": 970000,
      "n": 8,
      "km": 156000
+    }
+   },
+   "trims": {
+    "Style": {
+     "r": 0.959,
+     "n": 9,
+     "from": 2013,
+     "to": 2016
+    },
+    "Reference": {
+     "r": 1.104,
+     "n": 3,
+     "from": 2013,
+     "to": 2013
     }
    }
   },
@@ -15916,6 +23244,38 @@
      "n": 6,
      "km": 300000
     }
+   },
+   "trims": {
+    "Laureate": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "MCV Black Line": {
+     "r": 1.167,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    },
+    "Van Ambiance": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2011
+    },
+    "Ambiance": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "MCV Ambiance": {
+     "r": 1.58,
+     "n": 2,
+     "from": 2010,
+     "to": 2011
+    }
    }
   },
   "fiat-albea": {
@@ -15947,6 +23307,20 @@
      "n": 1,
      "km": 269000
     }
+   },
+   "trims": {
+    "Sole 1.3 Multijet Premio Plus": {
+     "r": 0.99,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "Sole 1.3 Multijet Premio": {
+     "r": 1.01,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    }
    }
   },
   "renault-laguna": {
@@ -15959,7 +23333,8 @@
      "hi": 680000,
      "n": 1
     }
-   }
+   },
+   "trims": {}
   },
   "toyota-avensis": {
    "url": "https://otokarar.net/model/toyota/avensis",
@@ -16009,6 +23384,32 @@
      "lo": 680000,
      "hi": 840000,
      "n": 3
+    }
+   },
+   "trims": {
+    "Elegant": {
+     "r": 0.977,
+     "n": 6,
+     "from": 2011,
+     "to": 2013
+    },
+    "Elegant Extra": {
+     "r": 1.0,
+     "n": 13,
+     "from": 2011,
+     "to": 2015
+    },
+    "Advance": {
+     "r": 0.832,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Premium": {
+     "r": 1.123,
+     "n": 2,
+     "from": 2015,
+     "to": 2015
     }
    }
   },
@@ -16078,6 +23479,20 @@
      "lo": 1070000,
      "hi": 1070000,
      "n": 1
+    }
+   },
+   "trims": {
+    "Executive": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2022,
+     "to": 2023
+    },
+    "Executive Plus": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2022,
+     "to": 2023
     }
    }
   },
@@ -16169,6 +23584,32 @@
      "hi": 700000,
      "n": 8,
      "km": 325000
+    }
+   },
+   "trims": {
+    "Titanium": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2010,
+     "to": 2015
+    },
+    "Trend": {
+     "r": 0.994,
+     "n": 8,
+     "from": 2010,
+     "to": 2012
+    },
+    "Selective": {
+     "r": 1.054,
+     "n": 7,
+     "from": 2010,
+     "to": 2012
+    },
+    "Style": {
+     "r": 0.948,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
     }
    }
   },
@@ -16357,6 +23798,44 @@
      "n": 3,
      "km": 290000
     }
+   },
+   "trims": {
+    "4x4 XLT": {
+     "r": 0.76,
+     "n": 2,
+     "from": 2020,
+     "to": 2025
+    },
+    "4x2 XLT": {
+     "r": 0.971,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "4x4 Wildtrak": {
+     "r": 1.014,
+     "n": 4,
+     "from": 2020,
+     "to": 2025
+    },
+    "4x4 Wildtrak X": {
+     "r": 1.048,
+     "n": 2,
+     "from": 2024,
+     "to": 2025
+    },
+    "Wildtrak": {
+     "r": 0.815,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    },
+    "Platinum": {
+     "r": 1.185,
+     "n": 1,
+     "from": 2024,
+     "to": 2024
+    }
    }
   },
   "toyota-hilux": {
@@ -16521,6 +24000,56 @@
      "n": 2,
      "km": 348000
     }
+   },
+   "trims": {
+    "Active 2.4 4x2": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "Adventure 2.4 4x4": {
+     "r": 0.996,
+     "n": 2,
+     "from": 2017,
+     "to": 2023
+    },
+    "Adventure 2.4 4x2": {
+     "r": 0.972,
+     "n": 4,
+     "from": 2017,
+     "to": 2023
+    },
+    "Hi-Cruiser 2.4 4x4": {
+     "r": 1.008,
+     "n": 3,
+     "from": 2017,
+     "to": 2023
+    },
+    "Comfort 2.5 4x2": {
+     "r": 0.999,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Adventure 2.5 4x2": {
+     "r": 1.001,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Invincible 2.4 4x4": {
+     "r": 1.185,
+     "n": 2,
+     "from": 2022,
+     "to": 2023
+    },
+    "4x4": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    }
    }
   },
   "toyota-yaris-cross": {
@@ -16562,6 +24091,32 @@
      "hi": 1949000,
      "n": 4
     }
+   },
+   "trims": {
+    "Dream": {
+     "r": 0.997,
+     "n": 4,
+     "from": 2023,
+     "to": 2025
+    },
+    "Dream X-Pack": {
+     "r": 0.967,
+     "n": 5,
+     "from": 2022,
+     "to": 2025
+    },
+    "Flame X-Pack": {
+     "r": 1.032,
+     "n": 7,
+     "from": 2022,
+     "to": 2025
+    },
+    "Passion X-Pack": {
+     "r": 0.994,
+     "n": 2,
+     "from": 2023,
+     "to": 2024
+    }
    }
   },
   "kia-niro": {
@@ -16580,7 +24135,8 @@
      "hi": 1150000,
      "n": 1
     }
-   }
+   },
+   "trims": {}
   },
   "mercedes-cla": {
    "url": "https://otokarar.net/model/mercedes-benz/cla",
@@ -16735,6 +24291,68 @@
      "n": 5,
      "km": 196000
     }
+   },
+   "trims": {
+    "180 d Style": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2016
+    },
+    "180 d Urban": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2014,
+     "to": 2016
+    },
+    "180 d AMG": {
+     "r": 1.001,
+     "n": 3,
+     "from": 2014,
+     "to": 2016
+    },
+    "200 Urban": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "200 Style": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "200 AMG": {
+     "r": 1.018,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "AMG": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2015,
+     "to": 2015
+    },
+    "45 S Shooting Brake Final Edition": {
+     "r": 0.994,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "45 S Final Edition": {
+     "r": 1.006,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "180 d Comfort": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    }
    }
   },
   "bmw-x3": {
@@ -16874,6 +24492,86 @@
      "n": 2,
      "km": 268000
     }
+   },
+   "trims": {
+    "20d xDrive 2.0d xDrive": {
+     "r": 0.849,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "20d xDrive Exclusive": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "20d xDrive Comfort": {
+     "r": 1.168,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "20i sDrive X Line": {
+     "r": 0.994,
+     "n": 2,
+     "from": 2016,
+     "to": 2018
+    },
+    "20i sDrive": {
+     "r": 0.969,
+     "n": 2,
+     "from": 2016,
+     "to": 2018
+    },
+    "20i sDrive First Edition X": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "20i sDrive First Edition Luxury": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2018,
+     "to": 2018
+    },
+    "20i sDrive M Sport": {
+     "r": 1.022,
+     "n": 2,
+     "from": 2016,
+     "to": 2018
+    },
+    "20i sDrive Exclusive": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "20i sDrive Prestige": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "20i sDrive M Plus": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "20 X-Line": {
+     "r": 0.973,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    },
+    "20 M Sport": {
+     "r": 1.027,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    }
    }
   },
   "peugeot-508": {
@@ -16997,6 +24695,68 @@
      "n": 19,
      "km": 265000
     }
+   },
+   "trims": {
+    "e-HDi Allure": {
+     "r": 1.01,
+     "n": 2,
+     "from": 2011,
+     "to": 2012
+    },
+    "e-HDi Access": {
+     "r": 0.905,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "e-HDi Active": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "Active": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    },
+    "Allure": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2022
+    },
+    "Prime": {
+     "r": 0.999,
+     "n": 3,
+     "from": 2020,
+     "to": 2022
+    },
+    "GT Selection": {
+     "r": 1.032,
+     "n": 2,
+     "from": 2020,
+     "to": 2022
+    },
+    "Allure Dynamic": {
+     "r": 1.001,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "GT Line": {
+     "r": 1.111,
+     "n": 3,
+     "from": 2020,
+     "to": 2020
+    },
+    "GT": {
+     "r": 1.033,
+     "n": 3,
+     "from": 2020,
+     "to": 2022
+    }
    }
   },
   "peugeot-408": {
@@ -17061,6 +24821,20 @@
      "hi": 1845000,
      "n": 4,
      "km": 65000
+    }
+   },
+   "trims": {
+    "Allure": {
+     "r": 0.961,
+     "n": 14,
+     "from": 2023,
+     "to": 2026
+    },
+    "GT": {
+     "r": 1.075,
+     "n": 12,
+     "from": 2023,
+     "to": 2026
     }
    }
   },
@@ -17143,6 +24917,32 @@
      "hi": 1350000,
      "n": 4
     }
+   },
+   "trims": {
+    "T Essential": {
+     "r": 0.994,
+     "n": 6,
+     "from": 2021,
+     "to": 2023
+    },
+    "T Edition": {
+     "r": 1.0,
+     "n": 10,
+     "from": 2020,
+     "to": 2023
+    },
+    "T Elegance": {
+     "r": 1.032,
+     "n": 5,
+     "from": 2021,
+     "to": 2023
+    },
+    "T Ultimate": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2020,
+     "to": 2021
+    }
    }
   },
   "togg-t10f": {
@@ -17199,6 +24999,32 @@
      "lo": 1900000,
      "hi": 1900000,
      "n": 2
+    }
+   },
+   "trims": {
+    "V1 Standart Menzil": {
+     "r": 0.777,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "V1 Uzun Menzil": {
+     "r": 0.929,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
+    },
+    "V2 Uzun Menzil": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2025,
+     "to": 2025
+    },
+    "V2 4More": {
+     "r": 1.219,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
     }
    }
   },
@@ -17364,6 +25190,62 @@
      "n": 2,
      "km": 308000
     }
+   },
+   "trims": {
+    "Bi-TDI Highline": {
+     "r": 0.997,
+     "n": 4,
+     "from": 2014,
+     "to": 2016
+    },
+    "Bi-TDI Canyon": {
+     "r": 0.986,
+     "n": 2,
+     "from": 2014,
+     "to": 2016
+    },
+    "Bi-TDI Exclusive": {
+     "r": 1.005,
+     "n": 1,
+     "from": 2016,
+     "to": 2016
+    },
+    "Life": {
+     "r": 0.982,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Style": {
+     "r": 0.983,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Style Plus": {
+     "r": 1.017,
+     "n": 2,
+     "from": 2023,
+     "to": 2023
+    },
+    "Panamericana": {
+     "r": 0.989,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Aventura": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2017,
+     "to": 2023
+    },
+    "Highline": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2017,
+     "to": 2017
+    }
    }
   },
   "nissan-navara": {
@@ -17460,6 +25342,32 @@
      "hi": 1355000,
      "n": 3,
      "km": 347000
+    }
+   },
+   "trims": {
+    "4x2 SE": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2011,
+     "to": 2012
+    },
+    "4X4 LE": {
+     "r": 1.077,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "4x4": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2017,
+     "to": 2017
+    },
+    "4X4 SE": {
+     "r": 1.32,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
     }
    }
   },
@@ -17577,6 +25485,86 @@
      "n": 28,
      "km": 295000
     }
+   },
+   "trims": {
+    "Extreme Edition": {
+     "r": 1.05,
+     "n": 8,
+     "from": 2011,
+     "to": 2012
+    },
+    "Business": {
+     "r": 1.0,
+     "n": 12,
+     "from": 2010,
+     "to": 2013
+    },
+    "Extreme": {
+     "r": 0.992,
+     "n": 20,
+     "from": 2010,
+     "to": 2012
+    },
+    "Privilege": {
+     "r": 1.0,
+     "n": 19,
+     "from": 2010,
+     "to": 2013
+    },
+    "Touch": {
+     "r": 1.0,
+     "n": 9,
+     "from": 2012,
+     "to": 2013
+    },
+    "Authentique": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2010,
+     "to": 2012
+    },
+    "Dynamique": {
+     "r": 1.0,
+     "n": 15,
+     "from": 2010,
+     "to": 2012
+    },
+    "Bold Edition": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2011,
+     "to": 2012
+    },
+    "Joy": {
+     "r": 0.946,
+     "n": 10,
+     "from": 2012,
+     "to": 2013
+    },
+    "Icon": {
+     "r": 1.093,
+     "n": 9,
+     "from": 2012,
+     "to": 2013
+    },
+    "Elegance": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2012,
+     "to": 2012
+    },
+    "Touch Plus": {
+     "r": 1.008,
+     "n": 7,
+     "from": 2013,
+     "to": 2013
+    },
+    "Expression": {
+     "r": 0.97,
+     "n": 2,
+     "from": 2010,
+     "to": 2010
+    }
    }
   },
   "opel-zafira": {
@@ -17618,6 +25606,20 @@
      "lo": 550000,
      "hi": 550000,
      "n": 1
+    }
+   },
+   "trims": {
+    "D Edition Plus XL": {
+     "r": 0.912,
+     "n": 1,
+     "from": 2025,
+     "to": 2025
+    },
+    "D Ultimate XL": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2025,
+     "to": 2025
     }
    }
   },
@@ -17696,6 +25698,20 @@
      "n": 3,
      "km": 258000
     }
+   },
+   "trims": {
+    "Trend": {
+     "r": 0.952,
+     "n": 7,
+     "from": 2013,
+     "to": 2017
+    },
+    "Titanium": {
+     "r": 1.065,
+     "n": 3,
+     "from": 2013,
+     "to": 2017
+    }
    }
   },
   "vw-scirocco": {
@@ -17758,6 +25774,20 @@
      "n": 1,
      "km": 245000
     }
+   },
+   "trims": {
+    "Sportline": {
+     "r": 0.956,
+     "n": 3,
+     "from": 2011,
+     "to": 2013
+    },
+    "GTS": {
+     "r": 1.044,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
+    }
    }
   },
   "vw-arteon": {
@@ -17805,6 +25835,20 @@
      "hi": 2050000,
      "n": 5,
      "km": 200000
+    }
+   },
+   "trims": {
+    "Elegance": {
+     "r": 0.996,
+     "n": 2,
+     "from": 2017,
+     "to": 2018
+    },
+    "R Line": {
+     "r": 1.004,
+     "n": 4,
+     "from": 2017,
+     "to": 2019
     }
    }
   },
@@ -17856,6 +25900,44 @@
      "hi": 1000000,
      "n": 15,
      "km": 195000
+    }
+   },
+   "trims": {
+    "Attraction": {
+     "r": 0.976,
+     "n": 10,
+     "from": 2011,
+     "to": 2014
+    },
+    "Admired": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2014
+    },
+    "Dynamic": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2014
+    },
+    "Sport": {
+     "r": 1.0,
+     "n": 7,
+     "from": 2011,
+     "to": 2014
+    },
+    "Ambition": {
+     "r": 0.905,
+     "n": 7,
+     "from": 2011,
+     "to": 2014
+    },
+    "S Line": {
+     "r": 1.019,
+     "n": 1,
+     "from": 2013,
+     "to": 2013
     }
    }
   },
@@ -17981,6 +26063,26 @@
      "n": 4,
      "km": 134000
     }
+   },
+   "trims": {
+    "Sport": {
+     "r": 1.0,
+     "n": 11,
+     "from": 2017,
+     "to": 2020
+    },
+    "Dynamic": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2017,
+     "to": 2020
+    },
+    "Design": {
+     "r": 1.001,
+     "n": 11,
+     "from": 2017,
+     "to": 2020
+    }
    }
   },
   "audi-q5": {
@@ -18101,6 +26203,32 @@
      "hi": 1700000,
      "n": 2,
      "km": 242000
+    }
+   },
+   "trims": {
+    "Quattro S Line": {
+     "r": 0.955,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Quattro Advanced": {
+     "r": 1.045,
+     "n": 1,
+     "from": 2023,
+     "to": 2023
+    },
+    "Quattro Design": {
+     "r": 0.925,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
+    },
+    "Quattro Sport": {
+     "r": 1.075,
+     "n": 1,
+     "from": 2019,
+     "to": 2019
     }
    }
   },
@@ -18230,6 +26358,50 @@
      "hi": 1699000,
      "n": 5,
      "km": 174000
+    }
+   },
+   "trims": {
+    "200 Urban": {
+     "r": 0.998,
+     "n": 2,
+     "from": 2014,
+     "to": 2016
+    },
+    "200 AMG": {
+     "r": 1.004,
+     "n": 3,
+     "from": 2014,
+     "to": 2020
+    },
+    "AMG": {
+     "r": 1.0,
+     "n": 5,
+     "from": 2015,
+     "to": 2016
+    },
+    "200 Progressive": {
+     "r": 0.977,
+     "n": 1,
+     "from": 2020,
+     "to": 2020
+    },
+    "180 CDI AMG": {
+     "r": 0.905,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "180 CDI Urban": {
+     "r": 1.095,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
+    },
+    "200 Edition": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2014,
+     "to": 2014
     }
    }
   },
@@ -18370,6 +26542,20 @@
      "n": 5,
      "km": 176000
     }
+   },
+   "trims": {
+    "250 AMG": {
+     "r": 0.885,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "250 Exclusive": {
+     "r": 1.115,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    }
    }
   },
   "hyundai-ix35": {
@@ -18438,6 +26624,32 @@
      "hi": 895000,
      "n": 2
     }
+   },
+   "trims": {
+    "Elite": {
+     "r": 1.029,
+     "n": 4,
+     "from": 2013,
+     "to": 2015
+    },
+    "Style": {
+     "r": 0.986,
+     "n": 4,
+     "from": 2012,
+     "to": 2015
+    },
+    "Design": {
+     "r": 1.045,
+     "n": 1,
+     "from": 2015,
+     "to": 2015
+    },
+    "Style Plus": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2012,
+     "to": 2013
+    }
    }
   },
   "hyundai-santafe": {
@@ -18493,6 +26705,14 @@
      "lo": 1220000,
      "hi": 1220000,
      "n": 1
+    }
+   },
+   "trims": {
+    "HEV Progressive": {
+     "r": 1.0,
+     "n": 4,
+     "from": 2022,
+     "to": 2024
     }
    }
   },
@@ -18590,6 +26810,14 @@
      "n": 2,
      "km": 282000
     }
+   },
+   "trims": {
+    "Hibrit Prestige Smart": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2024,
+     "to": 2024
+    }
    }
   },
   "nissan-note": {
@@ -18625,6 +26853,26 @@
      "lo": 500000,
      "hi": 625000,
      "n": 5
+    }
+   },
+   "trims": {
+    "Tekna": {
+     "r": 1.033,
+     "n": 9,
+     "from": 2010,
+     "to": 2013
+    },
+    "Visia": {
+     "r": 0.972,
+     "n": 3,
+     "from": 2010,
+     "to": 2013
+    },
+    "Tekna Pack": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2010,
+     "to": 2013
     }
    }
   },
@@ -18779,6 +27027,62 @@
      "n": 4,
      "km": 212000
     }
+   },
+   "trims": {
+    "Longitude": {
+     "r": 0.993,
+     "n": 7,
+     "from": 2015,
+     "to": 2017
+    },
+    "Limited": {
+     "r": 1.0,
+     "n": 12,
+     "from": 2015,
+     "to": 2017
+    },
+    "Night Eagle": {
+     "r": 1.01,
+     "n": 1,
+     "from": 2017,
+     "to": 2017
+    },
+    "T Limited": {
+     "r": 0.976,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "T Longitude": {
+     "r": 0.993,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "T Limited Sport": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "T S Limited": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "T Longitude Sport": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    },
+    "T 80. Yıl": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2022,
+     "to": 2022
+    }
    }
   },
   "mini-cooper": {
@@ -18916,6 +27220,68 @@
      "lo": 522000,
      "hi": 920000,
      "n": 4
+    }
+   },
+   "trims": {
+    "Pepper": {
+     "r": 0.95,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "D Pepper": {
+     "r": 0.977,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "D Türkiye Paketi": {
+     "r": 0.977,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "Türkiye Paketi": {
+     "r": 1.019,
+     "n": 2,
+     "from": 2015,
+     "to": 2017
+    },
+    "D Chili": {
+     "r": 1.023,
+     "n": 4,
+     "from": 2015,
+     "to": 2017
+    },
+    "Chili": {
+     "r": 1.01,
+     "n": 4,
+     "from": 2015,
+     "to": 2017
+    },
+    "Classic": {
+     "r": 0.939,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
+    },
+    "Signature": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2021,
+     "to": 2021
+    },
+    "Iconic": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2021,
+     "to": 2021
+    },
+    "Pure": {
+     "r": 1.0,
+     "n": 1,
+     "from": 2021,
+     "to": 2021
     }
    }
   },
@@ -19059,7 +27425,58 @@
      "hi": 950000,
      "n": 1
     }
+   },
+   "trims": {
+    "D Premium": {
+     "r": 1.0,
+     "n": 6,
+     "from": 2011,
+     "to": 2015
+    },
+    "D R-Design": {
+     "r": 1.0,
+     "n": 2,
+     "from": 2013,
+     "to": 2015
+    },
+    "D": {
+     "r": 1.0,
+     "n": 3,
+     "from": 2013,
+     "to": 2015
+    },
+    "D Advance": {
+     "r": 1.013,
+     "n": 4,
+     "from": 2011,
+     "to": 2015
+    },
+    "Premium": {
+     "r": 0.942,
+     "n": 3,
+     "from": 2011,
+     "to": 2015
+    },
+    "Advance": {
+     "r": 1.03,
+     "n": 3,
+     "from": 2011,
+     "to": 2015
+    },
+    "Standart": {
+     "r": 0.786,
+     "n": 1,
+     "from": 2011,
+     "to": 2011
+    },
+    "R-Design": {
+     "r": 1.119,
+     "n": 2,
+     "from": 2011,
+     "to": 2011
+    }
    }
   }
- }
+ },
+ "trimsAsOf": "2026-12-11"
 }

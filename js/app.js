@@ -210,7 +210,7 @@
         <div class="field"><label>Motor / Şanzıman</label>
           <select data-k="eng">${gen ? gen.engines.map((e, j) => !engOk(e, s) ? "" : `<option value="${j}" ${j == s.eng ? "selected" : ""}>${e.name}</option>`).join("") : ""}</select></div>
         <div class="field"><label>Donanım paketi</label>
-          <select data-k="trim"><option value="">Bilinmiyor (ortalama)</option>${car ? trimsFor(car, +s.year).map(t => `<option value="${t.name}" ${t.name === s.trim ? "selected" : ""}>${t.name} ${["(giriş)", "(orta)", "(üst)", "(en üst)"][t.level]}</option>`).join("") : ""}</select></div>
+          <select data-k="trim"><option value="">Bilinmiyor (ortalama)</option>${car ? trimsFor(car, +s.year).map(t => `<option value="${t.name}" ${t.name === s.trim ? "selected" : ""}>${t.name} (${t.mult >= 1 ? "+" : ""}${Math.round((t.mult - 1) * 100)}%)</option>`).join("") : ""}</select></div>
         <div class="field"><label>İlan / teklif fiyatı (₺)</label>
           <input data-k="ask" type="number" min="0" step="10000" placeholder="ör. 950000" value="${s.ask}">
           <div class="hint">Girerseniz "bu fiyata alınır mı?" analizi yapılır.</div></div>
@@ -302,7 +302,7 @@
         <div class="card-body">
           <h3 class="card-title">${car.brand} ${car.model}</h3>
           <div class="card-sub">${eng.name} · ${eng.fuel} · ${eng.trans} · ${car.body} (${car.segment})</div>
-          ${r.trim ? `<div class="trim-l">🎛️ <b>${r.trim.name}</b> paketi${r.trim.mult !== 1 ? ` (fiyata ${r.trim.mult > 1 ? "+" : ""}${Math.round((r.trim.mult - 1) * 100)}%)` : ""}: ${r.trim.feats}</div>` : ""}
+          ${r.trim ? `<div class="trim-l">🎛️ <b>${r.trim.name}</b> paketi${r.trim.mult !== 1 ? ` (fiyata ${r.trim.mult > 1 ? "+" : ""}${Math.round((r.trim.mult - 1) * 100)}%${r.trim.market ? ", ilan verisinden" : ", tahmini"})` : ""}${r.trim.feats ? ": " + r.trim.feats : ""}</div>` : ""}
           <div class="prices">
             <div class="price"><div class="lbl">Ort. ikinci el</div><div class="val">${tl(val.fair)}</div><div class="rng">${tl(val.low)} – ${tl(val.high)}</div>
               <div class="rng src-l">${val.src && val.src.type === "market" ? `📊 Piyasa: ${val.src.n} versiyon ilan medyanı${val.src.km ? ` · ortanca ${num(val.src.km)} km` : ""}` : "📐 Model tahmini (piyasa verisiyle düzeltildi)"}</div></div>
@@ -571,7 +571,7 @@
   async function loadMarket(remote) {
     const urls = remote ? [RAW + "data/market.json?t=" + Date.now(), "data/market.json?t=" + Date.now()] : ["data/market.json"];
     for (const u of urls) {
-      try { const r = await fetch(u, { cache: "no-store" }); if (r.ok) { const j = await r.json(); if (j.models) { MARKET = j; buildCalibration(); return j; } } } catch {}
+      try { const r = await fetch(u, { cache: "no-store" }); if (r.ok) { const j = await r.json(); if (j.models) { MARKET = j; window.MARKET_DATA = j; buildCalibration(); return j; } } } catch {}
     }
     buildCalibration(); return null;
   }
@@ -982,8 +982,8 @@
           <p class="hint">Tıklayınca o seçenek karşılaştırmaya eklenir.</p></section>` : ""}
 
         ${marketEngines(c, x.y)}
-        <section class="trims"><h3>🎛️ ${x.y} model donanım paketleri</h3><table class="own-t">${trimsFor(c, x.y).map(t => `<tr><td><b>${t.name}</b><br><small>${["Giriş", "Orta", "Üst", "En üst"][t.level]} · ${tl(v.fair * t.mult)}</small></td><td>${t.feats}</td></tr>`).join("")}</table>
-          <p class="hint">Fiyat tahmini paket bilinmediğinde ortalamadır; ilandaki paketi bilerek karşılaştırma bölümünde seçebilirsiniz.</p></section>
+        <section class="trims"><h3>🎛️ ${x.y} model donanım paketleri</h3><table class="own-t">${trimsFor(c, x.y).map(t => `<tr><td><b>${t.name}</b><br><small>${["Giriş", "Orta", "Üst", "En üst"][t.level]} · ${t.mult >= 1 ? "+" : ""}${Math.round((t.mult - 1) * 100)}% · ${tl(v.fair * t.mult)}</small></td><td>${t.feats || "—"}</td></tr>`).join("")}</table>
+          <p class="hint">${trimsFor(c, x.y)[0]?.market ? "Paket fiyat farkları ilan verisinden (OtoKarar, aynı motor/şanzımanlı versiyonların fiyat medyanına göre) hesaplandı." : "Bu model için paket bazlı ilan verisi yok; farklar tahminidir."} Paket bilinmediğinde ortalama fiyat kullanılır.</p></section>
         <section><h3>🚗 Bu modelin kasaları</h3><ul class="gens">${gens}</ul></section>
         ${c.wikiDesc ? `<section><h3>📖 Hakkında</h3><p class="hint">${c.wikiDesc}</p></section>` : ""}
 

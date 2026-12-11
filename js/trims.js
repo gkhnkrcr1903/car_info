@@ -46,8 +46,24 @@ const TRIM_KB = [
   { re: /.*/, from: 2006, to: 2026, list: [["Giriş paketi", 0, "Temel donanım"], ["Orta paket", 1, "Ekran, alüminyum jant, park sensörü"], ["Üst paket", 2, "Otomatik klima, geri görüş kamerası, LED far"]] },
 ];
 const TRIM_MULT = [0.95, 1, 1.05, 1.1];
-function trimsFor(car, year) {
+function kbTrims(car, year) {
   const key = `${car.brand} ${car.model}`;
-  const k = TRIM_KB.find(t => t.re.test(key) && year >= t.from && year <= t.to) || TRIM_KB[TRIM_KB.length - 1];
-  return k.list.map(([name, level, feats]) => ({ name, level, feats, mult: TRIM_MULT[level] }));
+  return TRIM_KB.find(t => t.re.test(key) && year >= t.from && year <= t.to) || TRIM_KB[TRIM_KB.length - 1];
+}
+// Piyasa verisi (ilan fiyatları) varsa paket listesi ve fiyat farkları oradan, donanım açıklamaları bilgi tabanından gelir.
+function trimsFor(car, year) {
+  const kb = kbTrims(car, year);
+  const feat = (n) => { const l = n.toLowerCase(); const h = kb.list.filter(([nm]) => nm.toLowerCase().split(/\s*\/\s*/).some(x => l === x.toLowerCase() || l.startsWith(x.toLowerCase() + " "))); return h.length ? h[0][2] : ""; };
+  const mt = window.MARKET_DATA && window.MARKET_DATA.models[car.id] && window.MARKET_DATA.models[car.id].trims;
+  if (mt) {
+    const list = Object.entries(mt).filter(([, v]) => v.n >= 2 && year >= v.from - 1 && year <= v.to + 1).sort((a, b) => b[1].n - a[1].n).slice(0, 10).sort((a, b) => a[1].r - b[1].r);
+    if (list.length >= 2) {
+      return list.map(([name, v], i) => {
+        const mult = Math.min(1.2, Math.max(0.85, v.r));
+        const level = mult < 0.975 ? 0 : mult <= 1.025 ? 1 : mult <= 1.07 ? 2 : 3;
+        return { name, level, mult, feats: feat(name), market: true, n: v.n };
+      });
+    }
+  }
+  return kb.list.map(([name, level, feats]) => ({ name, level, feats, mult: TRIM_MULT[level], market: false }));
 }
