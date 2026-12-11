@@ -3,7 +3,7 @@
 Sıfır ve ikinci el fiyat tahmini, teknik özellikler, satılabilirlik ve **"bu fiyata alınır mı?"** analizi sunan statik web uygulaması. Aynı anda **3 araca kadar** karşılaştırma yapılabilir.
 
 ## Özellikler
-- Marka → model → model yılı → motor/şanzıman seçimi
+- Kasa tipi ve yakıt tipi filtresi + marka → model → model yılı (2006+) → motor/şanzıman seçimi (25+ marka, 80+ model)
 - Ortalama ikinci el değeri (yaş, km ve motora göre) + adil fiyat aralığı
 - Sıfır liste fiyatı (halen satılıyorsa) veya güncel nesil muadili
 - İlan fiyatı girilince fırsat / makul / pahalı değerlendirmesi ve pazarlık önerisi

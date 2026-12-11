@@ -8,16 +8,22 @@
   const num = (n) => new Intl.NumberFormat("tr-TR").format(n);
   const brands = [...new Set(CARS.map(c => c.brand))].sort((a, b) => a.localeCompare(b, "tr"));
   const carById = (id) => CARS.find(c => c.id === id);
+  const fuelCat = (f) => /Elektrik/.test(f) ? "Elektrik" : /Hibrit/.test(f) ? "Hibrit" : /LPG/.test(f) ? "LPG" : f;
+  const FUELS = ["Benzin", "Dizel", "LPG", "Hibrit", "Elektrik"];
+  const BODIES = [...new Set(CARS.map(c => c.body))].sort((a, b) => a.localeCompare(b, "tr"));
+  const engOk = (e, s) => !s.fuel || fuelCat(e.fuel) === s.fuel;
+  const genOk = (g, s) => g.engines.some(e => engOk(e, s));
+  const carOk = (c, s) => (!s.body || c.body === s.body) && c.gens.some(g => genOk(g, s));
 
   let slots = [
-    { carId: "fiat-egea", year: 2021, eng: 2, ask: "", km: "" },
-    { carId: "toyota-corolla", year: 2021, eng: 1, ask: "", km: "" },
+    { carId: "fiat-egea", year: 2021, eng: 2, ask: "", km: "", body: "", fuel: "" },
+    { carId: "toyota-corolla", year: 2021, eng: 1, ask: "", km: "", body: "", fuel: "" },
   ];
 
   // ---------- Hesaplamalar ----------
-  const yearsOf = (car) => {
+  const yearsOf = (car, filt) => {
     const ys = [];
-    car.gens.forEach(g => { for (let y = g.from; y <= g.to; y++) ys.push(y); });
+    car.gens.forEach(g => { if (filt && !genOk(g, filt)) return; for (let y = Math.max(g.from, 2006); y <= g.to; y++) ys.push(y); });
     return [...new Set(ys)].sort((a, b) => b - a);
   };
   const genOf = (car, year) => car.gens.find(g => year >= g.from && year <= g.to);
@@ -74,22 +80,30 @@
     const box = $("#slots");
     box.innerHTML = "";
     slots.forEach((s, i) => {
-      const car = carById(s.carId);
-      const years = car ? yearsOf(car) : [];
+      let car = carById(s.carId);
+      if (car && !carOk(car, s)) { car = CARS.find(c => carOk(c, s)) || null; s.carId = car ? car.id : ""; s.eng = 0; }
+      const years = car ? yearsOf(car, s) : [];
       if (car && !years.includes(+s.year)) s.year = years[0];
       const gen = car && genOf(car, +s.year);
-      if (gen && !gen.engines[s.eng]) s.eng = 0;
+      if (gen && (!gen.engines[s.eng] || !engOk(gen.engines[s.eng], s))) s.eng = Math.max(0, gen.engines.findIndex(e => engOk(e, s)));
       const brand = car ? car.brand : "";
+      const okBrands = brands.filter(b => CARS.some(c => c.brand === b && carOk(c, s)));
       const el = document.createElement("div");
       el.className = "slot";
       el.style.setProperty("--c", COLORS[i]);
       el.innerHTML = `
         <h3>Araç ${i + 1} ${slots.length > 1 ? `<button class="rm" title="Kaldır">✕</button>` : ""}</h3>
         <div class="row2">
+          <div class="field"><label>Kasa tipi</label>
+            <select data-k="body"><option value="">Tümü</option>${BODIES.map(b => `<option ${b === s.body ? "selected" : ""}>${b}</option>`).join("")}</select></div>
+          <div class="field"><label>Yakıt tipi</label>
+            <select data-k="fuel"><option value="">Tümü</option>${FUELS.map(f => `<option ${f === s.fuel ? "selected" : ""}>${f}</option>`).join("")}</select></div>
+        </div>
+        <div class="row2">
           <div class="field"><label>Marka</label>
-            <select data-k="brand"><option value="">Seçin</option>${brands.map(b => `<option ${b === brand ? "selected" : ""}>${b}</option>`).join("")}</select></div>
+            <select data-k="brand"><option value="">Seçin</option>${okBrands.map(b => `<option ${b === brand ? "selected" : ""}>${b}</option>`).join("")}</select></div>
           <div class="field"><label>Model</label>
-            <select data-k="carId"><option value="">Seçin</option>${CARS.filter(c => c.brand === brand).map(c => `<option value="${c.id}" ${c.id === s.carId ? "selected" : ""}>${c.model}</option>`).join("")}</select></div>
+            <select data-k="carId"><option value="">Seçin</option>${CARS.filter(c => c.brand === brand && carOk(c, s)).map(c => `<option value="${c.id}" ${c.id === s.carId ? "selected" : ""}>${c.model}</option>`).join("")}</select></div>
         </div>
         <div class="row2">
           <div class="field"><label>Model yılı</label>
@@ -98,7 +112,7 @@
             <input data-k="km" type="number" min="0" step="1000" placeholder="ör. 60000" value="${s.km}"></div>
         </div>
         <div class="field"><label>Motor / Şanzıman</label>
-          <select data-k="eng">${gen ? gen.engines.map((e, j) => `<option value="${j}" ${j == s.eng ? "selected" : ""}>${e.name}</option>`).join("") : ""}</select></div>
+          <select data-k="eng">${gen ? gen.engines.map((e, j) => !engOk(e, s) ? "" : `<option value="${j}" ${j == s.eng ? "selected" : ""}>${e.name}</option>`).join("") : ""}</select></div>
         <div class="field"><label>İlan / teklif fiyatı (₺)</label>
           <input data-k="ask" type="number" min="0" step="10000" placeholder="ör. 950000" value="${s.ask}">
           <div class="hint">Girerseniz "bu fiyata alınır mı?" analizi yapılır.</div></div>`;
@@ -106,7 +120,8 @@
         const ev = inp.tagName === "INPUT" ? "input" : "change";
         inp.addEventListener(ev, () => {
           const k = inp.dataset.k;
-          if (k === "brand") { const first = CARS.find(c => c.brand === inp.value); s.carId = first ? first.id : ""; s.eng = 0; renderSlots(); }
+          if (k === "body" || k === "fuel") { s[k] = inp.value; renderSlots(); }
+          else if (k === "brand") { const first = CARS.find(c => c.brand === inp.value && carOk(c, s)); s.carId = first ? first.id : ""; s.eng = 0; renderSlots(); }
           else if (k === "carId") { s.carId = inp.value; s.eng = 0; renderSlots(); }
           else if (k === "year") { s.year = +inp.value; renderSlots(); }
           else { s[k] = inp.value; }
@@ -124,7 +139,7 @@
     if (slots.length >= MAX) return;
     const used = slots.map(s => s.carId);
     const next = CARS.find(c => !used.includes(c.id));
-    slots.push({ carId: next.id, year: 2021, eng: 0, ask: "", km: "" });
+    slots.push({ carId: next.id, year: 2021, eng: 0, ask: "", km: "", body: "", fuel: "" });
     renderSlots(); renderResults();
   };
 
@@ -458,7 +473,7 @@
       <p class="hint">Bir öneriye tıklayınca karşılaştırmaya eklenir.</p>`
       : `<p class="hint">Bu bütçe/filtre ile uygun araç bulunamadı.</p>`;
     $("#recs").querySelectorAll(".rec").forEach(b => b.onclick = () => {
-      const item = { carId: b.dataset.id, year: +b.dataset.y, eng: +b.dataset.e, ask: "", km: "" };
+      const item = { carId: b.dataset.id, year: +b.dataset.y, eng: +b.dataset.e, ask: "", km: "", body: "", fuel: "" };
       if (slots.length >= MAX) slots[MAX - 1] = item; else slots.push(item);
       renderSlots(); renderResults(); $("#sonuc").scrollIntoView({ behavior: "smooth" });
     });
