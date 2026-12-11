@@ -571,7 +571,8 @@
     try {
       const [a, b] = await Promise.all([fetch(RAW + file + "?t=" + Date.now(), { cache: "no-store" }), fetch(file + "?t=" + Date.now(), { cache: "no-store" })]);
       if (!a.ok) return null;
-      return (await a.text()).trim() === (await b.text()).trim() ? "same" : "new";
+      const norm = (t) => t.replace(/\r\n/g, "\n").trim();
+      return norm(await a.text()) === norm(await b.text()) ? "same" : "new";
     } catch { return null; }
   }
   async function checkImages() {                 // eşlenmiş Commons dosyalarının hâlâ yerinde olduğunu doğrula
