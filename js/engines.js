@@ -136,6 +136,7 @@ const ENGINE_KB = [
   { re: /Nissan .*DIG-S/i, title: "Nissan 1.2 DIG-S kompresörlü benzin", freq: 3, life: "200.000 km", issues: ["Kompresör kavraması", "CVT (Jatco) aşınması"], costs: [["CVT revizyon", 35000, 80000]], check: ["CVT uğultusu"] },
   { re: /Opel 1\.8/i, title: "Opel 1.8 Ecotec benzin", freq: 3, life: "220.000 km", issues: ["Termostat gövdesi kaçağı", "Triger kayışı periyodu", "Yağ kaçağı"], costs: [["Triger seti", 7000, 14000], ["Termostat", 3000, 6000]], check: ["Triger kaydı"] },
   { re: /Ford 2\.0 145/i, title: "Ford 2.0 Duratec benzin", freq: 2, life: "250.000 km", issues: ["Motor takozu", "Bobin", "Yüksek tüketim"], costs: [["Bobin", 2500, 5000], ["Motor takozu", 3000, 7000]], check: ["Bakım kaydı"] },
+  { re: /Volkswagen 1\.2 (60|68|70|75) HP/i, title: "VW 1.2 MPI/12V atmosferik benzin (3 silindir)", freq: 3, life: "200.000 km", issues: ["Zincir gergisi ve zincir uzaması (2006–2009)", "Bobin arızası", "Titreşim ve yağ yakma"], costs: [["Zincir seti", 9000, 18000], ["Bobin (adet)", 1500, 3500]], check: ["Soğuk çalıştırmada zincir sesi"] },
   // ---------------- Hyundai / Kia ----------------
   { re: /CRDi/i, title: "Hyundai/Kia CRDi dizel (U2 1.4/1.6/1.7, R 2.0)", freq: 2, life: "300.000 km",
     issues: ["DPF tıkanması", "Enjektör dönüş hattı ve enjektör arızası", "Turbo", "Çift kütleli volan (DCT/manuel)"],

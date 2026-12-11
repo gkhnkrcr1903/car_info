@@ -50,10 +50,48 @@ function kbTrims(car, year) {
   const key = `${car.brand} ${car.model}`;
   return TRIM_KB.find(t => t.re.test(key) && year >= t.from && year <= t.to) || TRIM_KB[TRIM_KB.length - 1];
 }
+// ---------- Versiyon (motor + paket) ilan fiyatları: data/versions.json ----------
+const vMed = (a) => { if (!a.length) return null; const b = [...a].sort((x, y) => x - y), h = b.length >> 1; return b.length % 2 ? b[h] : (b[h - 1] + b[h]) / 2; };
+const vFuel = (f) => /Elektrik/i.test(f) ? "ev" : /Plug/i.test(f) ? "phev" : /Hibrit/i.test(f) ? "hyb" : /LPG/i.test(f) ? "lpg" : /Dizel/i.test(f) ? "d" : "b";
+const vAuto = (t) => !/Manuel/i.test(t);
+function verRows(car, year) {
+  const V = window.VERSIONS_DATA; const m = V && V.models[car.id];
+  return (m && m[year]) || [];
+}
+// Uygulamadaki motora uyan versiyon satırları (hacim / motor kodu + yakıt + otomatik/manuel)
+function verMatch(car, eng, year) {
+  const rows = verRows(car, year); if (!rows.length) return [];
+  const dm = (eng.name.match(/(\d)\.(\d)/) || [])[0];
+  const code = (eng.name.match(/\b(\d{3}[a-z]{1,2}|[A-Z]{1,3} ?\d{3}[a-z]?)\b/) || [])[0];
+  const ef = vFuel(eng.fuel), ea = vAuto(eng.trans);
+  const dOk = (r) => dm ? r[0].startsWith(dm.replace(".", "-")) : code ? r[0].replace(/-/g, "").includes(code.toLowerCase().replace(/\s/g, "")) : true;
+  const fOk = (r, strict) => { const rf = vFuel(r[4]); return rf === ef || (!strict && ((rf === "lpg" && ef === "b") || (rf === "b" && ef === "lpg"))); };
+  const hpOk = (r) => !r[2] || !eng.hp || Math.abs(r[2] - eng.hp) <= Math.max(8, eng.hp * 0.08);
+  const tries = [r => dOk(r) && fOk(r, true) && vAuto(r[3]) === ea && hpOk(r), r => dOk(r) && fOk(r, true) && vAuto(r[3]) === ea, r => dOk(r) && fOk(r, false) && vAuto(r[3]) === ea, r => dOk(r) && fOk(r, false)];
+  for (const t of tries) { const x = rows.filter(t); if (x.length) return x; }
+  return [];
+}
+// Bir yılın paketleri ve fiyat farkı: her versiyon fiyatı / aynı motor+şanzıman+yakıt grubunun medyanı
+function yearTrims(car, year) {
+  const rows = verRows(car, year); if (!rows.length) return [];
+  const g = {}; rows.forEach(r => (g[r[0] + r[3] + r[4]] = g[r[0] + r[3] + r[4]] || []).push(r[6]));
+  const t = {};
+  rows.forEach(r => { const gm = vMed(g[r[0] + r[3] + r[4]]); (t[r[1]] = t[r[1]] || []).push(r[6] / gm); });
+  return Object.entries(t).map(([name, rs]) => ({ name, r: vMed(rs), n: rs.length }));
+}
+
 // Piyasa verisi (ilan fiyatları) varsa paket listesi ve fiyat farkları oradan, donanım açıklamaları bilgi tabanından gelir.
 function trimsFor(car, year) {
   const kb = kbTrims(car, year);
   const feat = (n) => { const l = n.toLowerCase(); const h = kb.list.filter(([nm]) => nm.toLowerCase().split(/\s*\/\s*/).some(x => l === x.toLowerCase() || l.startsWith(x.toLowerCase() + " "))); return h.length ? h[0][2] : ""; };
+  const yt = yearTrims(car, year);
+  if (yt.length >= 2) {
+    return yt.sort((a, b) => b.n - a.n).slice(0, 20).sort((a, b) => a.r - b.r).map(v => {
+      const mult = Math.min(1.25, Math.max(0.8, v.r));
+      const level = mult < 0.975 ? 0 : mult <= 1.025 ? 1 : mult <= 1.07 ? 2 : 3;
+      return { name: v.name, level, mult, feats: feat(v.name), market: true, exactYear: true, n: v.n };
+    });
+  }
   const mt = window.MARKET_DATA && window.MARKET_DATA.models[car.id] && window.MARKET_DATA.models[car.id].trims;
   if (mt) {
     const list = Object.entries(mt).filter(([, v]) => v.n >= 2 && year >= v.from - 1 && year <= v.to + 1).sort((a, b) => b[1].n - a[1].n).slice(0, 10).sort((a, b) => a[1].r - b[1].r);

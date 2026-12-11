@@ -309,6 +309,10 @@
     }
   },
   "datasets": {
+    "versiyon": {
+      "label": "Versiyon (motor + paket) ilan fiyatları, yıl yıl (OtoKarar)",
+      "date": "2026-12-11"
+    },
     "piyasa": {
       "label": "İkinci el piyasa medyanları (model/yıl, OtoKarar ilan endeksi)",
       "date": "2026-12-11"

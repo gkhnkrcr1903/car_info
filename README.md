@@ -48,3 +48,6 @@ python tools/fetch_market.py <model-listesi.json> [--merge]
 
 ## Donanım paketleri
 `js/trims.js` marka/model ve yıla göre Türkiye pazarındaki paketleri (Joy/Touch/Icon, Trendline/Comfortline/Highline, Easy/Urban/Lounge, Vision/Dream/Flame…) tutar. Paket fiyat farkları `python tools/fetch_trims.py` ile OtoKarar model-yıl sayfalarındaki versiyon fiyatlarından hesaplanır (aynı motor/yakıt/şanzıman grubunun medyanına oran; `data/market.json` → `trims`). Verisi olmayan modellerde seviyeye göre tahmini fark (-%5 … +%10) kullanılır; paket bilinmiyorsa ortalama fiyat.
+
+## Yıl yıl versiyon (motor + paket) fiyatları
+`data/versions.json` her model-yıl için ilandaki tüm versiyonları (motor, paket, beygir, şanzıman, yakıt, kasa, fiyat) tutar (`python tools/fetch_versions.py`, ~1,5 saat). Paket listesi seçilen yılın kendi versiyonlarından gelir; fiyat, seçilen motor (+ paket) için versiyon ilan fiyatına dayanır. `node tools/build_engines.js` bu veriden eksik beygir varyantlarını da ekler; `node tools/check_prices.js` motor/paket bazında fiyat sapmasını raporlar.

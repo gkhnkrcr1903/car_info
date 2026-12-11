@@ -45,12 +45,16 @@
     const all = med(buckets.flat()) || 1;
     CAL = buckets.map(b => med(b) || all);
   }
-  function valuation(car, gen, eng, year, km) {
+  function valuation(car, gen, eng, year, km, trimName) {
     const age = CURRENT_YEAR - year;
     const mk = MARKET && MARKET.models[car.id] && MARKET.models[car.id].years[year];
     const engF = Math.min(1.3, Math.max(0.8, 1 + (eng.mult / avgMult(gen) - 1) * 0.6));   // ilan medyanı zaten versiyon karışımı: motor farkını yumuşat
     let v, refKm, src;
-    if (mk) { v = mk.med * engF; refKm = mk.km || Math.max(age, 0.5) * KM_PER_YEAR; src = { type: "market", n: mk.n, lo: mk.lo, hi: mk.hi, km: mk.km }; }
+    const vr = typeof verMatch === "function" ? verMatch(car, eng, year) : [];
+    const vt = trimName ? vr.filter(r => r[1] === trimName) : [];
+    if (vt.length) { v = vMed(vt.map(r => r[6])); refKm = (mk && mk.km) || Math.max(age, 0.5) * KM_PER_YEAR; src = { type: "version", n: vt.length, trim: true, km: mk && mk.km }; }
+    else if (vr.length && mk) { v = vMed(vr.map(r => r[6])) * (vr.length >= 3 ? 1 : 0.5) + (vr.length >= 3 ? 0 : 0.5 * mk.med * engF); refKm = mk.km || Math.max(age, 0.5) * KM_PER_YEAR; src = { type: "version", n: vr.length, km: mk.km, lo: mk.lo, hi: mk.hi }; }
+    else if (mk) { v = mk.med * engF; refKm = mk.km || Math.max(age, 0.5) * KM_PER_YEAR; src = { type: "market", n: mk.n, lo: mk.lo, hi: mk.hi, km: mk.km }; }
     else { v = formulaVal(car, gen, eng.mult, age) * (CAL ? CAL[ageBucket(age)] : 1); refKm = Math.max(age, 0.5) * KM_PER_YEAR; src = { type: "model" }; }
     const expectedKm = refKm;
     let kmFactor = 1;
@@ -260,8 +264,9 @@
       const eng = gen.engines[s.eng] || gen.engines[0];
       const trim = s.trim ? trimsFor(car, +s.year).find(t => t.name === s.trim) : null;
       const tm = trim ? trim.mult : 1;
-      const vb = valuation(car, gen, eng, +s.year, s.km === "" ? "" : +s.km);
-      const val0 = { ...vb, fair: vb.fair * tm, low: vb.low * tm, high: vb.high * tm };
+      const vb = valuation(car, gen, eng, +s.year, s.km === "" ? "" : +s.km, trim && trim.market ? trim.name : "");
+      const tf = vb.src && vb.src.trim ? 1 : tm;     // paketin kendi ilan fiyatı kullanıldıysa ayrıca çarpma
+      const val0 = { ...vb, fair: vb.fair * tf, low: vb.low * tf, high: vb.high * tf };
       const dmg = damage(s, val0.fair);
       const f = 1 - dmg.total, sp = val0.spread + (dmg.total ? 0.03 : 0);
       const val = { ...val0, clean: val0.fair, fair: val0.fair * f, spread: sp, low: val0.fair * f * (1 - sp), high: val0.fair * f * (1 + sp) };
@@ -305,7 +310,7 @@
           ${r.trim ? `<div class="trim-l">🎛️ <b>${r.trim.name}</b> paketi${r.trim.mult !== 1 ? ` (fiyata ${r.trim.mult > 1 ? "+" : ""}${Math.round((r.trim.mult - 1) * 100)}%${r.trim.market ? ", ilan verisinden" : ", tahmini"})` : ""}${r.trim.feats ? ": " + r.trim.feats : ""}</div>` : ""}
           <div class="prices">
             <div class="price"><div class="lbl">Ort. ikinci el</div><div class="val">${tl(val.fair)}</div><div class="rng">${tl(val.low)} – ${tl(val.high)}</div>
-              <div class="rng src-l">${val.src && val.src.type === "market" ? `📊 Piyasa: ${val.src.n} versiyon ilan medyanı${val.src.km ? ` · ortanca ${num(val.src.km)} km` : ""}` : "📐 Model tahmini (piyasa verisiyle düzeltildi)"}</div></div>
+              <div class="rng src-l">${val.src && val.src.type === "version" ? `📊 Versiyon ilan fiyatı: bu motor${val.src.trim ? " + paket" : ""} için ${val.src.n} versiyon${val.src.km ? ` · ortanca ${num(val.src.km)} km` : ""}` : val.src && val.src.type === "market" ? `📊 Piyasa: ${val.src.n} versiyon ilan medyanı${val.src.km ? ` · ortanca ${num(val.src.km)} km` : ""}` : "📐 Model tahmini (piyasa verisiyle düzeltildi)"}</div></div>
             <div class="price"><div class="lbl">${r.newPrice ? "Sıfır (2026 liste)" : "Sıfır muadili (2026)"}</div><div class="val">${tl(r.newPrice || r.newRef)}</div>
               <div class="rng">${car.notSold ? "Türkiye'de satışta değil" : r.newPrice ? (car.verified ? `liste fiyatı ✓ ${car.priceAsOf}` : "tahmini – doğrulanmadı") : r.newRef ? "güncel nesil başlangıç" : "üretimden kalktı"}</div>
               ${car.priceRemark ? `<div class="rng" title="${car.priceRemark}">ℹ️ ${car.priceRemark}</div>` : ""}</div>
@@ -558,7 +563,7 @@
     const cnt = (c) => list.filter(x => x.f.cls === c).length;
     const fmtD = (d) => d ? new Date(d).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : "—";
     const fmtT = (t) => t ? new Date(t).toLocaleString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "henüz yapılmadı";
-    const DEF_DS = { piyasa: "İkinci el piyasa medyanları (model/yıl)", fiyat: "Sıfır ve ikinci el fiyat kalibrasyonu", kaynak: "Kaynak listesi", modeller: "Model / motor / şanzıman listesi", ariza: "Motor-şanzıman arıza ve masraf bilgi tabanı", gorsel: "Kasa fotoğrafları (Wikimedia Commons)", teknik: "Model açıklamaları (Wikipedia)" };
+    const DEF_DS = { versiyon: "Versiyon (motor + paket) ilan fiyatları, yıl yıl", piyasa: "İkinci el piyasa medyanları (model/yıl)", fiyat: "Sıfır ve ikinci el fiyat kalibrasyonu", kaynak: "Kaynak listesi", modeller: "Model / motor / şanzıman listesi", ariza: "Motor-şanzıman arıza ve masraf bilgi tabanı", gorsel: "Kasa fotoğrafları (Wikimedia Commons)", teknik: "Model açıklamaları (Wikipedia)" };
     const ds = Object.entries({ ...Object.fromEntries(Object.entries(DEF_DS).map(([k, l]) => [k, { label: l, date: p.updatedAt }])), ...(p.datasets || {}) }).concat([["ilan", { label: "İkinci el ilan bağlantıları", live: true }]]);
     const dsHtml = `<div class="src-g ds"><h4>🔄 Veri setleri ve güncellik</h4><table class="own-t"><tr><th>Veri</th><th>Veri tarihi</th><th>Son kontrol</th><th>Durum</th></tr>${ds.map(([k, x]) => {
       const f = x.live ? fresh({ live: true }) : fresh({ date: x.date }); const u = UPD[k];
@@ -566,6 +571,13 @@
     $("#sources").innerHTML = dsHtml + `<div class="src-sum"><span class="sb live">Canlı ${cnt("live")}</span><span class="sb new">Güncel ${cnt("new")}</span><span class="sb mid">Yakın tarihli ${cnt("mid")}</span><span class="sb old">Eski ${cnt("old")}</span><span class="hint">Fiyat verisi: ${new Date(p.updatedAt).toLocaleDateString("tr-TR")}</span></div>` +
       types.map(t => `<div class="src-g"><h4>${t}</h4><ul>${list.filter(x => (x.type || "Diğer") === t).map(x =>
         `<li><span class="sb ${x.f.cls}">${x.f.l}</span><a href="${x.url}" target="_blank" rel="noopener">${x.name}</a><small>${x.live ? (UPD.kaynak ? "son kontrol " + fmtT(UPD.kaynak.at) : "canlı") : x.f.t}</small></li>`).join("")}</ul></div>`).join("");
+  }
+
+  async function loadVersions(remote) {
+    for (const u of remote ? [RAW + "data/versions.json?t=" + Date.now(), "data/versions.json?t=" + Date.now()] : ["data/versions.json"]) {
+      try { const r = await fetch(u, { cache: "no-store" }); if (r.ok) { const j = await r.json(); if (j.models) { window.VERSIONS_DATA = j; return j; } } } catch {}
+    }
+    return null;
   }
 
   async function loadMarket(remote) {
@@ -634,6 +646,8 @@
     else { logUpd("fiyat", false, "Kaynağa ulaşılamadı"); logUpd("kaynak", false, "Kaynağa ulaşılamadı"); }
     step("İkinci el piyasa medyanları güncelleniyor…");
     const mk = await loadMarket(true);
+    const vj = await loadVersions(true);
+    logUpd("versiyon", !!vj, vj ? `${Object.keys(vj.models).length} model · motor+paket ilan fiyatları` : "Versiyon verisine ulaşılamadı");
     logUpd("piyasa", !!mk, mk ? `${Object.keys(mk.models).length} model · veri ${new Date(mk.asOf).toLocaleDateString("tr-TR")}` : "Piyasa verisine ulaşılamadı");
     step("Model ve arıza bilgi tabanı kontrol ediliyor…");
     const [m1, m2, m3, kb] = await Promise.all(["js/data.js", "js/data-more.js", "js/data-extra.js", "js/engines.js"].map(checkCode));
@@ -1009,7 +1023,7 @@
     renderSlots();
     const p = await loadPrices(false);
     if (p) applyPrices(p);
-    await loadMarket(false);
+    await Promise.all([loadMarket(false), loadVersions(false)]);
     renderProfile();
     renderResults();
     refreshSpecs().then(renderResults);
