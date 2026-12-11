@@ -138,7 +138,7 @@
       const ask = s.ask ? +s.ask : null;
       const latest = car.gens[car.gens.length - 1];
       const minMult = (g) => Math.min(...g.engines.map(x => x.mult));
-      const entry = car.entryPrice || (latest.newPrice ? latest.newPrice * (car.scale || 1) * minMult(latest) : null);
+      const entry = car.notSold ? null : car.entryPrice || (latest.newPrice ? latest.newPrice * (car.scale || 1) * minMult(latest) : null);
       const newPrice = gen.newPrice && entry ? entry * eng.mult / minMult(gen) : null;
       const newRef = latest.newPrice ? entry : null;
       return { i, s, car, gen, eng, val, ask, newPrice, newRef, v: verdict(car, val, ask), color: COLORS[i] };
@@ -174,7 +174,8 @@
           <div class="prices">
             <div class="price"><div class="lbl">Ort. ikinci el</div><div class="val">${tl(val.fair)}</div><div class="rng">${tl(val.low)} – ${tl(val.high)}</div></div>
             <div class="price"><div class="lbl">${r.newPrice ? "Sıfır (2026 liste)" : "Sıfır muadili (2026)"}</div><div class="val">${tl(r.newPrice || r.newRef)}</div>
-              <div class="rng">${r.newPrice ? (car.verified ? "liste fiyatından hesaplandı ✓" : "bu motor için tahmini") : r.newRef ? "güncel nesil başlangıç" : "üretimden kalktı"}</div></div>
+              <div class="rng">${car.notSold ? "Türkiye'de satışta değil" : r.newPrice ? (car.verified ? `liste fiyatı ✓ ${car.priceAsOf}` : "tahmini – doğrulanmadı") : r.newRef ? "güncel nesil başlangıç" : "üretimden kalktı"}</div>
+              ${car.priceRemark ? `<div class="rng" title="${car.priceRemark}">ℹ️ ${car.priceRemark}</div>` : ""}</div>
           </div>
           ${v ? `<div class="verdict ${v.cls}"><b>${v.title}</b><p>${v.text}</p>
             <div class="gauge"><i style="left:${gaugePos}%"></i></div><div class="gauge-l"><span>Ucuz</span><span>Piyasa</span><span>Pahalı</span></div></div>`
@@ -337,7 +338,7 @@
     PRICES = p;
     CARS.forEach(c => {
       const m = (p.models || {})[c.id] || {};
-      c.scale = m.scale || 1; c.entryPrice = m.entryPrice || null; c.verified = !!m.verified; c.priceRemark = m.remark || "";
+      c.scale = m.scale || 1; c.entryPrice = m.entryPrice || null; c.verified = !!m.verified; c.priceRemark = m.remark || ""; c.priceAsOf = m.asOf || ""; c.notSold = !!m.notSold;
     });
     $("#lastUpdate").textContent = `Fiyatlar: ${new Date(p.updatedAt).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })}`;
     $("#sources").innerHTML = (p.sources || []).map(x => `<a href="${x.url}" target="_blank" rel="noopener">${x.name}</a>`).join(" · ");
