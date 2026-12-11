@@ -288,3 +288,7 @@ table.show-all tr.same { display: table-row; }
 .mkt-eng td { padding: 4px 6px; font-size: .85rem; white-space: nowrap; }
 .mkt-eng tr.hit td { background: rgba(56, 189, 248, .12); font-weight: 600; }
 .src-l { font-size: .75rem; opacity: .8; margin-top: 2px; }
+
+/* v8: donanım paketleri */
+.trim-l { font-size: .82rem; margin: 4px 0 2px; opacity: .9; }
+.trims td { padding: 5px 6px; vertical-align: top; font-size: .85rem; }

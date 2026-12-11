@@ -209,6 +209,8 @@
         </div>
         <div class="field"><label>Motor / Şanzıman</label>
           <select data-k="eng">${gen ? gen.engines.map((e, j) => !engOk(e, s) ? "" : `<option value="${j}" ${j == s.eng ? "selected" : ""}>${e.name}</option>`).join("") : ""}</select></div>
+        <div class="field"><label>Donanım paketi</label>
+          <select data-k="trim"><option value="">Bilinmiyor (ortalama)</option>${car ? trimsFor(car, +s.year).map(t => `<option value="${t.name}" ${t.name === s.trim ? "selected" : ""}>${t.name} ${["(giriş)", "(orta)", "(üst)", "(en üst)"][t.level]}</option>`).join("") : ""}</select></div>
         <div class="field"><label>İlan / teklif fiyatı (₺)</label>
           <input data-k="ask" type="number" min="0" step="10000" placeholder="ör. 950000" value="${s.ask}">
           <div class="hint">Girerseniz "bu fiyata alınır mı?" analizi yapılır.</div></div>
@@ -227,8 +229,8 @@
         inp.addEventListener(ev, () => {
           const k = inp.dataset.k;
           if (k === "body" || k === "fuel") { s[k] = inp.value; renderSlots(); }
-          else if (k === "brand") { const first = CARS.find(c => c.brand === inp.value && carOk(c, s)); s.carId = first ? first.id : ""; s.eng = 0; renderSlots(); }
-          else if (k === "carId") { s.carId = inp.value; s.eng = 0; renderSlots(); }
+          else if (k === "brand") { const first = CARS.find(c => c.brand === inp.value && carOk(c, s)); s.carId = first ? first.id : ""; s.eng = 0; s.trim = ""; renderSlots(); }
+          else if (k === "carId") { s.carId = inp.value; s.eng = 0; s.trim = ""; renderSlots(); }
           else if (k === "year") { s.year = +inp.value; renderSlots(); }
           else { s[k] = inp.value; }
           if (k === "agir") { renderResults(); return; }
@@ -256,7 +258,10 @@
       const car = carById(s.carId); if (!car) return null;
       const gen = genOf(car, +s.year); if (!gen) return null;
       const eng = gen.engines[s.eng] || gen.engines[0];
-      const val0 = valuation(car, gen, eng, +s.year, s.km === "" ? "" : +s.km);
+      const trim = s.trim ? trimsFor(car, +s.year).find(t => t.name === s.trim) : null;
+      const tm = trim ? trim.mult : 1;
+      const vb = valuation(car, gen, eng, +s.year, s.km === "" ? "" : +s.km);
+      const val0 = { ...vb, fair: vb.fair * tm, low: vb.low * tm, high: vb.high * tm };
       const dmg = damage(s, val0.fair);
       const f = 1 - dmg.total, sp = val0.spread + (dmg.total ? 0.03 : 0);
       const val = { ...val0, clean: val0.fair, fair: val0.fair * f, spread: sp, low: val0.fair * f * (1 - sp), high: val0.fair * f * (1 + sp) };
@@ -267,7 +272,7 @@
       const entry = car.notSold ? null : car.entryPrice || (latest.newPrice ? latest.newPrice * (car.scale || 1) * minMult(latest) : null);
       const newPrice = gen.newPrice && entry ? entry * eng.mult / minMult(gen) : null;
       const newRef = latest.newPrice ? entry : null;
-      return { i, s, car, gen, eng, val, ask, newPrice, newRef, dmg, ei, v: verdict(car, val, ask), color: COLORS[i] };
+      return { i, s, car, gen, eng, trim, val, ask, newPrice, newRef, dmg, ei, v: verdict(car, val, ask), color: COLORS[i] };
     });
   }
 
@@ -297,6 +302,7 @@
         <div class="card-body">
           <h3 class="card-title">${car.brand} ${car.model}</h3>
           <div class="card-sub">${eng.name} · ${eng.fuel} · ${eng.trans} · ${car.body} (${car.segment})</div>
+          ${r.trim ? `<div class="trim-l">🎛️ <b>${r.trim.name}</b> paketi${r.trim.mult !== 1 ? ` (fiyata ${r.trim.mult > 1 ? "+" : ""}${Math.round((r.trim.mult - 1) * 100)}%)` : ""}: ${r.trim.feats}</div>` : ""}
           <div class="prices">
             <div class="price"><div class="lbl">Ort. ikinci el</div><div class="val">${tl(val.fair)}</div><div class="rng">${tl(val.low)} – ${tl(val.high)}</div>
               <div class="rng src-l">${val.src && val.src.type === "market" ? `📊 Piyasa: ${val.src.n} versiyon ilan medyanı${val.src.km ? ` · ortanca ${num(val.src.km)} km` : ""}` : "📐 Model tahmini (piyasa verisiyle düzeltildi)"}</div></div>
@@ -976,6 +982,8 @@
           <p class="hint">Tıklayınca o seçenek karşılaştırmaya eklenir.</p></section>` : ""}
 
         ${marketEngines(c, x.y)}
+        <section class="trims"><h3>🎛️ ${x.y} model donanım paketleri</h3><table class="own-t">${trimsFor(c, x.y).map(t => `<tr><td><b>${t.name}</b><br><small>${["Giriş", "Orta", "Üst", "En üst"][t.level]} · ${tl(v.fair * t.mult)}</small></td><td>${t.feats}</td></tr>`).join("")}</table>
+          <p class="hint">Fiyat tahmini paket bilinmediğinde ortalamadır; ilandaki paketi bilerek karşılaştırma bölümünde seçebilirsiniz.</p></section>
         <section><h3>🚗 Bu modelin kasaları</h3><ul class="gens">${gens}</ul></section>
         ${c.wikiDesc ? `<section><h3>📖 Hakkında</h3><p class="hint">${c.wikiDesc}</p></section>` : ""}
 

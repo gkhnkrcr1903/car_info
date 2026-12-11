@@ -45,3 +45,6 @@ python tools/fetch_market.py <model-listesi.json> [--merge]
 
 ## Piyasadan otomatik motor/şanzıman seçenekleri
 `data/market.json` her model için piyasada görülen motor/yakıt/şanzıman kombinasyonlarını (yıl aralığı, ilan sayısı, fiyat aralığı) da tutar; bu tablo araç kartında ve öneri detayında gösterilir. Uygulamada olmayan ve en az 40 ilanla görülen kombinasyonlar `node tools/build_engines.js` ile `js/data-auto.js` dosyasına eklenir (teknik değerler aynı motorun uygulamadaki eşinden alınır).
+
+## Donanım paketleri
+`js/trims.js` marka/model ve yıla göre Türkiye pazarındaki paketleri (Joy/Touch/Icon, Trendline/Comfortline/Highline, Easy/Urban/Lounge, Vision/Dream/Flame…) tutar. Seçilen paket fiyatı giriş -%5, üst +%5, en üst +%10 etkiler; bilinmiyorsa ortalama kullanılır.
