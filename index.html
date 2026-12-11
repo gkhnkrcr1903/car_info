@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AraçRehber – Araç Bilgi, Fiyat ve Karşılaştırma</title>
+  <meta name="description" content="Sıfır ve ikinci el araç fiyatları, teknik özellikler, satılabilirlik ve 'bu fiyata alınır mı?' analizi. 3 araca kadar karşılaştırma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="./"><span class="logo-mark">◆</span> AraçRehber</a>
+      <nav class="topnav">
+        <a href="#secim">Seçim</a>
+        <a href="#sonuc">Analiz</a>
+        <a href="#karsilastirma">Karşılaştırma</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Bu araç bu fiyata <span class="grad">alınır mı?</span></h1>
+      <p>Sıfır ve ikinci el fiyat tahmini, tüm teknik özellikler, satılabilirlik ve uzman önerisi — <b>3 araca kadar</b> yan yana.</p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="secim">
+      <div class="section-head">
+        <h2>Araçları seçin</h2>
+        <button id="addSlot" class="btn ghost">+ Araç ekle</button>
+      </div>
+      <div id="slots" class="slots"></div>
+    </section>
+
+    <section id="sonuc" class="hidden">
+      <div class="section-head"><h2>Araç analizi</h2></div>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="karsilastirma" class="hidden">
+      <div class="section-head">
+        <h2>Detaylı karşılaştırma</h2>
+        <label class="toggle"><input type="checkbox" id="diffOnly" /> Sadece farkları göster</label>
+      </div>
+      <div class="table-wrap"><table id="compare"></table></div>
+      <div id="summary" class="summary"></div>
+    </section>
+
+    <p class="disclaimer">
+      ⚠️ Fiyatlar 2026 piyasa koşullarına göre <b>tahmini</b> değerlerdir; donanım paketi, hasar/tramer kaydı, boya-değişen, servis geçmişi ve bölgeye göre ±%10–15 değişebilir.
+      Satın almadan önce mutlaka ekspertiz yaptırın. Görseller Wikipedia/Wikimedia Commons kaynaklıdır ve ilgili kasayı temsil eder.
+    </p>
+  </main>
+
+  <footer class="footer"><div class="wrap">© 2026 AraçRehber · Bilgilendirme amaçlıdır, yatırım/satın alma tavsiyesi değildir.</div></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
