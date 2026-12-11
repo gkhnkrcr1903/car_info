@@ -124,6 +124,12 @@ const ENGINE_KB = [
     issues: ["Bobin paketi arızası", "Termostat gövdesi kaçağı", "Motor takozu", "Yağ eksiltme (yaşlılarda)"], costs: [["Bobin paketi", 2500, 6000], ["Triger seti", 6000, 13000]], check: ["Triger kaydı"] },
   { re: /Nissan .*(1\.2|1\.6|2\.0) \d+ HP/i, title: "Nissan atmosferik benzin (HR12/HR16/MR20)", freq: 2, life: "300.000 km",
     issues: ["Zincir gergisi sesi (yüksek km)", "Katalizör (MR20, yaşlılarda)", "Bobin"], costs: [["Zincir seti", 12000, 25000], ["Katalizör", 12000, 30000]], check: ["Soğuk çalıştırma sesi"] },
+  { re: /Chevrolet .*VCDi/i, title: "Chevrolet VCDi dizel (GM/VM Motori)", freq: 3, life: "250.000 km", issues: ["Enjektör ve EGR", "Turbo", "Marka çekildiği için parça bulmak zorlaşıyor"], costs: [["Enjektör (adet)", 6000, 14000], ["Turbo", 16000, 35000]], check: ["Parça bulunurluğu"] },
+  { re: /Chevrolet/i, title: "Chevrolet/Daewoo atmosferik benzin (E-TEC/Ecotec)", freq: 3, life: "200.000 km", issues: ["Termostat gövdesi ve yağ soğutucu contası kaçağı", "Triger kayışı gergisi (periyot kısa: 60.000 km)", "Bobin ve buji kabloları", "Marka çekildi: yedek parça ve servis zor"], costs: [["Triger seti + su pompası", 6000, 13000], ["Termostat/conta", 3000, 7000], ["Bobin", 2000, 5000]], check: ["Triger değişim kaydı", "Motor altında yağ kaçağı"] },
+  { re: /Mitsubishi/i, title: "Mitsubishi MIVEC benzin", freq: 2, life: "300.000 km", issues: ["CVT (Jatco) aşınması", "Yüksek km'de zincir sesi", "Parça fiyatları yüksek"], costs: [["Zincir seti", 15000, 30000], ["CVT yağı", 4000, 9000]], check: ["CVT kayma/uğultu"] },
+  { re: /Suzuki/i, title: "Suzuki K-serisi / Boosterjet benzin", freq: 1, life: "300.000 km+", issues: ["Çok az kronik sorun", "Hafif hibrit akü (SHVS) yaşlanması", "Boosterjet'te karbon birikimi (az)"], costs: [["Hibrit akü (12V/48V)", 6000, 20000], ["Bobin + buji", 3000, 7000]], check: ["Bakım kaydı"] },
+  { re: /Renault .*2\.0 16V/i, title: "Renault 2.0 16V (F4R/M4R)", freq: 2, life: "250.000 km", issues: ["Bobin", "Triger kayışı periyodu", "Yüksek tüketim"], costs: [["Triger seti", 8000, 16000], ["Bobin (adet)", 2000, 4500]], check: ["Triger kaydı"] },
+  { re: /Ford .*Hybrid/i, title: "Ford 2.0 / 2.5 tam hibrit (e-CVT)", freq: 2, life: "300.000 km", issues: ["Hibrit batarya soğutma", "Fren hissi (rejeneratif)", "Yazılım güncellemeleri"], costs: [["Hibrit batarya", 80000, 180000]], check: ["Hibrit sistem kontrolü"] },
   // ---------------- Hyundai / Kia ----------------
   { re: /CRDi/i, title: "Hyundai/Kia CRDi dizel (U2 1.4/1.6/1.7, R 2.0)", freq: 2, life: "300.000 km",
     issues: ["DPF tıkanması", "Enjektör dönüş hattı ve enjektör arızası", "Turbo", "Çift kütleli volan (DCT/manuel)"],
@@ -159,7 +165,7 @@ const ENGINE_KB = [
     check: ["Soğutma sıvısı eksiltme", "Hortum değişimi (Ford kampanyası) yapılmış mı", "Kayış değişim kaydı"] },
   { re: /1\.5 EcoBoost|1\.6 EcoBoost|Duratec|Ti-VCT|Ford .*1\.(1|25|4|6) \d+ HP/i, title: "Ford Duratec Ti-VCT / 1.5 EcoBoost", freq: 2, life: "300.000 km (Ti-VCT); EcoBoost 250.000 km",
     issues: ["Ti-VCT'de VCT solenoid ve termostat", "1.5 EcoBoost'ta silindir kapağı soğutma çatlağı (nadir)", "Bobin"], costs: [["VCT solenoid", 3000, 7000], ["Termostat", 3000, 6000]], check: ["Rölanti düzgünlüğü"] },
-  { re: /TDCi|EcoBlue/i, title: "Ford TDCi / EcoBlue dizel", freq: 3, life: "250.000–300.000 km",
+  { re: /TDCi|EcoBlue|Ford .*Bi-Turbo/i, title: "Ford TDCi / EcoBlue dizel", freq: 3, life: "250.000–300.000 km",
     issues: ["1.6 TDCi: turbo yağ süzgeci, enjektör pulu (PSA DV6 ortak)", "1.5 TDCi/EcoBlue: DPF ve EGR", "2.0 TDCi: çift kütleli volan, enjektör", "EcoBlue: AdBlue sistemi"],
     costs: [["Turbo", 16000, 35000], ["Enjektör (adet)", 6000, 14000], ["DPF", 9000, 45000], ["Volan + debriyaj", 18000, 35000]], check: ["Turbo yağ kaçağı", "DPF"] },
 

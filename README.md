@@ -35,3 +35,10 @@ Tüm araçlar ve fiyatlar `js/data.js` içindedir. Fiyatlar **tahminidir** (Aral
 
 ## Güncelleme butonu
 "Güncelle" her veri setini ayrı ayrı yeniler: fiyat ve kaynak listesi (GitHub'daki `data/prices.json`), model/motor listesi ve arıza bilgi tabanı (GitHub'daki sürümle karşılaştırma), Wikipedia açıklamaları ve Commons fotoğraflarının erişilebilirliği. Sonuçlar, veri tarihi ve son kontrol zamanı Kaynaklar bölümündeki "Veri setleri ve güncellik" tablosunda gösterilir. Veri tarihleri `data/prices.json` > `datasets` alanından gelir.
+
+## İkinci el fiyat kalibrasyonu
+`data/market.json`, OtoKarar ilan endeksinden alınan model/yıl bazında hasarsız ilan medyanlarını (medyan, aralık, ortanca km, versiyon sayısı) içerir. Değerleme önce bu medyanı esas alır, motor farkını (kasadaki medyan motora göre) ve kilometre farkını (o yılın ortanca km'sine göre) uygular. Verisi olmayan model/yıllarda formül sonucu, verisi olan modellerden hesaplanan yaşa göre düzeltme katsayısıyla piyasaya yaklaştırılır. Veriyi yenilemek için:
+
+```
+python tools/fetch_market.py <model-listesi.json> [--merge]
+```

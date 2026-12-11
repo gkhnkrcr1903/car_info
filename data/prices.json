@@ -3,6 +3,30 @@
   "note": "scale: kasanın base değerine uygulanan piyasa çarpanı (ikinci el hesabı). entryPrice: güncel nesil sıfır başlangıç liste fiyatı. verified=true olanlar kaynaktan doğrulanmıştır, diğerleri doğrulanan modellerden kalibre edilmiş tahmindir.",
   "sources": [
     {
+      "name": "OtoKarar – model/yıl bazında ikinci el ilan endeksi (medyan)",
+      "url": "https://otokarar.net/",
+      "type": "İkinci el fiyat",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Aracendeks – ikinci el fiyat endeksi",
+      "url": "https://aracendeks.com/",
+      "type": "İkinci el fiyat",
+      "date": "2026-10-13"
+    },
+    {
+      "name": "gecmisi.com.tr – model fiyat geçmişi",
+      "url": "https://gecmisi.com.tr/",
+      "type": "İkinci el fiyat",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "arabam.com – Kasım 2026 ikinci el fiyat endeksi (ort. 931.616 TL)",
+      "url": "https://www.yenicaggazetesi.com/ikinci-el-ortalama-arac-fiyati-931616-lira-oldu-reel-fiyatlarda-yuzde-058-dusus-1097327h.htm",
+      "type": "İkinci el fiyat",
+      "date": "2026-12-03"
+    },
+    {
       "name": "arabalar.com.tr – Sıfır araba fiyatları",
       "url": "https://www.arabalar.com.tr/araba-fiyatlari",
       "type": "Sıfır fiyat",
@@ -285,6 +309,10 @@
     }
   },
   "datasets": {
+    "piyasa": {
+      "label": "İkinci el piyasa medyanları (model/yıl, OtoKarar ilan endeksi)",
+      "date": "2026-12-11"
+    },
     "fiyat": {
       "label": "Sıfır ve ikinci el fiyat kalibrasyonu",
       "date": "2026-12-11"
