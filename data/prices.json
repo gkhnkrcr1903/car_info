@@ -1,0 +1,32 @@
+{
+  "updatedAt": "2026-12-11",
+  "note": "scale: kasanın base değerine uygulanan piyasa çarpanı (ikinci el hesabı). entryPrice: güncel nesil sıfır başlangıç liste fiyatı. verified=true olanlar kaynaktan doğrulanmıştır, diğerleri doğrulanan modellerden kalibre edilmiş tahmindir.",
+  "sources": [
+    { "name": "arabalar.com.tr – Sıfır araba fiyatları", "url": "https://www.arabalar.com.tr/araba-fiyatlari" },
+    { "name": "arabayorum.com – Aralık 2026 sıfır araç fiyatları", "url": "https://arabayorum.com/sifir-arac-fiyatlari" },
+    { "name": "24 Saat Gazetesi – Aralık 2026 kampanyalar ve fiyatlar", "url": "https://www.24saatgazetesi.com/aralik-2026-sifir-otomobil-kampanyalari-guncel-fiyatlar" },
+    { "name": "Yeni Ankara – Togg Aralık 2026 fiyat listesi", "url": "https://www.yeniankara.com.tr/otomotiv/togg-aralik-2026-fiyat-listesi-t10x-ve-t10f-fiyatlari-ne-kadar-192659" }
+  ],
+  "models": {
+    "fiat-egea":       { "scale": 1.25, "entryPrice": 1449900, "verified": true },
+    "renault-clio":    { "scale": 1.35, "entryPrice": 1830000, "verified": true, "remark": "Yeni nesil Clio başlangıç fiyatı" },
+    "renault-megane":  { "scale": 1.3 },
+    "toyota-corolla":  { "scale": 1.4,  "entryPrice": 2545500, "verified": true, "remark": "Liste fiyatı; kampanyalı ~1.973.500 TL" },
+    "honda-civic":     { "scale": 1.3,  "entryPrice": 2860000 },
+    "vw-golf":         { "scale": 1.3,  "entryPrice": 2990000 },
+    "vw-passat":       { "scale": 1.3 },
+    "hyundai-i20":     { "scale": 1.3,  "entryPrice": 1690000 },
+    "hyundai-tucson":  { "scale": 1.3,  "entryPrice": 3450000 },
+    "ford-focus":      { "scale": 1.3 },
+    "peugeot-208":     { "scale": 1.3,  "entryPrice": 1890000 },
+    "peugeot-3008":    { "scale": 1.3,  "entryPrice": 3770000 },
+    "dacia-duster":    { "scale": 1.3,  "entryPrice": 2280000 },
+    "opel-corsa":      { "scale": 1.3,  "entryPrice": 1760000 },
+    "skoda-octavia":   { "scale": 1.3,  "entryPrice": 2670000 },
+    "bmw-3":           { "scale": 1.3,  "entryPrice": 5460000 },
+    "mercedes-c":      { "scale": 1.3,  "entryPrice": 5720000 },
+    "togg-t10x":       { "scale": 1.1,  "entryPrice": 1909048, "verified": true, "remark": "V1 RWD Standart Menzil" },
+    "kia-sportage":    { "scale": 1.3,  "entryPrice": 3380000 },
+    "citroen-celysee": { "scale": 1.3 }
+  }
+}

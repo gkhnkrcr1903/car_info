@@ -18,6 +18,11 @@ Derleme gerekmez. `index.html` dosyasını herhangi bir statik sunucuda yayınla
 python -m http.server 8000
 ```
 
+## Fiyat güncelleme
+- Güncel fiyatlar `data/prices.json` dosyasındadır (`entryPrice` = sıfır başlangıç fiyatı, `scale` = ikinci el piyasa çarpanı, `sources` = kaynaklar).
+- Sitedeki **⟳ Güncelle** butonu bu dosyayı GitHub'daki son halinden çeker, Wikipedia açıklamalarını ve görselleri yeniler. Yani JSON'u güncelleyip pushlamanız, siteyi yeniden yayınlamadan tüm ziyaretçilere yeni fiyatı ulaştırır.
+- Profil önerileri: yaş aralığı + kullanım tercihleri (şehir, uzun yol, aile, ekonomi, performans, değer koruma, bozuk yol, prestij) + bütçe.
+
 ## Veriyi güncelleme
 Tüm araçlar ve fiyatlar `js/data.js` içindedir. Fiyatlar **tahminidir** (Aralık 2026); `base`, `newPrice`, `dep` alanlarını güncel piyasaya göre düzenleyin. Yeni model eklemek için mevcut bir girdiyi kopyalamanız yeterli.
 

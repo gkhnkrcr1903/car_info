@@ -16,8 +16,10 @@
       <nav class="topnav">
         <a href="#secim">Seçim</a>
         <a href="#sonuc">Analiz</a>
+        <a href="#profil">Öneriler</a>
         <a href="#karsilastirma">Karşılaştırma</a>
       </nav>
+      <div class="upd"><span id="lastUpdate" class="upd-t"></span><button id="updateBtn" class="btn sm" title="Fiyat, özellik ve görselleri kaynaklardan yenile">⟳ Güncelle</button></div>
     </div>
   </header>
 
@@ -37,6 +39,11 @@
       <div id="slots" class="slots"></div>
     </section>
 
+    <section id="profil">
+      <div class="section-head"><h2>Size göre öneriler</h2></div>
+      <div id="profile" class="profile"></div>
+    </section>
+
     <section id="sonuc" class="hidden">
       <div class="section-head"><h2>Araç analizi</h2></div>
       <div id="cards" class="cards"></div>
@@ -53,10 +60,11 @@
 
     <p class="disclaimer">
       ⚠️ Fiyatlar 2026 piyasa koşullarına göre <b>tahmini</b> değerlerdir; donanım paketi, hasar/tramer kaydı, boya-değişen, servis geçmişi ve bölgeye göre ±%10–15 değişebilir.
-      Satın almadan önce mutlaka ekspertiz yaptırın. Görseller Wikipedia/Wikimedia Commons kaynaklıdır ve ilgili kasayı temsil eder.
+      Satın almadan önce mutlaka ekspertiz yaptırın.<br>Fiyat kaynakları: <span id="sources"></span> Görseller Wikipedia/Wikimedia Commons kaynaklıdır ve ilgili kasayı temsil eder.
     </p>
   </main>
 
+  <div id="toast" class="toast"></div>
   <footer class="footer"><div class="wrap">© 2026 AraçRehber · Bilgilendirme amaçlıdır, yatırım/satın alma tavsiyesi değildir.</div></footer>
 
   <script src="js/data.js"></script>
