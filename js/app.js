@@ -606,17 +606,178 @@
             <div class="rc-p">≈ ${tl(x.v.fair)} <small>(${tl(x.v.low)} – ${tl(x.v.high)})</small></div>
             <ul class="rc-why">${reasons(x).map(t => `<li>${t}</li>`).join("")}</ul>
             <div class="rc-mini"><span>Pazarlık hedefi <b>${tl(ng.target)}</b></span><span>Bakım+kasko/yıl <b>${tl(o.yearly)}</b></span><span>Kolay satış <b>≤ ${num(k.easy)} km</b></span></div>
-            <button class="btn sm rc-add" data-id="${x.c.id}" data-y="${x.y}" data-e="${x.ei}">Karşılaştırmaya ekle</button>
+            <div class="rc-facts"><span>${x.e.hp} HP</span><span>${String(x.e.acc).replace(".", ",")} sn</span><span>${String(x.e.cons).replace(".", ",")} ${x.e.fuel === "Elektrik" ? "kWh" : "L"}</span><span>${x.g.dims.trunk} L bagaj</span></div>
+            <div class="rc-btns"><button class="btn sm rc-det" data-i="${i}">🔍 Ayrıntılı incele</button>
+            <button class="btn sm ghost rc-add" data-id="${x.c.id}" data-y="${x.y}" data-e="${x.ei}">+ Karşılaştır</button></div>
           </div></article>`;
       }).join("")}</div>`
       : `<p class="hint">Bu kriterlerle uygun araç bulunamadı. Bütçeyi, yakıt/kasa seçimini veya en eski model yılını genişletin.</p>`;
     top.forEach((x, i) => imageFor(x.g, x.c).then(src => { const el = $(`#recs .rc-img[data-i="${i}"]`); if (src && el) el.style.backgroundImage = `url("${src}")`; }));
+    $("#recs").querySelectorAll(".rc-det").forEach(b => b.onclick = () => openDetail(top[+b.dataset.i], +b.dataset.i + 1));
     $("#recs").querySelectorAll(".rc-add").forEach(b => b.onclick = () => {
       const item = { carId: b.dataset.id, year: +b.dataset.y, eng: +b.dataset.e, ask: "", km: "", body: "", fuel: "" };
       if (slots.length >= MAX) slots[MAX - 1] = item; else slots.push(item);
       renderSlots(); renderResults(); $("#sonuc").scrollIntoView({ behavior: "smooth" });
     });
   }
+
+  // ---------- Öneri ayrıntı penceresi ----------
+  function scoreBreakdown(c, g, e) {
+    const rows = (profile.uses.length ? profile.uses : ["deger"]).map(u => [USES[u].l, Math.round(USES[u].f(c, g, e) * 100)]);
+    rows.push(["🛡️ Güvenilirlik", c.reliab * 20]);
+    rows.push(["⛽ Yakıt maliyeti", Math.round((1 - n(cost100(e), 150, 900)) * 100)]);
+    rows.push(["💰 Satılabilirlik", c.liquidity * 20]);
+    rows.push(["🔧 Parça/servis", c.parts * 20]);
+    return rows;
+  }
+
+  function alternatives(x) {
+    const budget = +profile.budget || Infinity, out = [];
+    // aynı model, farklı yıl/motor
+    yearsOf(x.c).forEach(y => {
+      const g = genOf(x.c, y);
+      g.engines.forEach((e, ei) => {
+        if (y === x.y && ei === x.ei) return;
+        if (profile.gear === "auto" && !auto(e)) return;
+        if (profile.gear === "manual" && auto(e)) return;
+        if (profile.fuels.length && !profile.fuels.includes(fuelCat(e.fuel))) return;
+        const v = valuation(x.c, g, e, y, "");
+        if (v.fair > budget) return;
+        out.push({ y, e, ei, v, g });
+      });
+    });
+    out.sort((a, b) => b.y - a.y || b.v.fair - a.v.fair);
+    const newer = out.filter(a => a.y > x.y).slice(0, 2), cheaper = out.filter(a => a.v.fair < x.v.fair * 0.85).slice(0, 2), sameYear = out.filter(a => a.y === x.y).slice(0, 2);
+    const seen = new Set();
+    return [...sameYear, ...newer, ...cheaper].filter(a => { const k = a.y + "-" + a.ei; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 5);
+  }
+
+  function openDetail(x, rank) {
+    const { c, g, e, v } = x;
+    const pr = { car: c, gen: g, eng: e, val: v, s: { km: "" } };
+    const o = ownership(pr), k = kmInfo(pr), ng = negotiation(pr);
+    const latest = c.gens[c.gens.length - 1];
+    const mm = (gg) => Math.min(...gg.engines.map(z => z.mult));
+    const entry = c.notSold ? null : (c.entryPrice || (latest.newPrice ? latest.newPrice * (c.scale || 1) * mm(latest) : null));
+    const newPrice = entry && g === latest ? entry * e.mult / mm(g) : entry;
+    const proj = [1, 3, 5].map(nY => [nY, v.fair * Math.pow(1 - c.dep, nY)]);
+    const resale5 = proj[2][1];
+    const tco5 = v.fair - resale5 + 5 * (o.yearly + o.fuelCost);
+    const perKm = tco5 / 75000;
+    const kasko = o.rows[o.rows.length - 1][1];
+    const alts = alternatives(x);
+    const gens = c.gens.map(gg => `<li class="${gg === g ? "on" : ""}"><b>${gg.name}</b> ${gg.from}–${gg.to === CURRENT_YEAR ? "…" : gg.to}<small>${gg.engines.map(z => z.name).join(" · ")}</small></li>`).join("");
+    const spec = [
+      ["Motor", e.name], ["Yakıt", e.fuel], ["Motor hacmi", e.cc ? num(e.cc) + " cc" : "—"], ["Güç / Tork", `${e.hp} HP / ${e.nm} Nm`],
+      ["Şanzıman", e.trans], ["0-100 km/s", String(e.acc).replace(".", ",") + " sn"], ["Azami hız", e.top + " km/s"],
+      ["Ort. tüketim", `${String(e.cons).replace(".", ",")} ${e.fuel === "Elektrik" ? "kWh" : "L"}/100 km`],
+      ["Uzunluk × genişlik × yükseklik", `${num(g.dims.length)} × ${num(g.dims.width)} × ${num(g.dims.height)} mm`],
+      ["Dingil mesafesi", num(g.dims.wheelbase) + " mm"], ["Bagaj", g.dims.trunk + " L"], ["Boş ağırlık", num(g.dims.weight) + " kg"],
+      ["Yakıt deposu", g.dims.tank ? g.dims.tank + " L" : "—"], ["Kasa / segment", `${c.body} / ${c.segment}`], ["Üretim yeri", c.origin],
+      ["Güç/ağırlık", Math.round(e.hp / g.dims.weight * 1000) + " HP/ton"],
+    ];
+    const ageNote = AGES[profile.age];
+    const fit = scoreBreakdown(c, g, e);
+    const warns = [];
+    if (/DSG|DCT|EDC|Powershift|S tronic|Dualogic|Robotize/.test(e.trans)) warns.push("Çift kavramalı/robotize şanzıman: test sürüşünde kalkış vuruntusu ve vites geçişlerini kontrol edin; servis kayıtlarında kavrama/mekatronik değişimi var mı bakın.");
+    if (/Dizel/.test(e.fuel)) warns.push("Dizel: DPF, EGR ve enjektör durumunu ekspertizde sorun. Kısa mesafe ağırlıklı kullanımda DPF tıkanabilir.");
+    if (/LPG/.test(e.fuel)) warns.push("LPG: Ruhsatta LPG kaydı ve tank muayene tarihini kontrol edin; supap ayarı yapılmış mı sorun.");
+    if (/Elektrik/.test(e.fuel)) warns.push("Elektrikli: Batarya sağlık (SoH) raporu isteyin; batarya garantisinin devredilebilir olduğunu teyit edin.");
+    if (/PureTech/.test(e.name)) warns.push("1.2 PureTech: Triger kayışı (yağ içinde) değişim geçmişini mutlaka sorun.");
+    if (/Hibrit/.test(e.fuel)) warns.push("Hibrit: Hibrit batarya garantisi ve sağlık kontrolü yaptırın.");
+    if (v.age >= 12) warns.push("12 yaş üstü araç: Paslanma, süspansiyon burçları ve klima sistemine ekstra dikkat; kasko primi değere göre düşük olsa da parça bulunurluğunu kontrol edin.");
+    const html = `
+      <button class="md-x" title="Kapat">✕</button>
+      <div class="md-hero" id="mdImg"><span class="rc-rank">#${rank} öneri</span></div>
+      <div class="md-body">
+        <div class="md-head">
+          <div><h2>${c.brand} ${c.model}</h2><p>${x.y} · ${g.name} · ${e.name}</p></div>
+          <div class="md-fit"><span class="rec-fit" style="--p:${x.fit}">${x.fit}</span><small>uygunluk</small></div>
+        </div>
+
+        <div class="md-kpis">
+          <div><small>Ort. ikinci el</small><b>${tl(v.fair)}</b><em>${tl(v.low)} – ${tl(v.high)}</em></div>
+          <div><small>Sıfır (2026)</small><b>${tl(newPrice)}</b><em>${c.notSold ? "Türkiye'de satışta değil" : c.verified ? "liste ✓ " + (c.priceAsOf || "") : "tahmini"}</em></div>
+          <div><small>Pazarlık hedefi</small><b>${tl(ng.target)}</b><em>açılış ${tl(ng.open)} · üst ${tl(ng.max)}</em></div>
+          <div><small>5 yıllık toplam maliyet</small><b>${tl(tco5)}</b><em>≈ ${num(Math.round(perKm))} ₺/km</em></div>
+        </div>
+
+        <div class="md-cols">
+          <section><h3>📋 Neden size uygun?</h3>
+            <div class="bd">${fit.map(([l, sc]) => `<div class="bd-r"><span>${l}</span><div class="bar"><span style="width:${sc}%;background:${scoreColor(sc / 20)}"></span></div><em>${sc}</em></div>`).join("")}</div>
+            <p class="hint">Profil: ${ageNote.l} yaş · ${profile.uses.map(u => USES[u].l).join(", ") || "genel"} · vites: ${GEARS[profile.gear]} · yakıt masrafı: ${FUEL_IMP[profile.fuelImp]} · yıllık yol: ${ANNUAL[profile.annualKm]}</p>
+            <p class="hint">💡 ${ageNote.note}</p>
+          </section>
+          <section><h3>📈 Değer projeksiyonu</h3>
+            <table class="own-t"><tr><td>Bugün (${x.y} model)</td><td>${tl(v.fair)}</td></tr>${proj.map(([nY, val]) => `<tr><td>${nY} yıl sonra<small>yıllık ~%${(c.dep * 100).toFixed(1)} reel kayıp</small></td><td>${tl(val)}</td></tr>`).join("")}</table>
+            <p class="hint">5 yılda tahmini reel değer kaybı: <b>${tl(v.fair - resale5)}</b> (%${Math.round((1 - resale5 / v.fair) * 100)}). Enflasyon nedeniyle nominal TL fiyatı artabilir.</p>
+          </section>
+        </div>
+
+        <div class="md-cols">
+          <section><h3>🔧 Bakım ve işletme masrafları</h3>
+            <table class="own-t">${o.rows.map(r => `<tr><td>${r[0]}<small>${r[2]}</small></td><td>${tl(r[1])}</td></tr>`).join("")}
+              <tr class="tot"><td>Yıllık bakım + kasko</td><td>${tl(o.yearly)}</td></tr>
+              <tr><td>Yıllık yakıt/enerji<small>15.000 km</small></td><td>${tl(o.fuelCost)}</td></tr>
+              <tr class="tot"><td>Aylık ortalama işletme</td><td>${tl((o.yearly + o.fuelCost) / 12)}</td></tr></table>
+          </section>
+          <section><h3>🧮 5 yıllık sahip olma hesabı</h3>
+            <table class="own-t">
+              <tr><td>Alış (adil fiyat)</td><td>${tl(v.fair)}</td></tr>
+              <tr><td>5 yıl sonra satış (tahmini)</td><td>− ${tl(resale5)}</td></tr>
+              <tr><td>Bakım + kasko (5 yıl)</td><td>${tl(o.yearly * 5)}</td></tr>
+              <tr><td>Yakıt/enerji (5 yıl, 75.000 km)</td><td>${tl(o.fuelCost * 5)}</td></tr>
+              <tr class="tot"><td>Toplam maliyet</td><td>${tl(tco5)}</td></tr>
+              <tr><td>Kilometre başı</td><td>${num(Math.round(perKm))} ₺</td></tr></table>
+            <p class="hint">MTV, muayene ve otopark dahil değildir. Kasko ilk yıl ≈ ${tl(kasko)}.</p>
+          </section>
+        </div>
+
+        <div class="md-cols">
+          <section><h3>📍 Satılabilirlik</h3>
+            <p>Satış süresi: <b>${liqText(c.liquidity)}</b> (${c.liquidity}/5)</p>
+            <div class="kmbar"><span class="z1" style="width:${k.easy / (k.hard * 1.25) * 100}%"></span><span class="z2" style="width:${(k.hard - k.easy) / (k.hard * 1.25) * 100}%"></span><i style="left:${Math.min(100, k.km / (k.hard * 1.25) * 100)}%"></i></div>
+            <div class="gauge-l"><span>0</span><span>${num(k.easy)} km</span><span>${num(k.hard)} km</span></div>
+            <p class="hint">Bu yaşta beklenen ortalama ~${num(Math.round(k.km))} km. ${num(k.easy)} km'ye kadar hızlı satılır, ${num(k.hard)} km üzerinde alıcı kitlesi daralır. Alırken km'si bu sınıra yakınsa, satarken yaşayacağınız kırımı pazarlıkta düşün.</p>
+          </section>
+          <section><h3>⚠️ Alırken nelere dikkat?</h3>
+            <ul class="tips">${[...c.cons, ...warns].map(t => `<li>${t}</li>`).join("")}</ul>
+          </section>
+        </div>
+
+        <section><h3>🤝 Pazarlık stratejisi</h3>
+          <div class="nego-row"><div><small>Açılış teklifi</small><b>${tl(ng.open)}</b></div><div class="mid"><small>Adil hedef</small><b>${tl(ng.target)}</b></div><div><small>Üst sınır</small><b>${tl(ng.max)}</b></div></div>
+          <ul class="tips">${ng.tips.map(t => `<li>${t}</li>`).join("")}</ul>
+        </section>
+
+        <div class="md-cols">
+          <section><h3>✅ Artıları</h3><ul class="tips">${c.pros.map(t => `<li>${t}</li>`).join("")}</ul></section>
+          <section><h3>🛠️ Teknik özellikler</h3><table class="own-t spec">${spec.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</table></section>
+        </div>
+
+        ${alts.length ? `<section><h3>🔁 Bütçenize uyan alternatif yıl/motorlar</h3>
+          <div class="alts">${alts.map(a => `<button class="alt" data-y="${a.y}" data-e="${a.ei}"><b>${a.y} · ${a.e.name}</b><small>${a.e.fuel} · ${a.e.trans}</small><span>≈ ${tl(a.v.fair)}</span></button>`).join("")}</div>
+          <p class="hint">Tıklayınca o seçenek karşılaştırmaya eklenir.</p></section>` : ""}
+
+        <section><h3>🚗 Bu modelin kasaları</h3><ul class="gens">${gens}</ul></section>
+        ${c.wikiDesc ? `<section><h3>📖 Hakkında</h3><p class="hint">${c.wikiDesc}</p></section>` : ""}
+
+        <div class="md-foot">
+          <button class="btn md-add" data-y="${x.y}" data-e="${x.ei}">+ Karşılaştırmaya ekle</button>
+          <span class="hint">Tüm değerler tahminidir; satın almadan önce ekspertiz yaptırın.</span>
+        </div>
+      </div>`;
+    const m = $("#modal"), box = $("#modalBox");
+    box.innerHTML = html;
+    m.classList.add("open"); document.body.style.overflow = "hidden";
+    imageFor(g, c).then(src => { const el = $("#mdImg"); if (src && el) el.style.backgroundImage = `url("${src}")`; });
+    const add = (y, ei) => { const item = { carId: c.id, year: y, eng: ei, ask: "", km: "", body: "", fuel: "" }; if (slots.length >= MAX) slots[MAX - 1] = item; else slots.push(item); closeDetail(); renderSlots(); renderResults(); $("#sonuc").scrollIntoView({ behavior: "smooth" }); };
+    box.querySelector(".md-x").onclick = closeDetail;
+    box.querySelectorAll(".md-add, .alt").forEach(b => b.onclick = () => add(+b.dataset.y, +b.dataset.e));
+  }
+  function closeDetail() { $("#modal").classList.remove("open"); document.body.style.overflow = ""; }
+  $("#modal").onclick = (ev) => { if (ev.target.id === "modal") closeDetail(); };
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") closeDetail(); });
   window.__fit = (r) => ({ fit: fitScore(r.car, r.gen, r.eng), age: AGES[profile.age].l, uses: profile.uses.map(u => USES[u].l).join(", ") });
 
   (async () => {
